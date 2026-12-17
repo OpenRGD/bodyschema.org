@@ -1,0 +1,340 @@
+{
+  "record_type": "OBSERVED_CI_LOG_DERIVED_SUMMARY_NOT_RAW_ARTIFACT",
+  "recorded_date": "2026-12-17",
+  "milestone": "BS-02A.0.1",
+  "repository": "OpenRGD/bodyschema.org",
+  "pr": 1,
+  "parent_main": "aaf110b4e0dbdc884253f6a9fa55adf32a29730e",
+  "tested_head": "a445af32837e092914dc572ff06581738c6cd2ee",
+  "source_merge": "46fe16abcfa8d83713c2a05737f616a0de6a609e",
+  "verified_identical_tree": "5ecd9f6ff0023b5df5cb3cc6e588f5ae50d731fc",
+  "run_id": 50174972599,
+  "run_url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50174972599",
+  "run_attempt": 1,
+  "run_conclusion": "success",
+  "jobs": [
+    {
+      "job_id": 154732600887,
+      "python": "3.10.22",
+      "observed_dependencies": [
+        "attrs==26.1.0",
+        "jsonschema==4.23.0",
+        "jsonschema-specifications==2025.9.1",
+        "referencing==0.37.0",
+        "rpds-py==0.30.0",
+        "typing_extensions==4.16.0"
+      ],
+      "reported_methods": [
+        428,
+        428,
+        20,
+        20
+      ],
+      "reported_receipts": {
+        "normal_sha256": "aea311515fd0c52a760ce9851ab74d920296acf33ed3b7185f5c6cd4be05ea17",
+        "optimized_sha256": "6f13c367eb890bde6f554a819ee519b242b2587e477ea66a0d9d8c07a88e0942",
+        "semantic_sha256": "4684310c276731b03c312ea18272bab5f82f08ebfcf2543bd6636389eaffe175"
+      },
+      "artifact_metadata": {
+        "id": 17172770501,
+        "name": "bs-02a0-smoke-python-3.10",
+        "size_bytes": 16733,
+        "reported_zip_digest": "sha256:1dfd207b1ea70b0363db6d1c67b9e8ca65af73c6fe073bd37a5682d4d10c2990",
+        "expires_at": "2026-12-24T22:39:47Z",
+        "expired": false,
+        "url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50174972599/artifacts/17172770501"
+      }
+    },
+    {
+      "job_id": 154732600378,
+      "python": "3.12.16",
+      "observed_dependencies": [
+        "attrs==26.1.0",
+        "jsonschema==4.23.0",
+        "jsonschema-specifications==2025.9.1",
+        "referencing==0.37.0",
+        "rpds-py==2026.9.1",
+        "typing_extensions==4.16.0"
+      ],
+      "reported_methods": [
+        428,
+        428,
+        20,
+        20
+      ],
+      "reported_receipts": {
+        "normal_sha256": "bc89a6dead7c091a306e289f60deaff966829ef00adf74420f84b4ba77ceec8a",
+        "optimized_sha256": "69a6a005ab125efa6a60d25f172d6cce99b40dead1f583d82fe9a5bf669ca0e5",
+        "semantic_sha256": "4684310c276731b03c312ea18272bab5f82f08ebfcf2543bd6636389eaffe175"
+      },
+      "artifact_metadata": {
+        "id": 17172800448,
+        "name": "bs-02a0-smoke-python-3.12",
+        "size_bytes": 16733,
+        "reported_zip_digest": "sha256:bc12bc0d8f4dd60a302db2d1fc1e9a81958215ce6f9de1580a89d88fb0a90fa4",
+        "expires_at": "2026-12-24T22:39:37Z",
+        "expired": false,
+        "url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50174972599/artifacts/17172800448"
+      }
+    }
+  ],
+  "reported_case_summaries": [
+    {
+      "arms": {
+        "A000": {
+          "decision": "PREDICT",
+          "estimate_rad": "3/20",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A010": {
+          "decision": "PREDICT",
+          "estimate_rad": "3/20",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A100": {
+          "decision": "PREDICT",
+          "estimate_rad": "3/20",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A110": {
+          "decision": "PREDICT",
+          "estimate_rad": "3/20",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A111": {
+          "decision": "PREDICT",
+          "estimate_rad": "3/20",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "B0": {
+          "decision": "ABSTAIN",
+          "estimate_rad": "19/200",
+          "status": "OUTSIDE_DECLARED_CONTEXT"
+        }
+      },
+      "case": "clean",
+      "illustrative_comparison": {
+        "common_count": 2,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 2,
+        "scheduled": 2
+      }
+    },
+    {
+      "arms": {
+        "A000": {
+          "decision": "PREDICT",
+          "estimate_rad": "1/8",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A010": {
+          "decision": "PREDICT",
+          "estimate_rad": "149/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A100": {
+          "decision": "PREDICT",
+          "estimate_rad": "1/8",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A110": {
+          "decision": "PREDICT",
+          "estimate_rad": "149/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A111": {
+          "decision": "PREDICT",
+          "estimate_rad": "149/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "B0": {
+          "decision": "ABSTAIN",
+          "estimate_rad": "19/200",
+          "status": "OUTSIDE_DECLARED_CONTEXT"
+        }
+      },
+      "case": "lineage",
+      "illustrative_comparison": {
+        "common_count": 2,
+        "common_mae_gain_mrad": "24",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "24",
+          "24"
+        ],
+        "reference_count": 2,
+        "scheduled": 2
+      }
+    },
+    {
+      "arms": {
+        "A000": {
+          "decision": "PREDICT",
+          "estimate_rad": "127/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A010": {
+          "decision": "PREDICT",
+          "estimate_rad": "127/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A100": {
+          "decision": "PREDICT",
+          "estimate_rad": "37/400",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A110": {
+          "decision": "PREDICT",
+          "estimate_rad": "37/400",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A111": {
+          "decision": "PREDICT",
+          "estimate_rad": "37/400",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "B0": {
+          "decision": "PREDICT",
+          "estimate_rad": "19/200",
+          "status": "PREDICTED_SYNTHETIC"
+        }
+      },
+      "case": "witness",
+      "illustrative_comparison": {
+        "common_count": 2,
+        "common_mae_gain_mrad": "31",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "31",
+          "31"
+        ],
+        "reference_count": 2,
+        "scheduled": 2
+      }
+    },
+    {
+      "arms": {
+        "A000": {
+          "decision": "PREDICT",
+          "estimate_rad": "141/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A010": {
+          "decision": "PREDICT",
+          "estimate_rad": "141/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A100": {
+          "decision": "PREDICT",
+          "estimate_rad": "141/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A110": {
+          "decision": "PREDICT",
+          "estimate_rad": "141/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A111": {
+          "decision": "ABSTAIN",
+          "estimate_rad": "141/1000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "B0": {
+          "decision": "ABSTAIN",
+          "estimate_rad": "19/200",
+          "status": "OUTSIDE_DECLARED_CONTEXT"
+        }
+      },
+      "case": "counter",
+      "illustrative_comparison": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-17",
+          "33"
+        ],
+        "reference_count": 1,
+        "scheduled": 2
+      }
+    },
+    {
+      "arms": {
+        "A000": {
+          "decision": "PREDICT",
+          "estimate_rad": "281/2000",
+          "status": "PREDICTED_SYNTHETIC"
+        },
+        "A010": {
+          "decision": "ABSTAIN",
+          "estimate_rad": null,
+          "status": "INSUFFICIENT_TRAINING_ROWS"
+        },
+        "A100": {
+          "decision": "ABSTAIN",
+          "estimate_rad": null,
+          "status": "INSUFFICIENT_TRAINING_ROWS"
+        },
+        "A110": {
+          "decision": "ABSTAIN",
+          "estimate_rad": null,
+          "status": "INSUFFICIENT_TRAINING_ROWS"
+        },
+        "A111": {
+          "decision": "ABSTAIN",
+          "estimate_rad": null,
+          "status": "INSUFFICIENT_TRAINING_ROWS"
+        },
+        "B0": {
+          "decision": "ABSTAIN",
+          "estimate_rad": "19/200",
+          "status": "OUTSIDE_DECLARED_CONTEXT"
+        }
+      },
+      "case": "empty",
+      "illustrative_comparison": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-40",
+          "60"
+        ],
+        "reference_count": 0,
+        "scheduled": 2
+      }
+    }
+  ],
+  "counts": {
+    "upstream_distinct_methods": 428,
+    "body_schema_distinct_methods": 20,
+    "total_distinct_methods": 448,
+    "configurations": 4,
+    "total_method_executions": 1792,
+    "smoke_cases_per_receipt": 5,
+    "scheduled_queries_per_receipt": 10,
+    "arm_query_slots_per_receipt": 60
+  },
+  "evidence_scope": "SMOKE_CONFORMANCE_ONLY",
+  "full_grid_executed": false,
+  "independent_review": false,
+  "preregistered": false,
+  "physical_authorized": false,
+  "raw_zip_rehashed": false,
+  "notes": [
+    "Summary transcribed from two actual decoded job logs and artifact metadata; not raw receipt bytes or a new run.",
+    "Identical semantic digest excludes optimization metadata and enclosing prediction hash as specified in the tested runner.",
+    "Observed pip freeze is not a dependency lock; artifact ZIP hashes reported by provider, not independently recomputed.",
+    "No post-merge CI claimed; verified exact tree parity. No original scientific outcome."
+  ]
+}

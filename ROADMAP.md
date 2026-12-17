@@ -1,4 +1,4 @@
-# BodySchema research roadmap v0.4
+# BodySchema research roadmap v0.5
 
 Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or website release authority.
 
@@ -9,7 +9,9 @@ Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or websi
 | BS-01C | Evidence contracts and owner dependencies | Documentary reconciliation |
 | BS-01D | [Comparative prior art](researches/BS-RQ-001/BS-01D-comparative-prior-art.md) and [research methodology](researches/BS-RQ-001/BS-01D-research-methodology.md) | Candidate protocol documented; review pending |
 | BS-01D.1 | [Critical protocol review](researches/BS-RQ-001/BS-01D.1-protocol-review.md) and [candidate synthetic freeze](researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md) | Internal review and design lock documented; independent review HOLD |
-| BS-02A.0 | [Offline harness and conformance preparation](researches/BS-RQ-001/BS-02A.0-offline-harness.md) | Candidate implementation; exact-head acceptance pending, full grid HOLD |
+| BS-02A.0 | [Offline harness and conformance preparation](researches/BS-RQ-001/BS-02A.0-offline-harness.md) | Smoke-only software conformance PASS |
+| BS-02A.0.1 | [Source integration](researches/BS-RQ-001/BS-02A.0.1-source-integration.md) and [independent review packet](researches/BS-RQ-001/BS-02A.0.1-independent-review-packet.md) | Integrated; dossier ready for nomination, independent review HOLD |
+| BS-02A.1 | Independent protocol review & full-study implementation readiness | Next; reviewer nomination and exact-version disposition; prepare separate implementation/environment freeze, no full study |
 | BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Full study HOLD pending independent review and implementation freeze; offline only |
 | BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |
 | BS-03A | First physical embodiment experiment | HOLD |

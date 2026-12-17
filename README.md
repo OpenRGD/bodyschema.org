@@ -22,7 +22,9 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Research methodology (candidate protocol)](researches/BS-RQ-001/BS-01D-research-methodology.md)
 - [Critical protocol review](researches/BS-RQ-001/BS-01D.1-protocol-review.md)
 - [Candidate synthetic study freeze](researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md)
-- [Offline smoke harness (candidate)](researches/BS-RQ-001/BS-02A.0-offline-harness.md)
+- [Offline smoke harness](researches/BS-RQ-001/lab/README.md)
+- [Source integration and conformance evidence](researches/BS-RQ-001/BS-02A.0.1-source-integration.md)
+- [Independent review packet](researches/BS-RQ-001/BS-02A.0.1-independent-review-packet.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles
@@ -37,4 +39,4 @@ Existing OpenRGD components retain their responsibilities. This repository does 
 
 ## Status
 
-Research programme v0.1, 2026-12-17. Preliminary documentary research only. No original empirical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
+Research programme v0.1, 2026-12-17. Preliminary documentary research and integrated smoke-only software conformance. Independent review and the full synthetic study remain HOLD. No original empirical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.

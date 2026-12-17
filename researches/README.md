@@ -14,4 +14,6 @@ BS-RQ-001 current documents: [charter](BS-RQ-001/BS-01A-research-charter.md), [l
 
 BS-01D.1: [critical protocol review](BS-RQ-001/BS-01D.1-protocol-review.md), [candidate synthetic study freeze](BS-RQ-001/BS-01D.1-synthetic-study-freeze.md), [configuration constants](BS-RQ-001/BS-01D.1-synthetic-config.json). No execution or independent acceptance claimed.
 
-BS-02A.0: [offline harness and conformance preparation](BS-RQ-001/BS-02A.0-offline-harness.md). Fixed smoke cases only; no full study or independent acceptance.
+BS-02A.0: [offline harness and conformance preparation](BS-RQ-001/BS-02A.0-offline-harness.md). Fixed smoke cases only; conformance PASS on exact tested head.
+
+BS-02A.0.1: [source integration](BS-RQ-001/BS-02A.0.1-source-integration.md), [log-derived smoke receipt](BS-RQ-001/BS-02A.0.1-smoke-receipt-summary.json), [independent review packet](BS-RQ-001/BS-02A.0.1-independent-review-packet.md). Main contains the tested smoke harness; external acceptance and full study HOLD.
