@@ -1,0 +1,28 @@
+# BodySchema research roadmap v0.1
+
+Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or website release authority.
+
+| Milestone | Scope | Status |
+| --- | --- | --- |
+| BS-01A | Research charter | Documentary baseline |
+| BS-01B | Literature review and scientific claim mapping | Preliminary review |
+| BS-01C | Evidence contracts and owner dependencies | Documentary reconciliation |
+| BS-01D | Comparative prior art and research methodology | Next |
+| BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Planned; offline only |
+| BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |
+| BS-03A | First physical embodiment experiment | HOLD |
+| BS-03B | Results, reproducibility and negative evidence | HOLD |
+| BS-04A | Scientific editorial foundation | Planned; drafts distinguished from publications |
+| BS-04B | Shared CMS and portal admission | HOLD |
+| BS-04C | Scientific publication acceptance | HOLD |
+| BS-05 | Multi-embodiment replication | Planned after first result |
+
+## Parallel engineering dependencies
+
+Use existing owner workstreams: PERIPH-HW-01 and the native producer, RI-A04B, CAL-SCHEMA-01E.3B.2B/E.3C, EVOL/Foundation applicability, Chronograf qualified temporal relationships and PROP-0.1D.5.2B. Action-conditioned research additionally requires the Operation/Somatic applied-input and outcome boundary. Trusted durable robot knowledge consolidation requires Physics/History custody. These are distinct from the ability to prepare offline research methodology.
+
+A passive supplied observation is the proposed first physical qualification target, not a demonstration of improved prediction. A full experiment requires a defined estimand, comparator and data split, an independent reference, uncertainty and missingness treatment, appropriate authorization and independent review.
+
+## Editorial direction
+
+Proposed topics: body schema foundations; body versus body knowledge; embodiment change; proprioception versus ground truth; invalidation of stale body knowledge; evidence-grounded adaptation. Research documents in GitHub remain explicitly labelled by evidence maturity. Any future site delivery uses the shared scientific CMS, not an independent publication system.

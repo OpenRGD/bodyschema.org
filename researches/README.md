@@ -1,0 +1,11 @@
+# Research index
+
+Research is organized by stable research question identifier. Each directory may contain a charter, prior-art review, methodology, reproducibility protocol, evidence references, analysis and results. Add evidence and corrections as traceable revisions; preserve the distinction between historical and current assessments.
+
+| Question | Scope | Status |
+| --- | --- | --- |
+| [BS-RQ-001](BS-RQ-001/BS-01A-research-charter.md) | Evidence-Grounded Body Schema Adaptation | Preliminary documentary research; no original physical result |
+
+## Document policy
+
+Use English, stable identifiers and dated status statements. Cite public primary sources and exact source revisions. Distinguish published work from preprints and our own hypotheses. Do not equate synthetic results with physical measurements, source integration with runtime adoption, or public visibility with independent review. Publish only material suitable for public disclosure; do not include credentials, private records, restricted raw data or links to private trackers. Respect upstream licenses and research data permissions.
