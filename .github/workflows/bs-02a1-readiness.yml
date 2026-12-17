@@ -84,6 +84,10 @@ jobs:
           "$P" -B -O -m unittest discover -s "$LAB" -p test_smoke.py -v
           "$P" -B -m unittest discover -s "$STUDY" -p test_readiness.py -v
           "$P" -B -O -m unittest discover -s "$STUDY" -p test_readiness.py -v
+          "$P" -B -m unittest discover -s "$STUDY" -p test_qualification.py -v
+          "$P" -B -O -m unittest discover -s "$STUDY" -p test_qualification.py -v
+          "$P" -I -B "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-normal.json"
+          "$P" -I -B -O "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-optimized.json"
           "$P" -B "$STUDY/study_plan.py" --output "$RUNNER_TEMP/bs-readiness/preflight.json"
           "$P" -I -B "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/smoke-normal.json"
           "$P" -I -B -O "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/smoke-optimized.json"
@@ -99,6 +103,16 @@ jobs:
               or p["generated_observations"] != 0 or p["evaluated_queries"] != 0):
               raise SystemExit("READINESS_SCOPE_OR_SEMANTIC_MISMATCH")
           print("BS_SMOKE_SEMANTIC_RETAINED "+a["semantic_sha256"])
+          q=[json.loads((root/name).read_bytes()) for name in ("interface-normal.json","interface-optimized.json")]
+          for mode,r in enumerate(q):
+              if (r["scope"]!="OFFGRID_INTERFACE_CONFORMANCE_ONLY" or r["optimization"]!=mode
+                  or r["full_grid_executed"] is not False or r["study_result"] is not False
+                  or r["study_observations_generated"]!=0 or r["study_queries_evaluated"]!=0
+                  or r["execution_admission"]!="HOLD" or r["arm_query_slots"]!=144):
+                  raise SystemExit("INTERFACE_SCOPE_MISMATCH")
+          if q[0]["semantic_sha256"]!=q[1]["semantic_sha256"]:
+              raise SystemExit("INTERFACE_SEMANTIC_MISMATCH")
+          print("BS_INTERFACE_PARITY "+q[0]["semantic_sha256"])
           PY
       - name: Retain readiness receipts only
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f

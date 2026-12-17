@@ -26,6 +26,7 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Source integration and conformance evidence](researches/BS-RQ-001/BS-02A.0.1-source-integration.md)
 - [Independent review packet](researches/BS-RQ-001/BS-02A.0.1-independent-review-packet.md)
 - [Full-study implementation readiness (candidate)](researches/BS-RQ-001/BS-02A.1-implementation-readiness.md)
+- [Reviewer disposition & bounded implementation acceptance](researches/BS-RQ-001/BS-02A.1.1-implementation-acceptance.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles
