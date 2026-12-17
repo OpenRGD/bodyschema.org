@@ -18,6 +18,8 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Research charter](researches/BS-RQ-001/BS-01A-research-charter.md)
 - [Preliminary literature review and claim mapping](researches/BS-RQ-001/BS-01B-literature-review.md)
 - [Evidence contracts and dependencies](researches/BS-RQ-001/BS-01C-evidence-contracts.md)
+- [Comparative prior art](researches/BS-RQ-001/BS-01D-comparative-prior-art.md)
+- [Research methodology (candidate protocol)](researches/BS-RQ-001/BS-01D-research-methodology.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles

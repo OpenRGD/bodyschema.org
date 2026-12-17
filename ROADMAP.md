@@ -1,4 +1,4 @@
-# BodySchema research roadmap v0.1
+# BodySchema research roadmap v0.2
 
 Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or website release authority.
 
@@ -7,7 +7,8 @@ Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or websi
 | BS-01A | Research charter | Documentary baseline |
 | BS-01B | Literature review and scientific claim mapping | Preliminary review |
 | BS-01C | Evidence contracts and owner dependencies | Documentary reconciliation |
-| BS-01D | Comparative prior art and research methodology | Next |
+| BS-01D | [Comparative prior art](researches/BS-RQ-001/BS-01D-comparative-prior-art.md) and [research methodology](researches/BS-RQ-001/BS-01D-research-methodology.md) | Candidate protocol documented; review pending |
+| BS-01D.1 | Independent protocol review and synthetic study freeze | Next; offline planning only |
 | BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Planned; offline only |
 | BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |
 | BS-03A | First physical embodiment experiment | HOLD |
