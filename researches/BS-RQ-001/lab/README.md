@@ -26,7 +26,7 @@ Use an isolated Python 3.10 or 3.12 environment. Acquire the exact public PROPRI
 
 The output path must not exist. Source acquisition and dependency resolution are separate from offline test execution; only the direct jsonschema requirement is pinned upstream, transitive versions are logged by CI, not a confirmatory lock. No secrets or private repos needed.
 
-The narrow PR workflow runs original owner tests (CAL/RI at their original pins, Python 3.10/3.12 normal and -O) separately from BodySchema smoke tests; a green workflow is software conformance only. No deployment, scheduled workflow, cloud service or full study. Do not equate any test count with independent scientific observations.
+The narrow PR workflow runs original owner tests (CAL/RI at their original pins, Python 3.10/3.12 normal and -O) separately from BodySchema smoke tests. The runner explicitly propagates -O to the predictor, checks the child mode, and compares semantic commitments across normal and optimized runs (only optimization metadata and its enclosing prediction hash are excluded). It logs compact case summaries and retains bounded JSON receipts for 7 days as ordinary GitHub Actions artifacts. A green workflow is software conformance only. No deployment, scheduled workflow, cloud service or full study. Do not equate any test count with independent scientific observations.
 
 ## Scope left open
 

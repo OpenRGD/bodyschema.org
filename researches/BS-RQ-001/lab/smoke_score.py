@@ -62,7 +62,9 @@ def compare(p1,p2,y,a=PARAMS["a"]):
 
 def score(visible,oracle,output):
     validate_visible(visible); validate_oracle(visible,oracle)
-    fields(output,("schema","case_ref","visible_sha256","arms"))
+    fields(output,("schema","case_ref","visible_sha256","arms","optimization"))
+    need(type(output["optimization"]) is int and output["optimization"] in (0,1),
+         "unreviewed child optimization")
     need(output["schema"]=="BS-02A0-SMOKE-PREDICTION-V1" and
          output["case_ref"]==visible["case_ref"] and
          output["visible_sha256"]==digest(visible),"prediction input binding")

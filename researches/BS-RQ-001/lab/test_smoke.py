@@ -106,6 +106,12 @@ class ActualOwner(unittest.TestCase):
                           capture_output=True,timeout=10)
         self.assertNotEqual(cp.returncode,0)
 
+    def test_child_optimization_and_semantic_commitment(self):
+        self.assertEqual(self.report["environment"]["optimization"],sys.flags.optimize)
+        self.assertEqual(len(self.report["semantic_sha256"]),64)
+        for case in self.cases.values():
+            self.assertEqual(case["prediction"]["optimization"],sys.flags.optimize)
+
     def test_actual_frozen_model_does_not_cross_revision(self):
         p=self.arm("clean","B0")["predictions"][0]
         self.assertEqual(p["decision"],"ABSTAIN")

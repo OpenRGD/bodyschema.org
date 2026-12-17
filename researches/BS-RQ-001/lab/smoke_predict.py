@@ -48,7 +48,9 @@ def predict(visible, prop):
         native = api.predict_expected_response(model,q)
         validate_native(native)
         return native
+    need(sys.flags.optimize in (0,1), "unreviewed optimization level")
     output = {"schema":"BS-02A0-SMOKE-PREDICTION-V1",
+              "optimization":sys.flags.optimize,
               "case_ref":visible["case_ref"],"visible_sha256":digest(visible),"arms":{}}
     for arm in ARMS:
         frozen = arm == "B0"
