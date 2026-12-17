@@ -1,0 +1,35 @@
+# BodySchema.org
+
+**Open research on evidence-grounded robotic body knowledge.**
+
+BodySchema.org is a research initiative within the Italia Robotica / OpenRGD ecosystem. It investigates how robotic agents acquire, maintain, evaluate and revise knowledge of their own bodies through qualified sensory evidence.
+
+## Research question
+
+**BS-RQ-001 — Evidence-Grounded Body Schema Adaptation**
+
+Can a robot improve its body-state predictions after an embodiment change using independently validated, revision-bound sensory evidence?
+
+The distinction between declared, observed, calibrated, estimated and predicted body knowledge is a working framework, not a claim of scientific novelty. Body-schema learning, self-modeling and embodiment adaptation have substantial prior art.
+
+## Explore the research
+
+- [Research index](researches/README.md)
+- [Research charter](researches/BS-RQ-001/BS-01A-research-charter.md)
+- [Preliminary literature review and claim mapping](researches/BS-RQ-001/BS-01B-literature-review.md)
+- [Evidence contracts and dependencies](researches/BS-RQ-001/BS-01C-evidence-contracts.md)
+- [Research roadmap](ROADMAP.md)
+
+## Open research principles
+
+We distinguish hypotheses, published prior art, synthetic software results, reported physical observations and independently qualified experimental evidence. We preserve uncertainty, missingness, counterevidence and negative outcomes. A software test, local hash or candidate contract is not a physical validation or safety certification. Repository history is a record of research documents, not a canonical robot history or proof of experimental preregistration.
+
+Existing OpenRGD components retain their responsibilities. This repository does not implement a parallel robot runtime, calibration engine, proprioception engine, evidence store, temporal authority or CMS.
+
+## Related public projects
+
+[OpenRGD](https://github.com/OpenRGD/openrgd) · [Proprioception](https://github.com/OpenRGD/rgd-proprioception) · [Calibration](https://github.com/OpenRGD/rgd-calibration) · [Reality Ingress](https://github.com/OpenRGD/rgd-reality-ingress) · [PERIPH](https://github.com/OpenRGD/rgd-periph) · [Robot Chronograf](https://github.com/RobotChronograf/chronograf-spec)
+
+## Status
+
+Research programme v0.1, 2026-12-17. Preliminary documentary research only. No original empirical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
