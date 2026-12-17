@@ -4,10 +4,12 @@ Research is organized by stable research question identifier. Each directory may
 
 | Question | Scope | Status |
 | --- | --- | --- |
-| [BS-RQ-001](BS-RQ-001/BS-01A-research-charter.md) | Evidence-Grounded Body Schema Adaptation | Comparative prior art and [candidate methodology](BS-RQ-001/BS-01D-research-methodology.md) documented; independent review pending; no original physical result |
+| [BS-RQ-001](BS-RQ-001/BS-01A-research-charter.md) | Evidence-Grounded Body Schema Adaptation | [Candidate synthetic study freeze](BS-RQ-001/BS-01D.1-synthetic-study-freeze.md) documented; independent review and full study HOLD; no original physical result |
 
 ## Document policy
 
 Use English, stable identifiers and dated status statements. Cite public primary sources and exact source revisions. Distinguish published work from preprints and our own hypotheses. Do not equate synthetic results with physical measurements, source integration with runtime adoption, or public visibility with independent review. Publish only material suitable for public disclosure; do not include credentials, private records, restricted raw data or links to private trackers. Respect upstream licenses and research data permissions.
 
 BS-RQ-001 current documents: [charter](BS-RQ-001/BS-01A-research-charter.md), [literature review](BS-RQ-001/BS-01B-literature-review.md), [evidence contracts](BS-RQ-001/BS-01C-evidence-contracts.md), [comparative prior art](BS-RQ-001/BS-01D-comparative-prior-art.md), [candidate methodology](BS-RQ-001/BS-01D-research-methodology.md).
+
+BS-01D.1: [critical protocol review](BS-RQ-001/BS-01D.1-protocol-review.md), [candidate synthetic study freeze](BS-RQ-001/BS-01D.1-synthetic-study-freeze.md), [configuration constants](BS-RQ-001/BS-01D.1-synthetic-config.json). No execution or independent acceptance claimed.

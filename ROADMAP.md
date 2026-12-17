@@ -1,4 +1,4 @@
-# BodySchema research roadmap v0.2
+# BodySchema research roadmap v0.3
 
 Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or website release authority.
 
@@ -8,8 +8,9 @@ Snapshot: 2026-12-17. Proposed sequencing; no experimental, operational or websi
 | BS-01B | Literature review and scientific claim mapping | Preliminary review |
 | BS-01C | Evidence contracts and owner dependencies | Documentary reconciliation |
 | BS-01D | [Comparative prior art](researches/BS-RQ-001/BS-01D-comparative-prior-art.md) and [research methodology](researches/BS-RQ-001/BS-01D-research-methodology.md) | Candidate protocol documented; review pending |
-| BS-01D.1 | Independent protocol review and synthetic study freeze | Next; offline planning only |
-| BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Planned; offline only |
+| BS-01D.1 | [Critical protocol review](researches/BS-RQ-001/BS-01D.1-protocol-review.md) and [candidate synthetic freeze](researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md) | Internal review and design lock documented; independent review HOLD |
+| BS-02A.0 | Offline harness and conformance preparation | Next; tiny disjoint smoke cases only, full grid HOLD |
+| BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Full study HOLD pending independent review and implementation freeze; offline only |
 | BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |
 | BS-03A | First physical embodiment experiment | HOLD |
 | BS-03B | Results, reproducibility and negative evidence | HOLD |

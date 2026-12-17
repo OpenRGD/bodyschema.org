@@ -20,6 +20,8 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Evidence contracts and dependencies](researches/BS-RQ-001/BS-01C-evidence-contracts.md)
 - [Comparative prior art](researches/BS-RQ-001/BS-01D-comparative-prior-art.md)
 - [Research methodology (candidate protocol)](researches/BS-RQ-001/BS-01D-research-methodology.md)
+- [Critical protocol review](researches/BS-RQ-001/BS-01D.1-protocol-review.md)
+- [Candidate synthetic study freeze](researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles

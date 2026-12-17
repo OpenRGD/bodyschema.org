@@ -1,0 +1,103 @@
+{
+  "study_id": "BS-RQ-001-SYN-01",
+  "version": "0.1",
+  "status": "PRE_EXECUTION_CANDIDATE_INDEPENDENT_REVIEW_HOLD",
+  "evidence": "SYNTHETIC_ONLY",
+  "generated": false,
+  "executed": false,
+  "independent_review": false,
+  "preregistered": false,
+  "physical_authorized": false,
+  "parent_commit": "7cca048e14c434a2e94c4a43acf44d62ca760a18",
+  "prop_commit": "348f86fd97fa19fd911e0ca4a6bc82079416e16a",
+  "cal_fixture_pin": "466a3e1fb24648a6d75d91435a0e439883af0ce0",
+  "ri_fixture_pin": "5372f758df79c93fc887f3858d878635447f4a4d",
+  "design": {
+    "type": "FINITE_DETERMINISTIC_GRID",
+    "scenarios": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "blocks_per_scenario": 32,
+    "phase_rows": {
+      "FIT": 8,
+      "REVIEW": 12,
+      "COUNTER": 6,
+      "FINAL": 8
+    },
+    "primary_scenarios": [
+      "S1",
+      "S2",
+      "S4"
+    ],
+    "primary_weight": "equal_scenario_equal_block_equal_scheduled_row",
+    "total_blocks": 224,
+    "total_scheduled_rows": 7616,
+    "total_final_rows": 1792,
+    "primary_blocks": 96,
+    "primary_final_rows": 768,
+    "random_sampling": false
+  },
+  "arms": [
+    "B0",
+    "A000",
+    "A100",
+    "A010",
+    "A110",
+    "A111"
+  ],
+  "primary_contrast": [
+    "A000",
+    "A111"
+  ],
+  "primary_arm_aliases": {
+    "B1": "A000",
+    "B2": "A111"
+  },
+  "parameters_mrad": {
+    "applied_input": 400,
+    "initial_state": 0,
+    "nominal_base": 200,
+    "base_variation": 10,
+    "change_magnitude": 40,
+    "noise_step": 2,
+    "shared_bias": 35,
+    "clean_witness_perturbation": 20,
+    "Q_max_abs_difference": 12,
+    "C_max_mean_abs_difference": 20,
+    "proposal_min_abs_change": 15,
+    "correct_proposal_max_target_error": 20,
+    "loss_cap": 100,
+    "abstention_cost": 40,
+    "abstention_cost_sensitivity": [
+      0,
+      20,
+      60,
+      100
+    ],
+    "material_gain": 5,
+    "conditional_paired_mae_gain": 5,
+    "error_exceedance": 50
+  },
+  "parameters_other": {
+    "scale_change_fraction": "1/4",
+    "min_fit_rows": 2,
+    "min_counter_comparable_rows": 2,
+    "stale_review_rows": [
+      4,
+      8
+    ],
+    "minimum_B2_coverage": "3/4",
+    "maximum_coverage_loss": "1/10",
+    "minimum_common_coverage": "3/4",
+    "maximum_wrong_proposal_rate_controls": "1/10",
+    "maximum_control_wrong_rate_increase": "1/20",
+    "maximum_correct_proposal_rate_decrease": "1/10"
+  },
+  "authority": "None; documentary mirror only. Full generator and analysis rules in BS-01D.1-synthetic-study-freeze.md. If inconsistent, STOP."
+}
