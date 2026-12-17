@@ -1,0 +1,108 @@
+name: BS-02A.0 bounded smoke conformance
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'researches/BS-RQ-001/lab/**'
+      - '.github/workflows/bs-02a0-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenRGD/rgd-proprioception
+          ref: 348f86fd97fa19fd911e0ca4a6bc82079416e16a
+          path: _owners/prop
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenRGD/rgd-calibration
+          ref: 466a3e1fb24648a6d75d91435a0e439883af0ce0
+          path: _owners/cal
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenRGD/rgd-reality-ingress
+          ref: 5372f758df79c93fc887f3858d878635447f4a4d
+          path: _owners/ri
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Acquire pinned owner test requirement and verify commits
+        shell: bash
+        run: |
+          set -eu
+          test "$(git -C _owners/prop rev-parse HEAD)" = 348f86fd97fa19fd911e0ca4a6bc82079416e16a
+          test "$(git -C _owners/cal rev-parse HEAD)" = 466a3e1fb24648a6d75d91435a0e439883af0ce0
+          test "$(git -C _owners/ri rev-parse HEAD)" = 5372f758df79c93fc887f3858d878635447f4a4d
+          test "$(git -C _owners/cal hash-object contracts/position-observation.v0.1.schema.json)" = 36c8ced9a6c940d56212174803b7c01e2d8c959d
+          test "$(git -C _owners/ri hash-object contracts/consumer-observation-ref.v0.1-candidate.schema.json)" = 3d92e074e71593bf6db0a735394c628ea131668d
+          python -m pip install -r _owners/prop/requirements-test.txt
+          python -m pip freeze
+          git rev-parse HEAD
+      - name: Unchanged upstream conformance (separate)
+        shell: bash
+        run: |
+          set -eu
+          export PYTHONDONTWRITEBYTECODE=1
+          export PYTHONPATH="$PWD/_owners/prop/src:$PWD/_owners/ri/src"
+          export PROP_CAL_SCHEMA="$PWD/_owners/cal/contracts/position-observation.v0.1.schema.json"
+          export PROP_RI_SCHEMA="$PWD/_owners/ri/contracts/consumer-observation-ref.v0.1-candidate.schema.json"
+          cd _owners/prop
+          python -B -m unittest discover -s tests -v
+          python -B -O -m unittest discover -s tests -v
+      - name: BS-02A.0 fixed smoke cases only
+        shell: bash
+        run: |
+          set -eu
+          export BS_PROP_CHECKOUT="$PWD/_owners/prop"
+          LAB=researches/BS-RQ-001/lab
+          python -B -m unittest discover -s "$LAB" -p test_smoke.py -v
+          python -B -O -m unittest discover -s "$LAB" -p test_smoke.py -v
+          python -I -B "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-02a0-smoke.json"
+          python -I -B -O "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-02a0-smoke-optimized.json"
+          python - "$RUNNER_TEMP/bs-02a0-smoke.json" "$RUNNER_TEMP/bs-02a0-smoke-optimized.json" <<'PY'
+          import json, sys
+          with open(sys.argv[1], encoding="utf-8") as f:
+              normal = json.load(f)
+          with open(sys.argv[2], encoding="utf-8") as f:
+              optimized = json.load(f)
+          for mode, report in enumerate((normal, optimized)):
+              if (report["full_grid_executed"] is not False or report["study_result"] is not False
+                  or report["arm_query_count"] != 60 or report["environment"]["optimization"] != mode
+                  or any(c["prediction"]["optimization"] != mode for c in report["cases"])):
+                  raise SystemExit("SMOKE_SCOPE_OR_MODE_MISMATCH")
+          if normal["semantic_sha256"] != optimized["semantic_sha256"]:
+              raise SystemExit("SMOKE_SEMANTIC_MISMATCH")
+          print("SMOKE_NORMAL_OPTIMIZED_PARITY " + normal["semantic_sha256"])
+          for case in normal["cases"]:
+              print("SMOKE_CASE " + json.dumps({"case":case["visible"]["case_ref"],
+                  "arms":{arm:{"status":a["predictions"][0]["native"]["prediction_status"],
+                               "decision":a["predictions"][0]["decision"],
+                               "estimate_rad":a["positive_estimate_rad"]}
+                          for arm,a in case["prediction"]["arms"].items()},
+                  "illustrative_comparison":case["assessment"]["illustrative_comparison"]},
+                  sort_keys=True))
+          PY
+      - name: Retain bounded smoke receipts (not research data)
+        uses: actions/upload-artifact@v4
+        with:
+          name: bs-02a0-smoke-python-${{ matrix.python }}
+          path: |
+            ${{ runner.temp }}/bs-02a0-smoke.json
+            ${{ runner.temp }}/bs-02a0-smoke-optimized.json
+          if-no-files-found: error
+          retention-days: 7
