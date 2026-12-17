@@ -47,7 +47,9 @@ jobs:
           mkdir "$RUNNER_TEMP/bs-wheels" "$RUNNER_TEMP/bs-readiness"
           "$P" -m pip --disable-pip-version-check download --only-binary=:all: --no-deps --dest "$RUNNER_TEMP/bs-wheels" -r "$STUDY/requirements-candidate.txt"
           "$P" -B "$STUDY/wheel_lock.py" --requirements "$STUDY/requirements-candidate.txt" --wheelhouse "$RUNNER_TEMP/bs-wheels" --lock "$RUNNER_TEMP/bs-readiness/requirements-linux-cp312.lock" --receipt "$RUNNER_TEMP/bs-readiness/wheel-lock.json"
-          "$P" -m pip --disable-pip-version-check install --no-index --no-deps --require-hashes --find-links "$RUNNER_TEMP/bs-wheels" -r "$RUNNER_TEMP/bs-readiness/requirements-linux-cp312.lock"
+          cmp "$STUDY/requirements-linux-cp312.lock" "$RUNNER_TEMP/bs-readiness/requirements-linux-cp312.lock"
+          "$P" -m pip --disable-pip-version-check install --no-index --no-deps --require-hashes --find-links "$RUNNER_TEMP/bs-wheels" -r "$STUDY/requirements-linux-cp312.lock"
+          echo "BS_COMMITTED_WHEEL_LOCK_MATCH"
           "$P" -m pip check
           "$P" -m pip freeze
           "$P" -c 'import platform,sys; print("BS_ENV",sys.version,platform.platform(),platform.machine())'
