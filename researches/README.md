@@ -13,3 +13,5 @@ Use English, stable identifiers and dated status statements. Cite public primary
 BS-RQ-001 current documents: [charter](BS-RQ-001/BS-01A-research-charter.md), [literature review](BS-RQ-001/BS-01B-literature-review.md), [evidence contracts](BS-RQ-001/BS-01C-evidence-contracts.md), [comparative prior art](BS-RQ-001/BS-01D-comparative-prior-art.md), [candidate methodology](BS-RQ-001/BS-01D-research-methodology.md).
 
 BS-01D.1: [critical protocol review](BS-RQ-001/BS-01D.1-protocol-review.md), [candidate synthetic study freeze](BS-RQ-001/BS-01D.1-synthetic-study-freeze.md), [configuration constants](BS-RQ-001/BS-01D.1-synthetic-config.json). No execution or independent acceptance claimed.
+
+BS-02A.0: [offline harness and conformance preparation](BS-RQ-001/BS-02A.0-offline-harness.md). Fixed smoke cases only; no full study or independent acceptance.

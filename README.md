@@ -22,6 +22,7 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Research methodology (candidate protocol)](researches/BS-RQ-001/BS-01D-research-methodology.md)
 - [Critical protocol review](researches/BS-RQ-001/BS-01D.1-protocol-review.md)
 - [Candidate synthetic study freeze](researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md)
+- [Offline smoke harness (candidate)](researches/BS-RQ-001/BS-02A.0-offline-harness.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles

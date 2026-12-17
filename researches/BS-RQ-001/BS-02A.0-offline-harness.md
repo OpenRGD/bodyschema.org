@@ -1,0 +1,9 @@
+# BS-02A.0 — Offline harness and conformance preparation
+
+Date: 2026-12-17. **Candidate implementation for review; no SYN-01 run.** Based on BS-01D.1 design commit aaf110b4e0dbdc884253f6a9fa55adf32a29730e. See [lab](lab/README.md).
+
+Five fixed, separately authored smoke cases (clean adaptation, stale-lineage witness, disagreeing sensor witness, counterevidence withholding, missing/empty fit) with two scheduled query opportunities each, six arms, at most 60 arm-query slots per receipt. These are not observations from SYN-01. The actual owner fit and prediction functions are invoked without alteration. The oracle is excluded from predictor input; this is data-flow separation, not trusted blinded custody. Score bounds are exact rationals and separate from native decisions. All native authority flags preserved. Actual native reserved-validation and provenance checks stay in the separately rerun upstream conformance suite. 
+
+Acceptance required: exact source pin and blob checks, strict phase and query identity, input-only predictor subprocess, empty training native abstention, cross-revision native refusal, optional Q/R/C reason separation, counter-withheld result with original native status, reference-missing interval bounds, exact arithmetic and denominators, unexpected errors refused, full mode absent. Review CI receipt against exact candidate head; no PASS inferred from source inspection alone. Local environment here could not resolve github.com and has a different Python/jsonschema than the upstream test environment, so do not claim local upstream tests. The candidate PR uses bounded ordinary GitHub Actions for source and smoke conformance, not a physical or scientific execution. 
+
+Next: exact-head software acceptance then independent protocol review and full-study implementation/freeze. No full-grid generator or result, no physical access, no upstream source, CMS or deployment changes. Research conclusions and external review remain HOLD.

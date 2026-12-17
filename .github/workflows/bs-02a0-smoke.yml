@@ -1,0 +1,76 @@
+name: BS-02A.0 bounded smoke conformance
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'researches/BS-RQ-001/lab/**'
+      - '.github/workflows/bs-02a0-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenRGD/rgd-proprioception
+          ref: 348f86fd97fa19fd911e0ca4a6bc82079416e16a
+          path: _owners/prop
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenRGD/rgd-calibration
+          ref: 466a3e1fb24648a6d75d91435a0e439883af0ce0
+          path: _owners/cal
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenRGD/rgd-reality-ingress
+          ref: 5372f758df79c93fc887f3858d878635447f4a4d
+          path: _owners/ri
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Acquire pinned owner test requirement and verify commits
+        shell: bash
+        run: |
+          set -eu
+          test "$(git -C _owners/prop rev-parse HEAD)" = 348f86fd97fa19fd911e0ca4a6bc82079416e16a
+          test "$(git -C _owners/cal rev-parse HEAD)" = 466a3e1fb24648a6d75d91435a0e439883af0ce0
+          test "$(git -C _owners/ri rev-parse HEAD)" = 5372f758df79c93fc887f3858d878635447f4a4d
+          test "$(git -C _owners/cal hash-object contracts/position-observation.v0.1.schema.json)" = 36c8ced9a6c940d56212174803b7c01e2d8c959d
+          test "$(git -C _owners/ri hash-object contracts/consumer-observation-ref.v0.1-candidate.schema.json)" = 3d92e074e71593bf6db0a735394c628ea131668d
+          python -m pip install -r _owners/prop/requirements-test.txt
+          python -m pip freeze
+          git rev-parse HEAD
+      - name: Unchanged upstream conformance (separate)
+        shell: bash
+        run: |
+          set -eu
+          export PYTHONDONTWRITEBYTECODE=1
+          export PYTHONPATH="$PWD/_owners/prop/src:$PWD/_owners/ri/src"
+          export PROP_CAL_SCHEMA="$PWD/_owners/cal/contracts/position-observation.v0.1.schema.json"
+          export PROP_RI_SCHEMA="$PWD/_owners/ri/contracts/consumer-observation-ref.v0.1-candidate.schema.json"
+          cd _owners/prop
+          python -B -m unittest discover -s tests -v
+          python -B -O -m unittest discover -s tests -v
+      - name: BS-02A.0 fixed smoke cases only
+        shell: bash
+        run: |
+          set -eu
+          export BS_PROP_CHECKOUT="$PWD/_owners/prop"
+          LAB=researches/BS-RQ-001/lab
+          python -B -m unittest discover -s "$LAB" -p test_smoke.py -v
+          python -B -O -m unittest discover -s "$LAB" -p test_smoke.py -v
+          python -I -B "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-02a0-smoke.json"
+          python -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["full_grid_executed"] is False and d["study_result"] is False and d["arm_query_count"] == 60' "$RUNNER_TEMP/bs-02a0-smoke.json"
