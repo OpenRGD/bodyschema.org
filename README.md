@@ -42,6 +42,8 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Frozen research corpus and reproducibility audit](docs/editorial/BS-CLOSE-01A-corpus-freeze.md)
 - [Editorial evidence map](docs/editorial/BS-CLOSE-01A-editorial-evidence-map.md)
 - [First-edition editorial commissioning](docs/editorial/BS-04A-commissioning.md)
+- [First-edition editorial foundation](docs/editorial/BS-04A-editorial-foundation.md)
+- [Editorial content manifest](docs/editorial/BS-04A-content-manifest.json)
 - [Research-to-portal roadmap](ROADMAP.md)
 
 ## Open research principles
@@ -60,4 +62,4 @@ Existing OpenRGD components retain their responsibilities. This repository does 
 
 ## Status
 
-First-edition research/portal planning baseline v1.0, 2026-12-18. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 through EXP-05). The launch corpus is frozen for editorial drafting at EXP-01–05; actual receipt integrity and arithmetic audit complete. No new exploratory studies required before the initial informational portal. Editorial rights, attribution, CMS admission and release remain pending. Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
+First-edition research/portal planning baseline v1.0, 2026-12-18. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 through EXP-05). The launch corpus is frozen for editorial drafting at EXP-01–05; actual receipt integrity and arithmetic audit complete. No new exploratory studies required before the initial informational portal. Six articles, five study pages and five supporting English pages are internally checked drafts. Owner editorial approval, rights, attribution, CMS admission and release remain pending. Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.

@@ -45,3 +45,5 @@ EXP-05: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-05-results.md), [
 First public edition: [research scope and corpus boundary](../RESEARCH-SCOPE.md), [portal plan](../docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md), [roadmap v1.0](../ROADMAP.md). No new experiment on the proposed launch critical path.
 
 BS-CLOSE-01A: [corpus freeze and audit](../docs/editorial/BS-CLOSE-01A-corpus-freeze.md), [manifest](../docs/editorial/BS-CLOSE-01A-corpus-manifest.json), [editorial evidence map](../docs/editorial/BS-CLOSE-01A-editorial-evidence-map.md), [BS-04A commissioning](../docs/editorial/BS-04A-commissioning.md). Corpus v1 frozen for editorial drafting only; no scientific acceptance or portal release.
+
+BS-04A: [editorial foundation](../docs/editorial/BS-04A-editorial-foundation.md) · [content manifest](../docs/editorial/BS-04A-content-manifest.json). Six articles, five study pages and five supporting pages drafted and internally checked; no independent scientific or portal release approval.

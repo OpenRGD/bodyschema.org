@@ -1,0 +1,1347 @@
+{
+  "id": "BS-04A-EDITORIAL-PACKAGE-V1",
+  "prepared": "2026-12-18",
+  "status": "INTERNALLY_CHECKED_DRAFTS_OWNER_DISPOSITION_PENDING",
+  "source_baseline": "86e67c6ba8b5c25900fbba67aabe7cca569bd8c7",
+  "corpus_manifest": {
+    "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+    "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+  },
+  "evidence_map": {
+    "path": "docs/editorial/BS-CLOSE-01A-editorial-evidence-map.json",
+    "git_blob_sha1": "02ae93b5c7fd72f936c5f2178e9aec81b0363439"
+  },
+  "content_language": "en",
+  "navigation": [
+    "HOME",
+    "KNOWLEDGE",
+    "RESEARCH",
+    "METHODOLOGY",
+    "ABOUT"
+  ],
+  "pages": [
+    {
+      "id": "HOME",
+      "route_candidate": "/",
+      "title": "How robots know their own bodies",
+      "description": "Explore how robots represent, interpret and revise body knowledge, with an explicit distinction between literature and synthetic research.",
+      "language": "en",
+      "content_type": "Portal introduction",
+      "source": {
+        "path": "docs/editorial/v1/home.md",
+        "git_blob_sha1": "50b33c37b9d2ac33e7d341554ed0c62c86eb01f4"
+      },
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C08",
+        "C24",
+        "C25"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        },
+        {
+          "path": "RESEARCH-SCOPE.md",
+          "git_blob_sha1": "6766aa8f6b3644555a1773164b6a80a48cc83fe7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "HOME",
+          "whitespace_tokens": 445,
+          "local_links": 5,
+          "external_link_occurrences": 1,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "KNOWLEDGE",
+      "route_candidate": "/knowledge/",
+      "title": "Knowledge — Understanding Robotic Body Schemas",
+      "description": "Five pillars and a concise glossary for robotic body representation, perception, knowledge, adaptation and validation.",
+      "language": "en",
+      "content_type": "Working framework and reading guide",
+      "source": {
+        "path": "docs/editorial/v1/knowledge.md",
+        "git_blob_sha1": "5c5c1eb543450ee256b6b9d434a47f34f47705b3"
+      },
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C25"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "RESEARCH-SCOPE.md",
+          "git_blob_sha1": "6766aa8f6b3644555a1773164b6a80a48cc83fe7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "KNOWLEDGE",
+          "whitespace_tokens": 516,
+          "local_links": 9,
+          "external_link_occurrences": 0,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "BS-E01",
+      "route_candidate": "/knowledge/what-is-a-robot-body-schema/",
+      "title": "What Is a Robot Body Schema?",
+      "description": "A functional introduction to robotic body representation, perception and prediction, grounded in established literature.",
+      "language": "en",
+      "content_type": "Literature-based introduction",
+      "source": {
+        "path": "docs/editorial/v1/BS-E01.md",
+        "git_blob_sha1": "f90f0fcfd6dd8a5f2307bebea87a924c2062b275"
+      },
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C24"
+      ],
+      "bibliography_ids": [
+        "L01",
+        "L03",
+        "L06"
+      ],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "BS-E01",
+          "whitespace_tokens": 811,
+          "local_links": 5,
+          "external_link_occurrences": 6,
+          "bibliography_mappings": 3,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "BS-E02",
+      "route_candidate": "/knowledge/body-and-body-knowledge/",
+      "title": "The Difference Between a Robot's Body and Its Knowledge of the Body",
+      "description": "Distinguish declared, observed, calibrated, estimated and predicted knowledge and their scope.",
+      "language": "en",
+      "content_type": "Working framework",
+      "source": {
+        "path": "docs/editorial/v1/BS-E02.md",
+        "git_blob_sha1": "2845ec80d8cf82719c8a5db762a6b82f81123ea4"
+      },
+      "claim_ids": [
+        "C02",
+        "C25"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "RESEARCH-SCOPE.md",
+          "git_blob_sha1": "6766aa8f6b3644555a1773164b6a80a48cc83fe7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "BS-E02",
+          "whitespace_tokens": 800,
+          "local_links": 7,
+          "external_link_occurrences": 0,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "BS-E03",
+      "route_candidate": "/knowledge/embodiment-change/",
+      "title": "When a Robot's Body Changes",
+      "description": "Explore changes in robot embodiment and why a prediction residual alone does not establish a physical change.",
+      "language": "en",
+      "content_type": "Literature-based introduction",
+      "source": {
+        "path": "docs/editorial/v1/BS-E03.md",
+        "git_blob_sha1": "a609a94f85f9d561023f163d88184e7c1fb788aa"
+      },
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C24"
+      ],
+      "bibliography_ids": [
+        "L02",
+        "L03",
+        "L04",
+        "L07"
+      ],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "BS-E03",
+          "whitespace_tokens": 749,
+          "local_links": 4,
+          "external_link_occurrences": 8,
+          "bibliography_mappings": 4,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "BS-E04",
+      "route_candidate": "/knowledge/proprioception-and-ground-truth/",
+      "title": "Proprioception Is Not Ground Truth",
+      "description": "Understand measurement uncertainty, dependent errors, missing references and the limitations of witness agreement.",
+      "language": "en",
+      "content_type": "Literature and synthetic exploratory illustration",
+      "source": {
+        "path": "docs/editorial/v1/BS-E04.md",
+        "git_blob_sha1": "b1a80ec65d54c3bd2916e26b3e387b4ac5148c58"
+      },
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C07",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C14"
+      ],
+      "bibliography_ids": [
+        "L05",
+        "L08",
+        "L11"
+      ],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-01-results.json",
+          "git_blob_sha1": "06c8f178dca6433c0ed5155da7103a90fcb40bb5"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.json",
+          "git_blob_sha1": "3346246dc50c75cd49a6fba58dd204e22c0a4e80"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-design.md",
+          "git_blob_sha1": "442ff5176651ed3535a4b71e9edcb62dedcb6d25"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "BS-E04",
+          "whitespace_tokens": 893,
+          "local_links": 7,
+          "external_link_occurrences": 6,
+          "bibliography_mappings": 3,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "BS-E05",
+      "route_candidate": "/knowledge/invalidation-and-adaptation/",
+      "title": "Learning When Body Knowledge Is No Longer Valid",
+      "description": "Competing explanations, conditional correction, evidence seeking and the limits of robustness.",
+      "language": "en",
+      "content_type": "Conceptual and synthetic exploratory synthesis",
+      "source": {
+        "path": "docs/editorial/v1/BS-E05.md",
+        "git_blob_sha1": "5baef9d484b04b97322e98497779aad541d58d99"
+      },
+      "claim_ids": [
+        "C06",
+        "C07",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "bibliography_ids": [
+        "L09",
+        "L10",
+        "L11"
+      ],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-results.json",
+          "git_blob_sha1": "94673811d4037e6cdf541ca4632af891ff185a65"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-challenge-cases.json",
+          "git_blob_sha1": "f10e792b2a5299984c625370e952f30f57984732"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-results.json",
+          "git_blob_sha1": "4953e0e0a266af27b46f30f89ec1ef6fb0f5ff74"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-challenge-cases.json",
+          "git_blob_sha1": "fabcb0de96e9b2e3ea7dd2676be8289da49be0f6"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.json",
+          "git_blob_sha1": "d7f996d25f73fab5482ccfd0ccea4b17dc5400b4"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-challenge-cases.json",
+          "git_blob_sha1": "164e654f66bdbeaef66be51b09b43ab108c3f960"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md",
+          "git_blob_sha1": "1337982b5839b2818ff9edaf5582b3a29f3f396f"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md",
+          "git_blob_sha1": "5008cd14a9635d33cd037df19ef64e8384f08fd8"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "BS-E05",
+          "whitespace_tokens": 1089,
+          "local_links": 9,
+          "external_link_occurrences": 5,
+          "bibliography_mappings": 3,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "RESEARCH",
+      "route_candidate": "/research/",
+      "title": "Research — Evidence-Grounded Body Knowledge",
+      "description": "Five exploratory studies and the unresolved original research question, with transparent evidence status.",
+      "language": "en",
+      "content_type": "Programme index",
+      "source": {
+        "path": "docs/editorial/v1/research.md",
+        "git_blob_sha1": "ea54a821eeb3e153690f043b96f973d26c5fbc84"
+      },
+      "claim_ids": [
+        "C08",
+        "C23",
+        "C24"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "RESEARCH",
+          "whitespace_tokens": 403,
+          "local_links": 9,
+          "external_link_occurrences": 0,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "BS-E06",
+      "route_candidate": "/research/bs-rq-001/",
+      "title": "Evidence-Grounded Body Schema Adaptation: An Exploratory Research Programme",
+      "description": "Methods, findings and limits of five deterministic experiments on body knowledge.",
+      "language": "en",
+      "content_type": "Executed synthetic exploratory synthesis",
+      "source": {
+        "path": "docs/editorial/v1/BS-E06.md",
+        "git_blob_sha1": "6f0d3f66b73a7d8a15a55e09437a5ce9dfb50fd3"
+      },
+      "claim_ids": [
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25"
+      ],
+      "bibliography_ids": [
+        "L09",
+        "L10",
+        "L11"
+      ],
+      "source_references": [
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-01-results.json",
+          "git_blob_sha1": "06c8f178dca6433c0ed5155da7103a90fcb40bb5"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.json",
+          "git_blob_sha1": "3346246dc50c75cd49a6fba58dd204e22c0a4e80"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-design.md",
+          "git_blob_sha1": "442ff5176651ed3535a4b71e9edcb62dedcb6d25"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-results.json",
+          "git_blob_sha1": "94673811d4037e6cdf541ca4632af891ff185a65"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-challenge-cases.json",
+          "git_blob_sha1": "f10e792b2a5299984c625370e952f30f57984732"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-results.json",
+          "git_blob_sha1": "4953e0e0a266af27b46f30f89ec1ef6fb0f5ff74"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-challenge-cases.json",
+          "git_blob_sha1": "fabcb0de96e9b2e3ea7dd2676be8289da49be0f6"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.json",
+          "git_blob_sha1": "d7f996d25f73fab5482ccfd0ccea4b17dc5400b4"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-challenge-cases.json",
+          "git_blob_sha1": "164e654f66bdbeaef66be51b09b43ab108c3f960"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md",
+          "git_blob_sha1": "1337982b5839b2818ff9edaf5582b3a29f3f396f"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md",
+          "git_blob_sha1": "5008cd14a9635d33cd037df19ef64e8384f08fd8"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "RESEARCH-SCOPE.md",
+          "git_blob_sha1": "6766aa8f6b3644555a1773164b6a80a48cc83fe7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "BS-E06",
+          "whitespace_tokens": 1322,
+          "local_links": 15,
+          "external_link_occurrences": 6,
+          "bibliography_mappings": 3,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "EXP-01",
+      "route_candidate": "/research/bs-rq-001/exp-01/",
+      "title": "EXP-01 — Evidence Qualification and the Limits of Agreement",
+      "description": "Study of witness screening, shared bias and missing references.",
+      "language": "en",
+      "content_type": "Executed synthetic exploratory study",
+      "source": {
+        "path": "docs/editorial/v1/EXP-01.md",
+        "git_blob_sha1": "08ac2b65647771162fff8028b3f8999f9b7670cd"
+      },
+      "claim_ids": [
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-01-results.json",
+          "git_blob_sha1": "06c8f178dca6433c0ed5155da7103a90fcb40bb5"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md",
+          "git_blob_sha1": "c8ea053dab1c2716389d195a943a11a8485e1df7"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-01-results.md",
+          "git_blob_sha1": "07d84604baf08b183fa4bc3a9e4871e09b1cf327"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "EXP-01",
+          "whitespace_tokens": 683,
+          "local_links": 7,
+          "external_link_occurrences": 2,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "EXP-02",
+      "route_candidate": "/research/bs-rq-001/exp-02/",
+      "title": "EXP-02 — Witness Dependence, Common-Mode Error and Identifiability",
+      "description": "Third-witness comparison, selectivity and observational aliases.",
+      "language": "en",
+      "content_type": "Executed synthetic exploratory study",
+      "source": {
+        "path": "docs/editorial/v1/EXP-02.md",
+        "git_blob_sha1": "9f1259de3310c67ea9465321a9837fa552eb6c51"
+      },
+      "claim_ids": [
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.json",
+          "git_blob_sha1": "3346246dc50c75cd49a6fba58dd204e22c0a4e80"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-design.md",
+          "git_blob_sha1": "442ff5176651ed3535a4b71e9edcb62dedcb6d25"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.md",
+          "git_blob_sha1": "9132e77bf7cb114a42dd801f21a5c357d834c13a"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "EXP-02",
+          "whitespace_tokens": 710,
+          "local_links": 10,
+          "external_link_occurrences": 2,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "EXP-03",
+      "route_candidate": "/research/bs-rq-001/exp-03/",
+      "title": "EXP-03 — Competing Explanations, Identifiability and Selective Adaptation",
+      "description": "Conditional feasible-set correction and failures under false model assumptions.",
+      "language": "en",
+      "content_type": "Executed synthetic exploratory study",
+      "source": {
+        "path": "docs/editorial/v1/EXP-03.md",
+        "git_blob_sha1": "1f6a2141ed00bd92ea8f1d54196c803532c21506"
+      },
+      "claim_ids": [
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-results.json",
+          "git_blob_sha1": "94673811d4037e6cdf541ca4632af891ff185a65"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-challenge-cases.json",
+          "git_blob_sha1": "f10e792b2a5299984c625370e952f30f57984732"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-design.md",
+          "git_blob_sha1": "38cbabfe3440e9f5d6b82078844958acc387806c"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-results.md",
+          "git_blob_sha1": "4114620ad2d3f16afcbdf3006dbb909e171b6b6b"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "EXP-03",
+          "whitespace_tokens": 757,
+          "local_links": 8,
+          "external_link_occurrences": 2,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "EXP-04",
+      "route_candidate": "/research/bs-rq-001/exp-04/",
+      "title": "EXP-04 — Assumption Qualification, Model Invalidation and Information Seeking",
+      "description": "Fixed and adaptive evidence acquisition with the same maximum budget.",
+      "language": "en",
+      "content_type": "Executed synthetic exploratory study",
+      "source": {
+        "path": "docs/editorial/v1/EXP-04.md",
+        "git_blob_sha1": "82ef8854cdbf505417f1bdd473d416d6009cd049"
+      },
+      "claim_ids": [
+        "C18",
+        "C19"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-results.json",
+          "git_blob_sha1": "4953e0e0a266af27b46f30f89ec1ef6fb0f5ff74"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-challenge-cases.json",
+          "git_blob_sha1": "fabcb0de96e9b2e3ea7dd2676be8289da49be0f6"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-design.md",
+          "git_blob_sha1": "7d0ea75d068bfffef7470d35642f9c33f5433e8c"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-results.md",
+          "git_blob_sha1": "ef36d1ed3c456ef73d20d804a9e78a42bda71801"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "EXP-04",
+          "whitespace_tokens": 793,
+          "local_links": 8,
+          "external_link_occurrences": 2,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "EXP-05",
+      "route_candidate": "/research/bs-rq-001/exp-05/",
+      "title": "EXP-05 — Qualification Chains, Common Causes and Risk-Adaptive Verification",
+      "description": "Declared-root robustness, adaptive acquisition and hidden common causes.",
+      "language": "en",
+      "content_type": "Executed synthetic exploratory study",
+      "source": {
+        "path": "docs/editorial/v1/EXP-05.md",
+        "git_blob_sha1": "07e1ed49f12a9802abb98a41774206349707d720"
+      },
+      "claim_ids": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.json",
+          "git_blob_sha1": "d7f996d25f73fab5482ccfd0ccea4b17dc5400b4"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-challenge-cases.json",
+          "git_blob_sha1": "164e654f66bdbeaef66be51b09b43ab108c3f960"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md",
+          "git_blob_sha1": "1337982b5839b2818ff9edaf5582b3a29f3f396f"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md",
+          "git_blob_sha1": "5008cd14a9635d33cd037df19ef64e8384f08fd8"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "EXP-05",
+          "whitespace_tokens": 997,
+          "local_links": 8,
+          "external_link_occurrences": 2,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "METHODOLOGY",
+      "route_candidate": "/methodology/",
+      "title": "Methodology — Evidence, Evaluation and Reproducibility",
+      "description": "Definitions, evaluation denominators, synthetic evidence and exact-source reproducibility.",
+      "language": "en",
+      "content_type": "Research methodology guide",
+      "source": {
+        "path": "docs/editorial/v1/methodology.md",
+        "git_blob_sha1": "6de7e0650bf5dcc396e2d890e0cf41b373b764ff"
+      },
+      "claim_ids": [
+        "C05",
+        "C08",
+        "C11",
+        "C14",
+        "C16",
+        "C22",
+        "C23",
+        "C24",
+        "C25"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-arithmetic-audit.json",
+          "git_blob_sha1": "ca4346b496db18f4914abfc512e84cdd3814682b"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-01-results.json",
+          "git_blob_sha1": "06c8f178dca6433c0ed5155da7103a90fcb40bb5"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-design.md",
+          "git_blob_sha1": "442ff5176651ed3535a4b71e9edcb62dedcb6d25"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.json",
+          "git_blob_sha1": "3346246dc50c75cd49a6fba58dd204e22c0a4e80"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-results.json",
+          "git_blob_sha1": "94673811d4037e6cdf541ca4632af891ff185a65"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md",
+          "git_blob_sha1": "1337982b5839b2818ff9edaf5582b3a29f3f396f"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md",
+          "git_blob_sha1": "5008cd14a9635d33cd037df19ef64e8384f08fd8"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        },
+        {
+          "path": "RESEARCH-SCOPE.md",
+          "git_blob_sha1": "6766aa8f6b3644555a1773164b6a80a48cc83fe7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "METHODOLOGY",
+          "whitespace_tokens": 984,
+          "local_links": 9,
+          "external_link_occurrences": 0,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "id": "ABOUT",
+      "route_candidate": "/about/",
+      "title": "About BodySchema.org",
+      "description": "The research initiative, owner boundaries and transparent research principles.",
+      "language": "en",
+      "content_type": "Project and research principles",
+      "source": {
+        "path": "docs/editorial/v1/about.md",
+        "git_blob_sha1": "3c9e3f90a51eb211beab08e6bbe2cc713cdd7980"
+      },
+      "claim_ids": [
+        "C02",
+        "C24",
+        "C25"
+      ],
+      "bibliography_ids": [],
+      "source_references": [
+        {
+          "path": "researches/BS-RQ-001/BS-01A-research-charter.md",
+          "git_blob_sha1": "30d3e3f267f3586a514e3ee5556ff88c64bb6764"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01C-evidence-contracts.md",
+          "git_blob_sha1": "19cc73b209d2a4f42f07f38a79e45824d8f11208"
+        },
+        {
+          "path": "researches/BS-RQ-001/BS-01D.1-synthetic-study-freeze.md",
+          "git_blob_sha1": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+        },
+        {
+          "path": "docs/editorial/BS-CLOSE-01A-corpus-manifest.json",
+          "git_blob_sha1": "cd678a72bbe08255b53f056888420808e9dbfa8a"
+        },
+        {
+          "path": "RESEARCH-SCOPE.md",
+          "git_blob_sha1": "6766aa8f6b3644555a1773164b6a80a48cc83fe7"
+        }
+      ],
+      "editorial_state": "INTERNALLY_CHECKED_DRAFT",
+      "independent_scientific_review": false,
+      "physical_validation": false,
+      "release_approved": false,
+      "author": null,
+      "affiliation": null,
+      "funding": null,
+      "conflicts": null,
+      "ai_disclosure": null,
+      "rights_license": null,
+      "date_published": null,
+      "date_modified_public": null,
+      "internal_review": {
+        "scope": "ASSISTANT_CONDUCTED_FACTUAL_SOURCE_AND_NUMERIC_EDITORIAL_CHECK",
+        "human_owner_review": false,
+        "independent_review": false,
+        "checks": {
+          "id": "ABOUT",
+          "whitespace_tokens": 400,
+          "local_links": 4,
+          "external_link_occurrences": 3,
+          "bibliography_mappings": 0,
+          "status": "PASS"
+        }
+      }
+    }
+  ],
+  "figure_briefs": [
+    {
+      "id": "FIG-E02-01",
+      "page": "BS-E02",
+      "type": "conceptual_flow",
+      "title": "Body, observations and knowledge",
+      "data": "Original working-framework diagram; physical body to observation, calibrated interpretation, estimate and prediction, with declared context separate.",
+      "claim_ids": [
+        "C02"
+      ],
+      "alt": "A conceptual flow from the physical body through interpreted observations to an estimate and prediction, with declared context provided separately.",
+      "source_paths": [
+        {
+          "path": "docs/editorial/v1/BS-E02.md",
+          "git_blob_sha1": "2845ec80d8cf82719c8a5db762a6b82f81123ea4"
+        }
+      ],
+      "requirements": "No measured values or physical robot image. Accessible text equivalent."
+    },
+    {
+      "id": "FIG-E04-01",
+      "page": "BS-E04",
+      "type": "conceptual_comparison",
+      "title": "Different responses, identical observations",
+      "claim_ids": [
+        "C14"
+      ],
+      "data": {
+        "units": "mrad",
+        "rows": [
+          {
+            "world": "Changed nominal response",
+            "truth": 186,
+            "bias": 0,
+            "reading": 186
+          },
+          {
+            "world": "Unchanged nominal response",
+            "truth": 150,
+            "bias": 36,
+            "reading": 186
+          }
+        ]
+      },
+      "alt": "Two constructed worlds have true responses of 186 and 150 mrad; shared bias makes both observations equal to 186 mrad.",
+      "source_paths": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.json",
+          "git_blob_sha1": "3346246dc50c75cd49a6fba58dd204e22c0a4e80"
+        }
+      ],
+      "requirements": "Clearly label noiseless illustration, no physical result."
+    },
+    {
+      "id": "FIG-EXP01-01",
+      "page": "EXP-01",
+      "type": "table_or_chart",
+      "title": "MAE and coverage by condition",
+      "claim_ids": [
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "data_source": "condition_summaries in original structured summary",
+      "alt": "The screening policy improves the mixed independent-error case but not shared bias, and abstains when witnesses are missing.",
+      "source_paths": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-01-results.json",
+          "git_blob_sha1": "06c8f178dca6433c0ed5155da7103a90fcb40bb5"
+        }
+      ],
+      "requirements": "Keep missing MAE null and coverage next to every error. Include missing-reference interval."
+    },
+    {
+      "id": "FIG-EXP02-01",
+      "page": "EXP-02",
+      "type": "table_or_chart",
+      "title": "Bias transmission and common-support gain",
+      "claim_ids": [
+        "C12",
+        "C13"
+      ],
+      "data_source": "marginals where factor=lambda; compare A111 and A111T",
+      "alt": "At full bias transmission, the paired common-support MAE gain is zero even though the stricter policy has lower coverage.",
+      "source_paths": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-02-results.json",
+          "git_blob_sha1": "3346246dc50c75cd49a6fba58dd204e22c0a4e80"
+        }
+      ],
+      "requirements": "λ is not correlation. Show full vs conditional coverage and paired gain."
+    },
+    {
+      "id": "FIG-EXP03-01",
+      "page": "EXP-03",
+      "type": "interval_diagram",
+      "title": "Conditional feasible projections",
+      "claim_ids": [
+        "C15",
+        "C17"
+      ],
+      "data_source": "case x096 vs x097, REVIEW delta projection",
+      "alt": "The same numerical observations admit a narrow or wide projection of body response depending on the declared coupling.",
+      "source_paths": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-03-cases-lambda-0.json",
+          "git_blob_sha1": "f9bdc7d49170749df667093f4fb6a80c030c0b5c"
+        }
+      ],
+      "requirements": "Use exact case bounds, label projections not full feasible intervals or confidence intervals."
+    },
+    {
+      "id": "FIG-EXP04-01",
+      "page": "EXP-04",
+      "type": "table_or_chart",
+      "title": "Acquisition coverage, credits and loss",
+      "claim_ids": [
+        "C18",
+        "C19"
+      ],
+      "data_source": "summary.factorial.policies.B5 and B6",
+      "alt": "Adaptive allocation accepts 90 rather than 81 of 108 blocks, uses 198 rather than 216 credits and has identical conditional MAE; deception controls still fail.",
+      "source_paths": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-04-results.json",
+          "git_blob_sha1": "4953e0e0a266af27b46f30f89ec1ef6fb0f5ff74"
+        }
+      ],
+      "requirements": "Show equal maximum budget, different actual credits, separate challenge group."
+    },
+    {
+      "id": "FIG-EXP05-01",
+      "page": "EXP-05",
+      "type": "table_or_chart",
+      "title": "Declared-root verification and false robust acceptances",
+      "claim_ids": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "data_source": "summary.factorial and summary.challenges P0-P3",
+      "alt": "Adaptive P3 improves coverage over P2 on the valid factorial grid, but has nine false robust acceptances compared with four in the separate challenge and alias set.",
+      "source_paths": [
+        {
+          "path": "researches/BS-RQ-001/BS-RQ-001-EXP-05-results.json",
+          "git_blob_sha1": "d7f996d25f73fab5482ccfd0ccea4b17dc5400b4"
+        }
+      ],
+      "requirements": "Separate valid factorial and adverse groups; no pooled risk percentages. Keep simpler policies in comparator table."
+    }
+  ],
+  "delivery": {
+    "cms_site_code_candidate": "bodyschema",
+    "cms_admission": "HOLD",
+    "publish": false,
+    "canonical_host_candidate": "bodyschema.org",
+    "route_status": "CANDIDATE_NOT_LIVE",
+    "public_drafts_in_git_not_portal_release": true
+  },
+  "gates": {
+    "internal_editorial_review": "PASS_BOUNDED_INTERNAL_CHECK",
+    "owner_attribution_disclosure_rights": "PENDING",
+    "independent_scientific_review": "DEFERRED",
+    "syn01_executed": false,
+    "physical_validation": false,
+    "portal_release": false
+  },
+  "notes": "Source-side editorial manifest only. Candidate paths and IDs are not canonical entity registrations or CMS write authority. Dates of draft preparation are not publication dates. Figures are specifications, not rendered images. No license, individual author identity, affiliations or funding asserted.",
+  "review_receipt": "docs/editorial/BS-04A-review-receipt.json",
+  "owner_disposition": "docs/editorial/BS-04A-owner-disposition.md"
+}

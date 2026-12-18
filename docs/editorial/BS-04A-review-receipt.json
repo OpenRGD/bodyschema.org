@@ -1,0 +1,260 @@
+{
+  "id": "BS-04A-INTERNAL-EDITORIAL-REVIEW",
+  "date": "2026-12-18",
+  "baseline": "86e67c6ba8b5c25900fbba67aabe7cca569bd8c7",
+  "verified_draft_tree": "f08fe62f5f19d2b756af138e22c04f8dc12da25f",
+  "status": "PASS_BOUNDED_INTERNAL_CHECK",
+  "content_counts": {
+    "pages": 16,
+    "foundational_articles": 6,
+    "study_records": 5,
+    "supporting_pages": 5,
+    "whitespace_tokens": 12352,
+    "local_markdown_link_occurrences": 124,
+    "bibliography_records": 11,
+    "figure_briefs": 7
+  },
+  "checks": [
+    {
+      "id": "HOME",
+      "whitespace_tokens": 445,
+      "local_links": 5,
+      "external_link_occurrences": 1,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "KNOWLEDGE",
+      "whitespace_tokens": 516,
+      "local_links": 9,
+      "external_link_occurrences": 0,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "BS-E01",
+      "whitespace_tokens": 811,
+      "local_links": 5,
+      "external_link_occurrences": 6,
+      "bibliography_mappings": 3,
+      "status": "PASS"
+    },
+    {
+      "id": "BS-E02",
+      "whitespace_tokens": 800,
+      "local_links": 7,
+      "external_link_occurrences": 0,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "BS-E03",
+      "whitespace_tokens": 749,
+      "local_links": 4,
+      "external_link_occurrences": 8,
+      "bibliography_mappings": 4,
+      "status": "PASS"
+    },
+    {
+      "id": "BS-E04",
+      "whitespace_tokens": 893,
+      "local_links": 7,
+      "external_link_occurrences": 6,
+      "bibliography_mappings": 3,
+      "status": "PASS"
+    },
+    {
+      "id": "BS-E05",
+      "whitespace_tokens": 1089,
+      "local_links": 9,
+      "external_link_occurrences": 5,
+      "bibliography_mappings": 3,
+      "status": "PASS"
+    },
+    {
+      "id": "RESEARCH",
+      "whitespace_tokens": 403,
+      "local_links": 9,
+      "external_link_occurrences": 0,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "BS-E06",
+      "whitespace_tokens": 1322,
+      "local_links": 15,
+      "external_link_occurrences": 6,
+      "bibliography_mappings": 3,
+      "status": "PASS"
+    },
+    {
+      "id": "EXP-01",
+      "whitespace_tokens": 683,
+      "local_links": 7,
+      "external_link_occurrences": 2,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "EXP-02",
+      "whitespace_tokens": 710,
+      "local_links": 10,
+      "external_link_occurrences": 2,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "EXP-03",
+      "whitespace_tokens": 757,
+      "local_links": 8,
+      "external_link_occurrences": 2,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "EXP-04",
+      "whitespace_tokens": 793,
+      "local_links": 8,
+      "external_link_occurrences": 2,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "EXP-05",
+      "whitespace_tokens": 997,
+      "local_links": 8,
+      "external_link_occurrences": 2,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "METHODOLOGY",
+      "whitespace_tokens": 984,
+      "local_links": 9,
+      "external_link_occurrences": 0,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "ABOUT",
+      "whitespace_tokens": 400,
+      "local_links": 4,
+      "external_link_occurrences": 3,
+      "bibliography_mappings": 0,
+      "status": "PASS"
+    }
+  ],
+  "study_table_checks": [
+    {
+      "id": "EXP-01",
+      "rows": 10,
+      "result": "PASS_EXACT_DISPLAYED_ROW_MATCH",
+      "tested_head_and_semantic_digest": "PASS"
+    },
+    {
+      "id": "EXP-02",
+      "rows": 3,
+      "result": "PASS_EXACT_DISPLAYED_ROW_MATCH",
+      "tested_head_and_semantic_digest": "PASS"
+    },
+    {
+      "id": "EXP-03",
+      "rows": 8,
+      "result": "PASS_EXACT_DISPLAYED_ROW_MATCH",
+      "tested_head_and_semantic_digest": "PASS"
+    },
+    {
+      "id": "EXP-04",
+      "rows": 10,
+      "result": "PASS_EXACT_DISPLAYED_ROW_MATCH",
+      "tested_head_and_semantic_digest": "PASS"
+    },
+    {
+      "id": "EXP-05",
+      "rows": 18,
+      "result": "PASS_EXACT_DISPLAYED_ROW_MATCH",
+      "tested_head_and_semantic_digest": "PASS"
+    }
+  ],
+  "study_table_rows_checked": 49,
+  "source_rechecks": [
+    {
+      "id": "L01",
+      "url": "https://dblp.org/rec/journals/tamd/HoffmannMASLP10",
+      "access_scope": "Metadata plus author abstract/excerpts; review, not new experiment.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17110570/",
+      "access_scope": "Author abstract; structural alteration and gait adaptation.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19665561/",
+      "access_scope": "Author abstract and publisher abstract; kinematic learning and predictive validity.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L04",
+      "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2016.00007/full",
+      "access_scope": "Publisher abstract and results sections; distinguish simulated quantitative and real qualitative evaluation.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L05",
+      "url": "https://doi.org/10.1016/j.rcim.2021.102250",
+      "access_scope": "Publisher abstract and calibration methods; complementary constraints and laser-tracker reference.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38091427/",
+      "access_scope": "Author abstract; proprioceptive information graphs and morphology.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L07",
+      "url": "https://www.nature.com/articles/s44182-025-00031-6",
+      "access_scope": "Publisher abstract and indexed anomaly section; direct full-page reopen failed, indexed source supported bounded statement.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L08",
+      "url": "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e",
+      "access_scope": "Official edition metadata and scope; algebraic variance identity not a new metrological procedure.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L09",
+      "url": "https://doi.org/10.1016/j.arcontrol.2013.04.002",
+      "access_scope": "Publisher abstract; bounded-error identifiability.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L10",
+      "url": "https://doi.org/10.1016/j.automatica.2014.03.016",
+      "access_scope": "Publisher abstract; separating inputs and control objectives.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    },
+    {
+      "id": "L11",
+      "url": "https://openaccess.city.ac.uk/id/eprint/1627/",
+      "access_scope": "Institutional abstract and bibliographic record; dependent failures in diverse systems.",
+      "status": "TARGETED_CHECK_NOT_FULL_SYSTEMATIC_REVIEW"
+    }
+  ],
+  "review_scope": "Assistant-conducted internal editorial and factual/source review; exact title/route/source/claim binding, local link targets, bibliography mapping, selected numeric tables re-derived from frozen structured summaries, explicit scope and limitations; no new experiments, no independent review, no full systematic review or formal peer review. Numeric tables round display values to at most four decimals and coverage to at most two; exact source fractions remain linked. 12,352 is a whitespace-token count of Markdown including tables/links, not an exact prose word count.",
+  "pending": [
+    "Owner approval of exact texts, author/contributor attribution, affiliations, funding and conflicts, AI disclosure, licensing and redistribution.",
+    "Actual visual assets and accessibility review in portal design/build; figure briefs only.",
+    "Public source projection, CMS admission, host/domain acceptance and release. No CMS writes or deployment.",
+    "External durable archive custody still not confirmed."
+  ],
+  "independent_scientific_review": false,
+  "scientific_acceptance": false,
+  "physical_validation": false,
+  "syn01_executed": false,
+  "portal_release_approved": false
+}
