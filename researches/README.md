@@ -25,3 +25,5 @@ BS-02A.1.1: [bounded implementation acceptance](BS-RQ-001/BS-02A.1.1-implementat
 BS-02A.2: [implementation wiring and separate exploratory probe](BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md). Reviewer recruitment deferred; SYN-01 remains HOLD.
 
 EXP-01: [executed synthetic exploratory results](BS-RQ-001/BS-RQ-001-EXP-01-results.md), [log-derived result summary](BS-RQ-001-EXP-01-results.json). No physical evidence or independent review; SYN-01 unexecuted.
+
+EXP-02: [witness dependence & identifiability design](BS-RQ-001/BS-RQ-001-EXP-02-design.md). Separate exploratory scope; SYN-01 remains HOLD.
