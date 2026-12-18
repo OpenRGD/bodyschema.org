@@ -28,6 +28,9 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
              ("fixture.bsprobe04",425):tuple("q"+str(i).zfill(3) for i in range(128))}
     for suffix in ("d4","d5","d6"):
         domains[("fixture.bsprobe04"+suffix,425)]=domains[("fixture.bsprobe04",425)]
+    domains[("fixture.bsprobe05",450)]=tuple("v"+str(i).zfill(3) for i in range(138))
+    for suffix in ("d0","d1","d2","d3"):
+        domains[("fixture.bsprobe05"+suffix,450)]=domains[("fixture.bsprobe05",450)]
     need((namespace,applied_mrad) in domains,"unreviewed fixture domain")
     need(type(visible["case_ref"]) is str and
          visible["case_ref"] in domains[(namespace,applied_mrad)],"unreviewed fixture identity")
@@ -63,6 +66,8 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
     arm_set=(EXTENDED_ARMS if namespace in ("fixture.bsprobe02","fixture.bsprobe03","fixture.bsprobe04")
              else ("B0","A000") if namespace in ("fixture.bsprobe03d","fixture.bsprobe04d4",
                                                 "fixture.bsprobe04d5","fixture.bsprobe04d6") else ARMS)
+    if namespace=="fixture.bsprobe05" or namespace in tuple("fixture.bsprobe05d"+str(i) for i in range(4)):
+        arm_set=("B0","A000")
     for arm in arm_set:
         frozen = arm == "B0"
         q,r,c,t = policy_flags(arm)

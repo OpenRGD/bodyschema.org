@@ -1,4 +1,4 @@
-# BodySchema research roadmap v0.15
+# BodySchema research roadmap v0.16
 
 Snapshot: 2026-12-18. Proposed sequencing; no experimental, operational or website release authority.
 
@@ -17,7 +17,7 @@ Snapshot: 2026-12-18. Proposed sequencing; no experimental, operational or websi
 | EXP-02 | [Witness dependence, common-mode error & identifiability](researches/BS-RQ-001/BS-RQ-001-EXP-02-results.md) | Executed exploratory study; positive, negative and selective-adaptation findings |
 | EXP-03 | [Competing explanations, identifiability certificates & selective adaptation](researches/BS-RQ-001/BS-RQ-001-EXP-03-results.md) | Executed exploratory study; conditional correction and false-assumption failures |
 | EXP-04 | [Assumption qualification, model invalidation & information-seeking body schema](researches/BS-RQ-001/BS-RQ-001-EXP-04-results.md) | Executed exploratory study; targeted evidence acquisition and deceptive qualification failures |
-| EXP-05 | Qualification chains, common-cause challenges & risk-adaptive verification | Next; exploratory only, no physical or SYN-01 admission |
+| EXP-05 | [Qualification chains, common-cause challenges & risk-adaptive verification](researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md) | Fixed exploratory design; exact-head results pending |
 | BS-02A.1.2 | Independent reviewer return & full implementation freeze | Deferred by owner; independent review and SYN-01 execution HOLD |
 | BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Full study HOLD pending independent review and implementation freeze; offline only |
 | BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |
