@@ -24,18 +24,22 @@ BS-02A.1.1: [bounded implementation acceptance](BS-RQ-001/BS-02A.1.1-implementat
 
 BS-02A.2: [implementation wiring and separate exploratory probe](BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md). Reviewer recruitment deferred; SYN-01 remains HOLD.
 
-EXP-01: [executed synthetic exploratory results](BS-RQ-001/BS-RQ-001-EXP-01-results.md), [log-derived result summary](BS-RQ-001-EXP-01-results.json). No physical evidence or independent review; SYN-01 unexecuted.
+EXP-01: [executed synthetic exploratory results](BS-RQ-001/BS-RQ-001-EXP-01-results.md), [log-derived result summary](BS-RQ-001/BS-RQ-001-EXP-01-results.json). No physical evidence or independent review; SYN-01 unexecuted.
 
 EXP-02: [witness dependence & identifiability design](BS-RQ-001/BS-RQ-001-EXP-02-design.md). Separate exploratory scope; SYN-01 remains HOLD.
 
 EXP-02: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-02-results.md), [exact compact summary](BS-RQ-001/BS-RQ-001-EXP-02-results.json), [24 mrad strata](BS-RQ-001/BS-RQ-001-EXP-02-strata-24mrad.json), [48 mrad strata](BS-RQ-001/BS-RQ-001-EXP-02-strata-48mrad.json). All seven arms; SYN-01 remains HOLD.
 
-EXP-03: [competing explanations and selective adaptation](BS-RQ-001-EXP-03-design.md). Synthetic exploratory only; SYN-01 HOLD.
+EXP-03: [competing explanations and selective adaptation](BS-RQ-001/BS-RQ-001-EXP-03-design.md). Synthetic exploratory only; SYN-01 HOLD.
 
-EXP-03: [executed exploratory results](BS-RQ-001-EXP-03-results.md), [exact compact results and strata](BS-RQ-001-EXP-03-results.json), [case summaries lambda 0](BS-RQ-001-EXP-03-cases-lambda-0.json), [lambda 1/2](BS-RQ-001-EXP-03-cases-lambda-half.json), [lambda 1](BS-RQ-001-EXP-03-cases-lambda-1.json), [challenge cases](BS-RQ-001-EXP-03-challenge-cases.json). No independent review; SYN-01 remains HOLD.
+EXP-03: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-03-results.md), [exact compact results and strata](BS-RQ-001/BS-RQ-001-EXP-03-results.json), [case summaries lambda 0](BS-RQ-001/BS-RQ-001-EXP-03-cases-lambda-0.json), [lambda 1/2](BS-RQ-001/BS-RQ-001-EXP-03-cases-lambda-half.json), [lambda 1](BS-RQ-001/BS-RQ-001-EXP-03-cases-lambda-1.json), [challenge cases](BS-RQ-001/BS-RQ-001-EXP-03-challenge-cases.json). No independent review; SYN-01 remains HOLD.
 
-EXP-04: [assumption qualification and information-seeking design](BS-RQ-001-EXP-04-design.md). Synthetic exploratory only; SYN-01 HOLD.
+EXP-04: [assumption qualification and information-seeking design](BS-RQ-001/BS-RQ-001-EXP-04-design.md). Synthetic exploratory only; SYN-01 HOLD.
 
-EXP-04: [executed exploratory results](BS-RQ-001-EXP-04-results.md), [exact compact results and strata](BS-RQ-001-EXP-04-results.json), [case summaries lambda 0](BS-RQ-001-EXP-04-cases-lambda-0.json), [lambda 1/2](BS-RQ-001-EXP-04-cases-lambda-half.json), [lambda 1](BS-RQ-001-EXP-04-cases-lambda-1.json), [challenge cases](BS-RQ-001-EXP-04-challenge-cases.json). No independent review; SYN-01 remains HOLD.
+EXP-04: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-04-results.md), [exact compact results and strata](BS-RQ-001/BS-RQ-001-EXP-04-results.json), [case summaries lambda 0](BS-RQ-001/BS-RQ-001-EXP-04-cases-lambda-0.json), [lambda 1/2](BS-RQ-001/BS-RQ-001-EXP-04-cases-lambda-half.json), [lambda 1](BS-RQ-001/BS-RQ-001-EXP-04-cases-lambda-1.json), [challenge cases](BS-RQ-001/BS-RQ-001-EXP-04-challenge-cases.json). No independent review; SYN-01 remains HOLD.
 
-EXP-05: [qualification chains and risk-adaptive verification design](BS-RQ-001-EXP-05-design.md). Synthetic exploratory only; SYN-01 HOLD.
+EXP-05: [qualification chains and risk-adaptive verification design](BS-RQ-001/BS-RQ-001-EXP-05-design.md). Synthetic exploratory only; SYN-01 HOLD.
+
+EXP-05: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-05-results.md), [exact compact results and strata](BS-RQ-001/BS-RQ-001-EXP-05-results.json), [case summaries lambda 0](BS-RQ-001/BS-RQ-001-EXP-05-cases-lambda-0.json), [lambda 1/2](BS-RQ-001/BS-RQ-001-EXP-05-cases-lambda-half.json), [lambda 1](BS-RQ-001/BS-RQ-001-EXP-05-cases-lambda-1.json), [challenge cases](BS-RQ-001/BS-RQ-001-EXP-05-challenge-cases.json). All 138 case summaries, 12 factorial strata. No independent review; SYN-01 remains HOLD.
+
+First public edition: [research scope and corpus boundary](../RESEARCH-SCOPE.md), [portal plan](../docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md), [roadmap v1.0](../ROADMAP.md). No new experiment on the proposed launch critical path.

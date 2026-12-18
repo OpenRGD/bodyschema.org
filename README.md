@@ -36,7 +36,11 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [EXP-04 assumption qualification design](researches/BS-RQ-001/BS-RQ-001-EXP-04-design.md)
 - [EXP-04 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-04-results.md)
 - [EXP-05 qualification chains design](researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md)
-- [Research roadmap](ROADMAP.md)
+- [EXP-05 qualification chains design](researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md)
+- [EXP-05 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md)
+- [Research scope and first-edition boundary](RESEARCH-SCOPE.md)
+- [Initial public portal plan](docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md)
+- [Research-to-portal roadmap](ROADMAP.md)
 
 ## Open research principles
 
@@ -50,4 +54,4 @@ Existing OpenRGD components retain their responsibilities. This repository does 
 
 ## Status
 
-Research programme v0.1, 2026-12-17. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01, EXP-02, EXP-03 and EXP-04). Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
+First-edition research/portal planning baseline v1.0, 2026-12-18. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 through EXP-05). The proposed launch corpus is EXP-01–05; new exploratory studies are not required before the initial informational portal. Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.

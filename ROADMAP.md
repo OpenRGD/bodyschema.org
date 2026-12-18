@@ -1,6 +1,25 @@
-# BodySchema research roadmap v0.16
+# BodySchema roadmap v1.0 — Research corpus to public portal
 
-Snapshot: 2026-12-18. Proposed sequencing; no experimental, operational or website release authority.
+Snapshot: 2026-12-18. **Proposed v1 launch-planning baseline, not scientific validation or release authorization.** [Research scope](RESEARCH-SCOPE.md) · [Initial portal plan](docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md).
+
+## Decision boundary
+
+EXP-01–05 form the proposed first exploratory corpus. Freeze this research scope for the initial portal; do not require EXP-06, SYN-01, independent review or a physical experiment to prepare a truthful informational edition. No new exploratory study on the launch critical path. Corrections and evidence audit are permitted; stronger unsubstantiated claims are withheld, not made a release dependency. Independent review and physical admission are still required for their original scientific/operational purposes.
+
+## Launch critical path
+
+| Step | Milestone | Output | Dependency / current status |
+| --- | --- | --- | --- |
+| 1 | BS-CLOSE-01A — Research Corpus Freeze & Editorial Evidence Map | Five-study verified source/claim inventory, limitations, durable reproducibility plan | Next; EXP-05 integrated, audit/owner disposition pending |
+| 2 | BS-04A — Scientific Editorial Foundation | Six English articles and five study evidence records, supporting copy, verified references and owner editorial/rights disposition | After scope freeze; draft preparation can overlap |
+| 3 | BS-PUBLIC-01A — Information Architecture & Visual Identity | Approved sitemap, distinct scholarly design, reusable templates, accessibility/metadata plan | In parallel with editorial work |
+| 4 | BS-04B / BS-PUBLIC-01B — Shared CMS Admission & Protected Portal Build | Owner-qualified site/projection and protected read-only frontend | Admission and build HOLD; reuse shared CMS; separate explicit static informational decision only if needed |
+| 5 | BS-PUBLIC-01C — Release Candidate & Anonymous Acceptance | Exact build, authorized content scope, functional/public/negative route and privacy checks, rollback | After approved content/build |
+| 6 | BS-PUBLIC-01D — Public Informational Release | Approved domain/TLS/canonical cutover and public acceptance, optional separate approved index submission | HOLD until owner release decision and technical acceptance |
+
+BS-04C (scientific publication acceptance) remains a separate future gate for formal scientific publication; it is not silently satisfied by BS-PUBLIC-01D. Initial portal pages may communicate exploratory work without independent scientific review only with accurate labeling, owner-approved informational scope and all relevant delivery gates satisfied.
+
+## Research history (documentary/software/exploratory milestones)
 
 | Milestone | Scope | Status |
 | --- | --- | --- |
@@ -17,23 +36,21 @@ Snapshot: 2026-12-18. Proposed sequencing; no experimental, operational or websi
 | EXP-02 | [Witness dependence, common-mode error & identifiability](researches/BS-RQ-001/BS-RQ-001-EXP-02-results.md) | Executed exploratory study; positive, negative and selective-adaptation findings |
 | EXP-03 | [Competing explanations, identifiability certificates & selective adaptation](researches/BS-RQ-001/BS-RQ-001-EXP-03-results.md) | Executed exploratory study; conditional correction and false-assumption failures |
 | EXP-04 | [Assumption qualification, model invalidation & information-seeking body schema](researches/BS-RQ-001/BS-RQ-001-EXP-04-results.md) | Executed exploratory study; targeted evidence acquisition and deceptive qualification failures |
-| EXP-05 | [Qualification chains, common-cause challenges & risk-adaptive verification](researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md) | Fixed exploratory design; exact-head results pending |
-| BS-02A.1.2 | Independent reviewer return & full implementation freeze | Deferred by owner; independent review and SYN-01 execution HOLD |
-| BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Full study HOLD pending independent review and implementation freeze; offline only |
-| BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |
-| BS-03A | First physical embodiment experiment | HOLD |
+| EXP-05 | [Qualification chains, common-cause challenges & risk-adaptive verification](researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md) | Executed and integrated; conditional robustness and hidden-dependency failures |
+
+## Parallel and post-launch research backlog
+
+| Milestone | Scope | State |
+| --- | --- | --- |
+| EXP-06 | Dependency graph uncertainty & bounded trust | Deferred until after first portal; requires separate design and decision |
+| BS-02A.1.2 | Independent reviewer return & full implementation freeze | Deferred by owner; independent disposition HOLD |
+| BS-02A | Original SYN-01 protocol and full synthetic adaptation study | HOLD; not executed; review and implementation admission unchanged |
+| BS-02B | Independent review and physical feasibility/admission | Planned; no positive evidence admission |
+| BS-03A | First qualified physical embodiment experiment | HOLD |
 | BS-03B | Results, reproducibility and negative evidence | HOLD |
-| BS-04A | Scientific editorial foundation | Planned; drafts distinguished from publications |
-| BS-04B | Shared CMS and portal admission | HOLD |
-| BS-04C | Scientific publication acceptance | HOLD |
-| BS-05 | Multi-embodiment replication | Planned after first result |
+| BS-04C | Formal scientific publication acceptance | HOLD; no peer review inferred from portal |
+| BS-05 | Multi-embodiment replication | After first qualified result |
 
-## Parallel engineering dependencies
+Existing owner dependencies remain as in [BS-01C](researches/BS-RQ-001/BS-01C-evidence-contracts.md). Native source and CAL/RI/EVOL/Chronograf applicability, action-response authority and trusted custody are separate from the informational release. Maintain evidence maturity and the shared CMS/central canonical entity ownership; no duplicate authorities.
 
-Use existing owner workstreams: PERIPH-HW-01 and the native producer, RI-A04B, CAL-SCHEMA-01E.3B.2B/E.3C, EVOL/Foundation applicability, Chronograf qualified temporal relationships and PROP-0.1D.5.2B. Action-conditioned research additionally requires the Operation/Somatic applied-input and outcome boundary. Trusted durable robot knowledge consolidation requires Physics/History custody. These are distinct from the ability to prepare offline research methodology.
-
-A passive supplied observation is the proposed first physical qualification target, not a demonstration of improved prediction. A full experiment requires a defined estimand, comparator and data split, an independent reference, uncertainty and missingness treatment, appropriate authorization and independent review.
-
-## Editorial direction
-
-Proposed topics: body schema foundations; body versus body knowledge; embodiment change; proprioception versus ground truth; invalidation of stale body knowledge; evidence-grounded adaptation. Research documents in GitHub remain explicitly labelled by evidence maturity. Any future site delivery uses the shared scientific CMS, not an independent publication system.
+**Next development: BS-CLOSE-01A — Research Corpus Freeze & Editorial Evidence Map.** No new experiment or deployment in this planning checkpoint.
