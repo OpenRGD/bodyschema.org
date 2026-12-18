@@ -44,6 +44,8 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [First-edition editorial commissioning](docs/editorial/BS-04A-commissioning.md)
 - [First-edition editorial foundation](docs/editorial/BS-04A-editorial-foundation.md)
 - [Editorial content manifest](docs/editorial/BS-04A-content-manifest.json)
+- [Anatomical Atlas visual identity](docs/portal/BS-PUBLIC-01A-visual-identity.md)
+- [Protected portal build and pending CMS admission](docs/portal/BS-PUBLIC-01B-acceptance.md)
 - [Research-to-portal roadmap](ROADMAP.md)
 
 ## Open research principles

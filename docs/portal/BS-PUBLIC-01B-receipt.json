@@ -1,0 +1,68 @@
+{
+  "id": "BS-PUBLIC-01B",
+  "date": "2026-12-18",
+  "state": "PROTECTED_STAGING_READY_CMS_HOLD",
+  "design": {
+    "pr": 8,
+    "tested_head": "545da4537dc34bb0efcb2b225e62ae4bf287a37f",
+    "merge": "05acf7daacea63a9b9892f6f1ea9cc99f79c6c34",
+    "adopted_for_implementation_by_successor_request": true
+  },
+  "source": {
+    "pr": 9,
+    "tested_head": "9f6c2bf2372bfbae5787037d50cb19e67eefd2e6",
+    "merge": "47796d42f7c3df3a56fa735dd2a9e7d9625b1eec",
+    "tree": "558c3c876b8d6a748d962c9d277b312336b459d6",
+    "ci_run": 50369548103,
+    "job": 155392529140,
+    "ci": "SUCCESS",
+    "offline_cms_tests": 6,
+    "html_pages": 16,
+    "figures": 7,
+    "local_links_assets": 380,
+    "anchors": 112,
+    "chromium_page_viewports": 48,
+    "production_draft_build": "REFUSED"
+  },
+  "hosting": {
+    "provider": "Vercel",
+    "project": "bodyschema",
+    "preview_url": "https://bodyschema-gin38og2f-equipecreative.vercel.app",
+    "target": "staging",
+    "state": "READY",
+    "provider_authentication": "ALL_DEPLOYMENTS",
+    "provider_protection_readback": "PASS",
+    "git_auto_link": false,
+    "custom_domains_attached": false,
+    "share_bypass_created": false,
+    "hosted_build_log": "PASS",
+    "anonymous_http_check": "UNAVAILABLE_DNS_IN_EXECUTION_ENVIRONMENT",
+    "authenticated_hosted_browser_check": "PENDING_OWNER",
+    "initial_provider_target_attempt": {
+      "target": "production",
+      "state": "ERROR",
+      "guard": "HOLD: hosted draft build allowed only in Vercel Preview",
+      "public_release": false
+    }
+  },
+  "cms": {
+    "identity_collision_count": 0,
+    "domain_collision_count": 0,
+    "observed_gateway": "cms.fn_read_scoped_editorial_gateway_v1",
+    "route_post_candidates": 11,
+    "structural_pages": 5,
+    "owner_handoff": "SENT_EXISTING_CENTRAL_REVIEW_LANE",
+    "registration": "HOLD",
+    "real_grant": false,
+    "imported_contents": 0,
+    "actual_delivery": false,
+    "db_mutated": false
+  },
+  "gates": {
+    "owner_editorial_rights": "PENDING",
+    "public_release": false,
+    "scientific_acceptance": false,
+    "independent_review": false,
+    "syn01_executed": false
+  }
+}
