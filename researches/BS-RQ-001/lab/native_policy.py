@@ -22,7 +22,9 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
     domains={("fixture.bs02a0",250):("clean","lineage","witness","counter","empty"),
              ("fixture.bs02a11",275):("fractional","withhold","insufficient"),
              ("fixture.bsprobe01",325):tuple("p"+str(i).zfill(2) for i in range(20)),
-             ("fixture.bsprobe02",350):tuple("e"+str(i).zfill(3) for i in range(227))}
+             ("fixture.bsprobe02",350):tuple("e"+str(i).zfill(3) for i in range(227)),
+             ("fixture.bsprobe03",375):tuple("x"+str(i).zfill(3) for i in range(116)),
+             ("fixture.bsprobe03d",375):tuple("x"+str(i).zfill(3) for i in range(116))}
     need((namespace,applied_mrad) in domains,"unreviewed fixture domain")
     need(type(visible["case_ref"]) is str and
          visible["case_ref"] in domains[(namespace,applied_mrad)],"unreviewed fixture identity")
@@ -55,7 +57,9 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
         return native
     need(sys.flags.optimize in (0,1), "unreviewed optimization level")
     output = {}
-    for arm in (EXTENDED_ARMS if namespace=="fixture.bsprobe02" else ARMS):
+    arm_set=(EXTENDED_ARMS if namespace in ("fixture.bsprobe02","fixture.bsprobe03")
+             else ("B0","A000") if namespace=="fixture.bsprobe03d" else ARMS)
+    for arm in arm_set:
         frozen = arm == "B0"
         q,r,c,t = policy_flags(arm)
         phase = "fit" if frozen else "review"

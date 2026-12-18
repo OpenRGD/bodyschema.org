@@ -25,3 +25,7 @@ Shared packet assembly and manifest/report primitives; separate exploratory BS-R
 ## EXP-02
 
 A third-witness exploratory policy A111T uses the same native fit/predict and Q/R/C logic with an additional development witness. Fixed design and report in `exp02_*.py`, no study-grid invocation. See [design](../BS-RQ-001-EXP-02-design.md).
+
+## EXP-03
+
+Exact conditional feasible sets and explicitly derived synthetic correction, using the existing native estimator. See [design](../BS-RQ-001-EXP-03-design.md). No physical authority or SYN-01 invocation.

@@ -1,4 +1,4 @@
-# BodySchema research roadmap v0.11
+# BodySchema research roadmap v0.12
 
 Snapshot: 2026-12-18. Proposed sequencing; no experimental, operational or website release authority.
 
@@ -15,7 +15,7 @@ Snapshot: 2026-12-18. Proposed sequencing; no experimental, operational or websi
 | BS-02A.1.1 | [Reviewer disposition & bounded implementation acceptance](researches/BS-RQ-001/BS-02A.1.1-implementation-acceptance.md) | Off-grid interface conformance PASS; independent disposition HOLD |
 | BS-02A.2 | [Implementation wiring and exploratory probe](researches/BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md) | Source integrated; [EXP-01 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-01-results.md), including negative cases |
 | EXP-02 | [Witness dependence, common-mode error & identifiability](researches/BS-RQ-001/BS-RQ-001-EXP-02-results.md) | Executed exploratory study; positive, negative and selective-adaptation findings |
-| EXP-03 | Competing explanations, identifiability certificates & selective adaptation | Next; exploratory only, no physical or SYN-01 admission |
+| EXP-03 | [Competing explanations, identifiability certificates & selective adaptation](researches/BS-RQ-001/BS-RQ-001-EXP-03-design.md) | Fixed exploratory design; exact-head results pending |
 | BS-02A.1.2 | Independent reviewer return & full implementation freeze | Deferred by owner; independent review and SYN-01 execution HOLD |
 | BS-02A | Synthetic adaptation and replay conformance, reusing PROPRIO | Full study HOLD pending independent review and implementation freeze; offline only |
 | BS-02B | Independent review and physical feasibility/admission | Planned; physical gates held |

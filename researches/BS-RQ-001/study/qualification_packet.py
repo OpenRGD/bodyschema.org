@@ -93,7 +93,7 @@ def normalized_oracle(visible,oracle):
             "change_mrad":rational(oracle["change_mrad"]),
             "reference":{k:rational(v,optional=True) for k,v in oracle["reference"].items()}}
 
-def verify_policy_output(visible,output,raw_digest,*,prediction_schema=PREDICTION_SCHEMA,third=False):
+def verify_policy_output(visible,output,raw_digest,*,prediction_schema=PREDICTION_SCHEMA,third=False,arms=None):
     """Check policy bookkeeping independently of fitting; score is separate.
 
     No security/authenticity claim. Do not silently count errors as abstentions.
@@ -103,7 +103,7 @@ def verify_policy_output(visible,output,raw_digest,*,prediction_schema=PREDICTIO
          and output["visible_sha256"]==raw_digest
          and type(output["optimization"]) is int and output["optimization"] in (0,1),
          "output binding")
-    fields(output["arms"],EXTENDED_ARMS if third else ARMS)
+    fields(output["arms"],arms if arms is not None else EXTENDED_ARMS if third else ARMS)
     for arm,a in output["arms"].items():
         fields(a,("model_ref","estimates","positive_estimate_rad","attempts",
                   "counter_pass","counter_rows","predictions"))
