@@ -29,3 +29,7 @@ A third-witness exploratory policy A111T uses the same native fit/predict and Q/
 ## EXP-03
 
 Exact conditional feasible sets and explicitly derived synthetic correction, using the existing native estimator. See [design](../BS-RQ-001-EXP-03-design.md). No physical authority or SYN-01 invocation.
+
+## EXP-04
+
+Bounded synthetic evidence broker, fixed-order and structural acquisition policies, qualification/invalidation and native prediction with derived lineage. See [design](../BS-RQ-001-EXP-04-design.md). No real stimulus, device access or SYN-01 invocation.

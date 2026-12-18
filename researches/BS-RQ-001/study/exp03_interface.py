@@ -15,18 +15,18 @@ def normalize(bundle):
     return normalize_packet(bundle["visible"],schema=SCHEMA,cases=CASES,
                             ref_factory=refs,applied=INPUT,third=True)
 
-def derive(bundle,review):
+def derive(bundle,review,*,ref_factory=derived_refs,derived_schema=DERIVED_SCHEMA):
     """Bias midpoint computed on REVIEW only; no refit on COUNTER or truth."""
     need(review["narrow"],"correction not bounded")
     c=sum(map(F,review["bias_bounds"]))/2
     raw=bundle["visible"]
     packet={k:raw[k] for k in ("case_ref","fit_revision","target_revision")}
-    packet["schema"]=DERIVED_SCHEMA
+    packet["schema"]=derived_schema
     lineage=[]
     for phase in PHASES:
         packet[phase]=[]
         for i,row in enumerate(raw[phase]):
-            new={**derived_refs(raw["case_ref"],phase,i),"revision":row["revision"]}
+            new={**ref_factory(raw["case_ref"],phase,i),"revision":row["revision"]}
             offset=c if phase=="review" else F(0)
             if phase=="queries":
                 new.update(input_mrad=row["input_mrad"],before_mrad=row["before_mrad"])

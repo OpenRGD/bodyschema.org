@@ -33,3 +33,5 @@ EXP-02: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-02-results.md), [
 EXP-03: [competing explanations and selective adaptation](BS-RQ-001-EXP-03-design.md). Synthetic exploratory only; SYN-01 HOLD.
 
 EXP-03: [executed exploratory results](BS-RQ-001-EXP-03-results.md), [exact compact results and strata](BS-RQ-001-EXP-03-results.json), [case summaries lambda 0](BS-RQ-001-EXP-03-cases-lambda-0.json), [lambda 1/2](BS-RQ-001-EXP-03-cases-lambda-half.json), [lambda 1](BS-RQ-001-EXP-03-cases-lambda-1.json), [challenge cases](BS-RQ-001-EXP-03-challenge-cases.json). No independent review; SYN-01 remains HOLD.
+
+EXP-04: [assumption qualification and information-seeking design](BS-RQ-001-EXP-04-design.md). Synthetic exploratory only; SYN-01 HOLD.

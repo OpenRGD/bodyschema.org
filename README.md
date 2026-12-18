@@ -33,6 +33,7 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [EXP-02 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-02-results.md)
 - [EXP-03 conditional identifiability design](researches/BS-RQ-001/BS-RQ-001-EXP-03-design.md)
 - [EXP-03 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-03-results.md)
+- [EXP-04 assumption qualification design](researches/BS-RQ-001/BS-RQ-001-EXP-04-design.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles
