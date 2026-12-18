@@ -1,0 +1,134 @@
+name: BS-02A.1 readiness only
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'researches/BS-RQ-001/study/**'
+      - '.github/workflows/bs-02a1-readiness.yml'
+permissions:
+  contents: read
+jobs:
+  readiness:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: OpenRGD/rgd-proprioception
+          ref: 348f86fd97fa19fd911e0ca4a6bc82079416e16a
+          path: _owners/prop
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: OpenRGD/rgd-calibration
+          ref: 466a3e1fb24648a6d75d91435a0e439883af0ce0
+          path: _owners/cal
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: OpenRGD/rgd-reality-ingress
+          ref: 5372f758df79c93fc887f3858d878635447f4a4d
+          path: _owners/ri
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.16'
+      - name: Acquire exact candidate wheelhouse and verify hashes
+        shell: bash
+        run: |
+          set -eu
+          STUDY=researches/BS-RQ-001/study
+          python -m venv "$RUNNER_TEMP/bs-venv"
+          P="$RUNNER_TEMP/bs-venv/bin/python"
+          mkdir "$RUNNER_TEMP/bs-wheels" "$RUNNER_TEMP/bs-readiness"
+          "$P" -m pip --disable-pip-version-check download --only-binary=:all: --no-deps --dest "$RUNNER_TEMP/bs-wheels" -r "$STUDY/requirements-candidate.txt"
+          "$P" -B "$STUDY/wheel_lock.py" --requirements "$STUDY/requirements-candidate.txt" --wheelhouse "$RUNNER_TEMP/bs-wheels" --lock "$RUNNER_TEMP/bs-readiness/requirements-linux-cp312.lock" --receipt "$RUNNER_TEMP/bs-readiness/wheel-lock.json"
+          cmp "$STUDY/requirements-linux-cp312.lock" "$RUNNER_TEMP/bs-readiness/requirements-linux-cp312.lock"
+          "$P" -m pip --disable-pip-version-check install --no-index --no-deps --require-hashes --find-links "$RUNNER_TEMP/bs-wheels" -r "$STUDY/requirements-linux-cp312.lock"
+          echo "BS_COMMITTED_WHEEL_LOCK_MATCH"
+          "$P" -m pip check
+          "$P" -m pip freeze
+          "$P" -c 'import platform,sys; print("BS_ENV",sys.version,platform.platform(),platform.machine())'
+          "$P" -m pip --version
+          git rev-parse HEAD
+      - name: Verify unchanged owner suite (separate)
+        shell: bash
+        run: |
+          set -eu
+          P="$RUNNER_TEMP/bs-venv/bin/python"
+          test "$(git -C _owners/prop rev-parse HEAD)" = 348f86fd97fa19fd911e0ca4a6bc82079416e16a
+          test "$(git -C _owners/cal rev-parse HEAD)" = 466a3e1fb24648a6d75d91435a0e439883af0ce0
+          test "$(git -C _owners/ri rev-parse HEAD)" = 5372f758df79c93fc887f3858d878635447f4a4d
+          test "$(git -C _owners/cal hash-object contracts/position-observation.v0.1.schema.json)" = 36c8ced9a6c940d56212174803b7c01e2d8c959d
+          test "$(git -C _owners/ri hash-object contracts/consumer-observation-ref.v0.1-candidate.schema.json)" = 3d92e074e71593bf6db0a735394c628ea131668d
+          export PYTHONDONTWRITEBYTECODE=1
+          export PYTHONPATH="$PWD/_owners/prop/src:$PWD/_owners/ri/src"
+          export PROP_CAL_SCHEMA="$PWD/_owners/cal/contracts/position-observation.v0.1.schema.json"
+          export PROP_RI_SCHEMA="$PWD/_owners/ri/contracts/consumer-observation-ref.v0.1-candidate.schema.json"
+          cd _owners/prop
+          "$P" -B -m unittest discover -s tests -v
+          "$P" -B -O -m unittest discover -s tests -v
+      - name: Existing smoke and disjoint readiness checks
+        shell: bash
+        run: |
+          set -eu
+          P="$RUNNER_TEMP/bs-venv/bin/python"
+          export BS_PROP_CHECKOUT="$PWD/_owners/prop"
+          LAB=researches/BS-RQ-001/lab
+          STUDY=researches/BS-RQ-001/study
+          "$P" -B -m unittest discover -s "$LAB" -p test_smoke.py -v
+          "$P" -B -O -m unittest discover -s "$LAB" -p test_smoke.py -v
+          "$P" -B -m unittest discover -s "$STUDY" -p test_readiness.py -v
+          "$P" -B -O -m unittest discover -s "$STUDY" -p test_readiness.py -v
+          "$P" -B -m unittest discover -s "$STUDY" -p test_qualification.py -v
+          "$P" -B -O -m unittest discover -s "$STUDY" -p test_qualification.py -v
+          "$P" -B -m unittest discover -s "$STUDY" -p test_probe.py -v
+          "$P" -I -B "$STUDY/probe_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/probe.json"
+          "$P" -I -B "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-normal.json"
+          "$P" -I -B -O "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-optimized.json"
+          "$P" -B "$STUDY/study_plan.py" --output "$RUNNER_TEMP/bs-readiness/preflight.json"
+          "$P" -I -B "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/smoke-normal.json"
+          "$P" -I -B -O "$LAB/run_smoke.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/smoke-optimized.json"
+          "$P" - "$RUNNER_TEMP/bs-readiness" <<'PY'
+          import json, pathlib, sys
+          root=pathlib.Path(sys.argv[1])
+          a=json.loads((root/"smoke-normal.json").read_bytes())
+          b=json.loads((root/"smoke-optimized.json").read_bytes())
+          p=json.loads((root/"preflight.json").read_bytes())
+          if (a["semantic_sha256"] != b["semantic_sha256"]
+              or a["semantic_sha256"] != "4684310c276731b03c312ea18272bab5f82f08ebfcf2543bd6636389eaffe175"
+              or any(x["full_grid_executed"] is not False for x in (a,b,p))
+              or p["generated_observations"] != 0 or p["evaluated_queries"] != 0):
+              raise SystemExit("READINESS_SCOPE_OR_SEMANTIC_MISMATCH")
+          print("BS_SMOKE_SEMANTIC_RETAINED "+a["semantic_sha256"])
+          q=[json.loads((root/name).read_bytes()) for name in ("interface-normal.json","interface-optimized.json")]
+          for mode,r in enumerate(q):
+              if (r["scope"]!="OFFGRID_INTERFACE_CONFORMANCE_ONLY" or r["optimization"]!=mode
+                  or r["full_grid_executed"] is not False or r["study_result"] is not False
+                  or r["study_observations_generated"]!=0 or r["study_queries_evaluated"]!=0
+                  or r["execution_admission"]!="HOLD" or r["arm_query_slots"]!=144):
+                  raise SystemExit("INTERFACE_SCOPE_MISMATCH")
+          if q[0]["semantic_sha256"]!=q[1]["semantic_sha256"]:
+              raise SystemExit("INTERFACE_SEMANTIC_MISMATCH")
+          print("BS_INTERFACE_PARITY "+q[0]["semantic_sha256"])
+          if q[0]["semantic_sha256"]!="faa4f3bc0dba5c92d388413886590a390821a01eb9449c779d718ecc6d750138":
+              raise SystemExit("INTERFACE_REGRESSION")
+          exp=json.loads((root/"probe.json").read_bytes())
+          if (exp["scope"]!="EXPLORATORY_SYNTHETIC_PROBE_ONLY" or exp["block_count"]!=20
+              or exp["scheduled"]!=160 or exp["arm_query_slots"]!=960
+              or exp["syn01_executed"] is not False or exp["syn01_generated"]!=0
+              or exp["syn01_evaluated"]!=0 or exp["scientific_acceptance"] is not False):
+              raise SystemExit("EXPLORATORY_SCOPE_MISMATCH")
+          print("BS_EXP_SCOPE_VERIFIED "+exp["semantic_sha256"])
+          PY
+      - name: Retain readiness receipts only
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: bs-02a1-readiness
+          path: ${{ runner.temp }}/bs-readiness/
+          retention-days: 7
+          if-no-files-found: error

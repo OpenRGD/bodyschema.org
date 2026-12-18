@@ -1,0 +1,105 @@
+{
+  "record_type": "INITIAL_ENVIRONMENT_QUALIFICATION_LOG_DERIVED",
+  "date": "2026-12-18",
+  "initial_tested_head": "ddab98d56126bb0db5ea745a0a2a4ef998d995a3",
+  "run_id": 50182645918,
+  "job_id": 154759275791,
+  "ci": "success",
+  "python": "3.12.16",
+  "platform": "BS_ENV 3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0] Linux-7.0.0-1020-azure-x86_64-with-glibc2.39 x86_64",
+  "pip": "25.0.1",
+  "wheel_lock": {
+    "status": "OBSERVED_HASH_LOCK_CANDIDATE_NOT_EXECUTION_ADMISSION",
+    "wheels": [
+      {
+        "bytes": 67548,
+        "filename": "attrs-26.1.0-py3-none-any.whl",
+        "name": "attrs",
+        "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+        "version": "26.1.0"
+      },
+      {
+        "bytes": 88462,
+        "filename": "jsonschema-4.23.0-py3-none-any.whl",
+        "name": "jsonschema",
+        "sha256": "fbadb6f8b144a8f8cf9f0b89ba94501d143e50411a1278633f56a7acf7fd5566",
+        "version": "4.23.0"
+      },
+      {
+        "bytes": 18437,
+        "filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+        "name": "jsonschema-specifications",
+        "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+        "version": "2025.9.1"
+      },
+      {
+        "bytes": 26766,
+        "filename": "referencing-0.37.0-py3-none-any.whl",
+        "name": "referencing",
+        "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+        "version": "0.37.0"
+      },
+      {
+        "bytes": 371261,
+        "filename": "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "name": "rpds-py",
+        "sha256": "addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab",
+        "version": "2026.9.1"
+      },
+      {
+        "bytes": 45571,
+        "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+        "name": "typing-extensions",
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "version": "4.16.0"
+      }
+    ]
+  },
+  "preflight": {
+    "counts": {
+      "blocks": 224,
+      "final_arm_query_slots": 10752,
+      "final_queries": 1792,
+      "groups": 896,
+      "phase_counts": {
+        "COUNTER": 1344,
+        "FINAL": 1792,
+        "FIT": 1792,
+        "REVIEW": 2688
+      },
+      "primary_arm_query_slots": 4608,
+      "primary_final_queries": 768,
+      "scheduled_rows": 7616
+    },
+    "evaluated_queries": 0,
+    "execution_admission": "HOLD",
+    "fitted_models": 0,
+    "full_grid_executed": false,
+    "generated_observations": 0,
+    "id": "BS-02A.1-STRUCTURAL-PREFLIGHT",
+    "independent_review": false,
+    "physical_authorized": false,
+    "preregistered": false,
+    "schedule_sha256": "8f098f2208f09b0d0681f56c89eb1ad09d52655ef85758062c722463888cc9a7",
+    "scope": "IDENTITY_SCHEDULE_ONLY",
+    "source_blobs": {
+      "BS-01D.1-synthetic-config.json": "34466c229ef51b6d26de7742d9aca2f3aea62861",
+      "BS-01D.1-synthetic-study-freeze.md": "69458fcbb3e228dceb9db54c28e6950954f109a7"
+    }
+  },
+  "original_smoke_semantic_sha256": "4684310c276731b03c312ea18272bab5f82f08ebfcf2543bd6636389eaffe175",
+  "distinct_methods": {
+    "upstream": 428,
+    "smoke": 20,
+    "readiness": 10,
+    "total": 458
+  },
+  "executions": 916,
+  "independent_review": false,
+  "full_grid_executed": false,
+  "limits": [
+    "Hashes observed from acquired wheel bytes in initial CI, not independent signatures or software supply chain audit.",
+    "Platform-specific CPython 3.12 Linux x86_64 wheel lock candidate, not an immutable OS or interpreter build identity.",
+    "Exact-head requalification of committed lock is separate."
+  ]
+}

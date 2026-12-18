@@ -17,3 +17,9 @@ BS-01D.1: [critical protocol review](BS-RQ-001/BS-01D.1-protocol-review.md), [ca
 BS-02A.0: [offline harness and conformance preparation](BS-RQ-001/BS-02A.0-offline-harness.md). Fixed smoke cases only; conformance PASS on exact tested head.
 
 BS-02A.0.1: [source integration](BS-RQ-001/BS-02A.0.1-source-integration.md), [log-derived smoke receipt](BS-RQ-001/BS-02A.0.1-smoke-receipt-summary.json), [independent review packet](BS-RQ-001/BS-02A.0.1-independent-review-packet.md). Main contains the tested smoke harness; external acceptance and full study HOLD.
+
+BS-02A.1: [implementation readiness](BS-RQ-001/BS-02A.1-implementation-readiness.md) and [study preparation](BS-RQ-001/study/README.md). Independent review and full execution HOLD.
+
+BS-02A.1.1: [bounded implementation acceptance](BS-RQ-001/BS-02A.1.1-implementation-acceptance.md), [review status](BS-RQ-001/BS-02A.1.1-review-status.json). No independent return, full implementation or run admission.
+
+BS-02A.2: [implementation wiring and separate exploratory probe](BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md). Reviewer recruitment deferred; SYN-01 remains HOLD.

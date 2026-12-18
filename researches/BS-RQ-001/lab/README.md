@@ -31,3 +31,7 @@ The narrow PR workflow runs original owner tests (CAL/RI at their original pins,
 ## Scope left open
 
 Full SYN-01 generator, 224-block aggregate, exact dependency lock, full-grid scoring decision and independent reviewer/custodian acceptance are not provided here. Existing native D.4 validation remains separate from optional Q/R/C witness heuristics. The smoke scorer is a local example of analytic metrics, not final preregistered analysis. The tiny cases are visible, favorable and unfavorable by construction, and cannot support an effect-size estimate, scientific hypothesis acceptance or physical safety. All physical G1–G6 and CMS gates remain HOLD.
+
+## BS-02A.1.1 shared implementation candidate
+
+The smoke wrapper keeps its original closed input and output contract. `native_policy.py` shares the actual native fit/predict and optional Q/R/C policy loop with a separate off-grid qualification wrapper; `score_validated` shares the analytic scoring core after packet validation. Exact semantic regression is required; no scope expansion to SYN-01. The historical BS-02A.0 acceptance is tied to its exact original source.

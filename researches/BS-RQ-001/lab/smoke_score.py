@@ -62,12 +62,19 @@ def compare(p1,p2,y,a=PARAMS["a"]):
 
 def score(visible,oracle,output):
     validate_visible(visible); validate_oracle(visible,oracle)
+    return score_validated(visible,oracle,output,
+                           schema="BS-02A0-SMOKE-PREDICTION-V1",
+                           input_digest=digest(visible),
+                           evidence_class="SMOKE_CONFORMANCE_ONLY")
+
+def score_validated(visible,oracle,output,*,schema,input_digest,evidence_class):
+    """Internal exact scoring after caller's packet/oracle validation."""
     fields(output,("schema","case_ref","visible_sha256","arms","optimization"))
     need(type(output["optimization"]) is int and output["optimization"] in (0,1),
          "unreviewed child optimization")
-    need(output["schema"]=="BS-02A0-SMOKE-PREDICTION-V1" and
+    need(output["schema"]==schema and
          output["case_ref"]==visible["case_ref"] and
-         output["visible_sha256"]==digest(visible),"prediction input binding")
+         output["visible_sha256"]==input_digest,"prediction input binding")
     fields(output["arms"],ARMS)
     refs=[r["trial_ref"] for r in visible["queries"]]
     y=[oracle["reference"][r] for r in refs]
@@ -125,4 +132,4 @@ def score(visible,oracle,output):
             "illustrative_comparison":compare(values["A000"],values["A111"],y),
             "sensitivity":{str(a):compare(values["A000"],values["A111"],y,a)
                            for a in (0,20,60,100)},
-            "evidence_class":"SMOKE_CONFORMANCE_ONLY","study_result":False}
+            "evidence_class":evidence_class,"study_result":False}
