@@ -30,6 +30,7 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Implementation wiring & exploratory probe](researches/BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md)
 - [EXP-01 exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-01-results.md)
 - [EXP-02 witness-dependence design](researches/BS-RQ-001/BS-RQ-001-EXP-02-design.md)
+- [EXP-02 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-02-results.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles
@@ -44,4 +45,4 @@ Existing OpenRGD components retain their responsibilities. This repository does 
 
 ## Status
 
-Research programme v0.1, 2026-12-17. Documentary research, integrated software conformance and a separate executed synthetic exploratory probe (EXP-01). Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
+Research programme v0.1, 2026-12-17. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 and EXP-02). Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.

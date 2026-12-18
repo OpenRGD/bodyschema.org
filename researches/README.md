@@ -27,3 +27,5 @@ BS-02A.2: [implementation wiring and separate exploratory probe](BS-RQ-001/BS-02
 EXP-01: [executed synthetic exploratory results](BS-RQ-001/BS-RQ-001-EXP-01-results.md), [log-derived result summary](BS-RQ-001-EXP-01-results.json). No physical evidence or independent review; SYN-01 unexecuted.
 
 EXP-02: [witness dependence & identifiability design](BS-RQ-001/BS-RQ-001-EXP-02-design.md). Separate exploratory scope; SYN-01 remains HOLD.
+
+EXP-02: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-02-results.md), [exact compact summary](BS-RQ-001/BS-RQ-001-EXP-02-results.json), [24 mrad strata](BS-RQ-001/BS-RQ-001-EXP-02-strata-24mrad.json), [48 mrad strata](BS-RQ-001/BS-RQ-001-EXP-02-strata-48mrad.json). All seven arms; SYN-01 remains HOLD.
