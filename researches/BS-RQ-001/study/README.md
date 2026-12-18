@@ -17,3 +17,7 @@
 Review the accompanying [readiness report](../BS-02A.1-implementation-readiness.md). Independent reviewer disposition is required on the exact protocol and clarifications. Then finalize study-specific generator/adapter wiring and manifest reconciliation, complete scenario/primary aggregation, separate failure receipts, and a reviewed bounded execution entry point. The current off-grid qualification shares the native policy/score core but is intentionally not an admitted SYN-01 adapter. The draft math module is not a fully validated generator and the analytic aggregate is not an end-to-end implementation.
 
 The actual grid remains ungenerated and unexecuted. Source review and unit tests cannot substitute for independent review, a full implementation freeze or physical evidence. No hardware, CMS, deployment, scheduled run or infrastructure.
+
+## BS-02A.2
+
+Shared packet assembly and manifest/report primitives; separate exploratory BS-RQ-001-EXP-01 fixed 20-block run, with no SYN-01 execution. `syn01_candidate.py` wires the candidate formulas to the schedule but refuses execution in this revision. See [scope and design](../BS-02A.2-implementation-and-exploratory-probe.md).

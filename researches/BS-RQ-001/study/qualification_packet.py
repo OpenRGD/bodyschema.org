@@ -34,9 +34,13 @@ def refs(case,phase,i):
 
 def normalized_visible(packet):
     """Strict check before converting a separate copy to exact arithmetic."""
+    return normalize_packet(packet,schema=SCHEMA,cases=CASES,ref_factory=refs,applied=INPUT)
+
+def normalize_packet(packet,*,schema,cases,ref_factory,applied):
+    """Shared closed-cardinality validator; explicit domain supplied by wrapper."""
     fields(packet,("schema","case_ref","fit_revision","target_revision",*PHASES))
-    need(packet["schema"]==SCHEMA and packet["case_ref"] in CASES,
-         "off-grid qualification only")
+    need(packet["schema"]==schema and packet["case_ref"] in cases,
+         "fixture domain mismatch")
     need(packet["fit_revision"]==REVISIONS[0] and packet["target_revision"] in REVISIONS,
          "revision")
     out=deepcopy(packet)
@@ -51,7 +55,7 @@ def normalized_visible(packet):
             extra=(("input_mrad","before_mrad") if phase=="queries" else
                    ("z_mrad",) if phase=="fit" else ("z_mrad","w_mrad","ell"))
             fields(row,("trial_ref","source_ref","group_ref","revision","digest",*extra))
-            for k,v in refs(packet["case_ref"],phase,i).items():
+            for k,v in ref_factory(packet["case_ref"],phase,i).items():
                 need(row[k]==v,"fixture identity/phase mismatch")
             need(row["revision"]==rev,"declared revision mismatch")
             need(row["digest"]==digest({k:v for k,v in row.items() if k!="digest"}),
@@ -64,7 +68,7 @@ def normalized_visible(packet):
             if phase=="queries":
                 norm["input_mrad"]=rational(row["input_mrad"])
                 norm["before_mrad"]=rational(row["before_mrad"])
-                need(norm["input_mrad"]==INPUT and norm["before_mrad"]==0,
+                need(norm["input_mrad"]==applied and norm["before_mrad"]==0,
                      "unexpected off-grid query")
             else:
                 norm["z_mrad"]=rational(row["z_mrad"])
@@ -84,13 +88,13 @@ def normalized_oracle(visible,oracle):
             "change_mrad":rational(oracle["change_mrad"]),
             "reference":{k:rational(v,optional=True) for k,v in oracle["reference"].items()}}
 
-def verify_policy_output(visible,output,raw_digest):
+def verify_policy_output(visible,output,raw_digest,*,prediction_schema=PREDICTION_SCHEMA):
     """Check policy bookkeeping independently of fitting; score is separate.
 
     No security/authenticity claim. Do not silently count errors as abstentions.
     """
     fields(output,("schema","optimization","case_ref","visible_sha256","arms"))
-    need(output["schema"]==PREDICTION_SCHEMA and output["case_ref"]==visible["case_ref"]
+    need(output["schema"]==prediction_schema and output["case_ref"]==visible["case_ref"]
          and output["visible_sha256"]==raw_digest
          and type(output["optimization"]) is int and output["optimization"] in (0,1),
          "output binding")

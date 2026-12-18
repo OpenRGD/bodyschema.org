@@ -86,6 +86,8 @@ jobs:
           "$P" -B -O -m unittest discover -s "$STUDY" -p test_readiness.py -v
           "$P" -B -m unittest discover -s "$STUDY" -p test_qualification.py -v
           "$P" -B -O -m unittest discover -s "$STUDY" -p test_qualification.py -v
+          "$P" -B -m unittest discover -s "$STUDY" -p test_probe.py -v
+          "$P" -I -B "$STUDY/probe_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/probe.json"
           "$P" -I -B "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-normal.json"
           "$P" -I -B -O "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-optimized.json"
           "$P" -B "$STUDY/study_plan.py" --output "$RUNNER_TEMP/bs-readiness/preflight.json"
@@ -113,6 +115,15 @@ jobs:
           if q[0]["semantic_sha256"]!=q[1]["semantic_sha256"]:
               raise SystemExit("INTERFACE_SEMANTIC_MISMATCH")
           print("BS_INTERFACE_PARITY "+q[0]["semantic_sha256"])
+          if q[0]["semantic_sha256"]!="faa4f3bc0dba5c92d388413886590a390821a01eb9449c779d718ecc6d750138":
+              raise SystemExit("INTERFACE_REGRESSION")
+          exp=json.loads((root/"probe.json").read_bytes())
+          if (exp["scope"]!="EXPLORATORY_SYNTHETIC_PROBE_ONLY" or exp["block_count"]!=20
+              or exp["scheduled"]!=160 or exp["arm_query_slots"]!=960
+              or exp["syn01_executed"] is not False or exp["syn01_generated"]!=0
+              or exp["syn01_evaluated"]!=0 or exp["scientific_acceptance"] is not False):
+              raise SystemExit("EXPLORATORY_SCOPE_MISMATCH")
+          print("BS_EXP_SCOPE_VERIFIED "+exp["semantic_sha256"])
           PY
       - name: Retain readiness receipts only
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f

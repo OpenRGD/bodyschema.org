@@ -16,14 +16,15 @@ def load_owner(prop):
 def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
     """Internal shared policy; caller must first validate its own closed packet.
 
-    Only the original smoke and off-grid qualification namespaces are admitted
-    in this increment. No study-grid adapter or execution authority.
+    Only the original smoke, off-grid qualification and bounded exploratory
+    namespaces are admitted. SYN-01 remains excluded; no operational authority.
     """
-    need((namespace, applied_mrad) in (("fixture.bs02a0",250),("fixture.bs02a11",275)),
-         "unreviewed fixture domain")
-    need(type(visible["case_ref"]) is str and visible["case_ref"] in
-         (("clean","lineage","witness","counter","empty") if namespace=="fixture.bs02a0"
-          else ("fractional","withhold","insufficient")), "unreviewed fixture identity")
+    domains={("fixture.bs02a0",250):("clean","lineage","witness","counter","empty"),
+             ("fixture.bs02a11",275):("fractional","withhold","insufficient"),
+             ("fixture.bsprobe01",325):tuple("p"+str(i).zfill(2) for i in range(20))}
+    need((namespace,applied_mrad) in domains,"unreviewed fixture domain")
+    need(type(visible["case_ref"]) is str and
+         visible["case_ref"] in domains[(namespace,applied_mrad)],"unreviewed fixture identity")
     api = load_owner(prop)
     from rgd_proprioception.body_state import BodyScope, JointSlot
     from rgd_proprioception.response_evidence import TrialContext
