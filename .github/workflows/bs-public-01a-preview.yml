@@ -1,0 +1,36 @@
+name: BodySchema local design preview
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/portal/prototype/**'
+      - 'docs/portal/BS-PUBLIC-01A-visual-identity.md'
+      - '.github/workflows/bs-public-01a-preview.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.16'
+      - name: Build local-only preview and verify output
+        run: |
+          set -eu
+          git rev-parse HEAD
+          python -m pip --disable-pip-version-check install --only-binary=:all: -r docs/portal/prototype/requirements-preview.txt
+          python -B docs/portal/prototype/build.py --output "$RUNNER_TEMP/bodyschema-preview"
+          python -B docs/portal/prototype/check_preview.py --root "$RUNNER_TEMP/bodyschema-preview"
+      - name: Retain local preview archive
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: bodyschema-local-design-preview
+          path: ${{ runner.temp }}/bodyschema-preview/
+          retention-days: 7
+          if-no-files-found: error
