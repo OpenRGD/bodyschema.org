@@ -52,6 +52,10 @@ Existing OpenRGD components retain their responsibilities. This repository does 
 
 [OpenRGD](https://github.com/OpenRGD/openrgd) · [Proprioception](https://github.com/OpenRGD/rgd-proprioception) · [Calibration](https://github.com/OpenRGD/rgd-calibration) · [Reality Ingress](https://github.com/OpenRGD/rgd-reality-ingress) · [PERIPH](https://github.com/OpenRGD/rgd-periph) · [Robot Chronograf](https://github.com/RobotChronograf/chronograf-spec)
 
+## Related research context
+
+[BodySchema on the personal research atlas of Pasquale Ranieri (Paky)](https://paky.dev/projects/body-schema/) provides a separate overview of the research direction. This contextual reference is not a scientific edition, evidence for BS-RQ-001 or a statement of individual authorship. The research documents and their review status remain authoritative here.
+
 ## Status
 
 First-edition research/portal planning baseline v1.0, 2026-12-18. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 through EXP-05). The proposed launch corpus is EXP-01–05; new exploratory studies are not required before the initial informational portal. Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
