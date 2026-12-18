@@ -12,7 +12,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.tags=Counter();self.ids=[];self.links=[];self.assets=[];self.meta={};self.figure_ids=[]
-        self.title="";self.in_title=False
+        self.title="";self.in_title=False;self.in_head=False;self.head_titles=0
     def handle_starttag(self,tag,attrs):
         self.tags[tag]+=1
         a=dict(attrs)
@@ -22,13 +22,15 @@ class Page(HTMLParser):
             need(a.get("rel")=="stylesheet","unexpected link relation")
             self.assets.append(a["href"])
         if tag=="meta" and "name" in a:self.meta[a["name"]]=a.get("content")
-        if tag=="title":self.in_title=True
+        if tag=="head":self.in_head=True
+        if tag=="title" and self.in_head:self.in_title=True;self.head_titles+=1
         if tag=="figure" and a.get("id","").startswith("fig-"):self.figure_ids.append(a["id"])
         need(tag not in ("script","form","iframe","object","embed","input","button"),"unexpected active surface "+tag)
         need(not any(k.startswith("on") for k in a),"event handler")
         need("src" not in a,"external or unexpected source asset")
     def handle_endtag(self,tag):
         if tag=="title":self.in_title=False
+        if tag=="head":self.in_head=False
     def handle_data(self,data):
         if self.in_title:self.title+=data
 
@@ -46,7 +48,7 @@ def main(root):
         raw=(root/name).read_bytes()
         need(hashlib.sha256(raw).hexdigest()==p["sha256"],"page byte hash")
         parser=Page();parser.feed(raw.decode("utf-8"));parser.close()
-        need(parser.tags["h1"]==1 and parser.tags["main"]==1 and parser.tags["title"]==1
+        need(parser.tags["h1"]==1 and parser.tags["main"]==1 and parser.head_titles==1
              and parser.tags["nav"]>=2 and len(parser.ids)==len(set(parser.ids)),"landmark/heading/id inventory "+name)
         need(parser.meta.get("robots")=="noindex,nofollow,noarchive"
              and parser.meta.get("description") and parser.title not in titles,"metadata "+name)
