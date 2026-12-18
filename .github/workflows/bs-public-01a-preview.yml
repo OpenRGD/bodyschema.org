@@ -5,6 +5,8 @@ on:
     paths:
       - 'docs/portal/prototype/**'
       - 'docs/portal/BS-PUBLIC-01A-visual-identity.md'
+      - 'docs/portal/BS-PUBLIC-01B-*'
+      - 'vercel.json'
       - '.github/workflows/bs-public-01a-preview.yml'
 permissions:
   contents: read
@@ -27,6 +29,21 @@ jobs:
           python -m pip --disable-pip-version-check install --only-binary=:all: -r docs/portal/prototype/requirements-preview.txt
           python -B docs/portal/prototype/build.py --output "$RUNNER_TEMP/bodyschema-preview"
           python -B docs/portal/prototype/check_preview.py --root "$RUNNER_TEMP/bodyschema-preview"
+      - name: CMS consumer contract and protected build boundary
+        run: |
+          set -eu
+          python -B -m unittest discover -s docs/portal/prototype -p test_cms_contract.py -v
+          if VERCEL_ENV=production python -B docs/portal/prototype/build_protected.py; then
+            echo "Production draft build unexpectedly admitted"
+            exit 1
+          fi
+          test ! -e portal-output
+          VERCEL_ENV=preview python -B docs/portal/prototype/build_protected.py
+          test ! -e portal-output/preview-receipt.json
+          test -f portal-output/robots.txt
+          test -f portal-output/404.html
+          test "$(find portal-output -type f | wc -l)" -eq 19
+          echo "BS_PROTECTED_BUILD PASS"
       - name: Retain local preview archive
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:

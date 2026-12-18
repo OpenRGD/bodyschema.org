@@ -1,0 +1,316 @@
+{
+  "id": "BS-PUBLIC-01B-CMS-HANDOFF",
+  "date": "2026-12-18",
+  "status": "HOLD_OWNER_ADMISSION",
+  "site": {
+    "code": "bodyschema",
+    "domain": "bodyschema.org",
+    "language": "en",
+    "locale": "en",
+    "primary_host_candidate": true,
+    "initial_state": "INACTIVE_REQUESTED_NOT_RESERVED"
+  },
+  "source": {
+    "commit": "9c746bed5a945f51f6c1a025738ab38049436b62",
+    "manifest_blob": "c82c846f384082ab0aec573c3186466634132244"
+  },
+  "observed": {
+    "site_identity_collision_count": 0,
+    "domain_collision_count": 0,
+    "registry_write": false,
+    "gateway": "cms.fn_read_scoped_editorial_gateway_v1",
+    "gateway_content_type": "post",
+    "gateway_detail_body_format": "markdown_v1",
+    "gateway_requires_active_site_and_domain": true,
+    "gateway_requires_exact_scoped_grant": true,
+    "gateway_strict_snapshot_attribution": true
+  },
+  "routes": [
+    {
+      "id": "HOME",
+      "route": "/",
+      "title": "How robots know their own bodies",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/home.md",
+        "git_blob_sha1": "50b33c37b9d2ac33e7d341554ed0c62c86eb01f4"
+      },
+      "delivery_role": "STRUCTURAL_PAGE_PENDING_APPROVED_SOURCE",
+      "cms_slug_candidate": null,
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "KNOWLEDGE",
+      "route": "/knowledge/",
+      "title": "Knowledge — Understanding Robotic Body Schemas",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/knowledge.md",
+        "git_blob_sha1": "5c5c1eb543450ee256b6b9d434a47f34f47705b3"
+      },
+      "delivery_role": "STRUCTURAL_PAGE_PENDING_APPROVED_SOURCE",
+      "cms_slug_candidate": null,
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "BS-E01",
+      "route": "/knowledge/what-is-a-robot-body-schema/",
+      "title": "What Is a Robot Body Schema?",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/BS-E01.md",
+        "git_blob_sha1": "f90f0fcfd6dd8a5f2307bebea87a924c2062b275"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "what-is-a-robot-body-schema",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "BS-E02",
+      "route": "/knowledge/body-and-body-knowledge/",
+      "title": "The Difference Between a Robot's Body and Its Knowledge of the Body",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/BS-E02.md",
+        "git_blob_sha1": "2845ec80d8cf82719c8a5db762a6b82f81123ea4"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "body-and-body-knowledge",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "BS-E03",
+      "route": "/knowledge/embodiment-change/",
+      "title": "When a Robot's Body Changes",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/BS-E03.md",
+        "git_blob_sha1": "a609a94f85f9d561023f163d88184e7c1fb788aa"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "embodiment-change",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "BS-E04",
+      "route": "/knowledge/proprioception-and-ground-truth/",
+      "title": "Proprioception Is Not Ground Truth",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/BS-E04.md",
+        "git_blob_sha1": "b1a80ec65d54c3bd2916e26b3e387b4ac5148c58"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "proprioception-and-ground-truth",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "BS-E05",
+      "route": "/knowledge/invalidation-and-adaptation/",
+      "title": "Learning When Body Knowledge Is No Longer Valid",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/BS-E05.md",
+        "git_blob_sha1": "5baef9d484b04b97322e98497779aad541d58d99"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "invalidation-and-adaptation",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "RESEARCH",
+      "route": "/research/",
+      "title": "Research — Evidence-Grounded Body Knowledge",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/research.md",
+        "git_blob_sha1": "ea54a821eeb3e153690f043b96f973d26c5fbc84"
+      },
+      "delivery_role": "STRUCTURAL_PAGE_PENDING_APPROVED_SOURCE",
+      "cms_slug_candidate": null,
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "BS-E06",
+      "route": "/research/bs-rq-001/",
+      "title": "Evidence-Grounded Body Schema Adaptation: An Exploratory Research Programme",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/BS-E06.md",
+        "git_blob_sha1": "6f0d3f66b73a7d8a15a55e09437a5ce9dfb50fd3"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "bs-rq-001",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "EXP-01",
+      "route": "/research/bs-rq-001/exp-01/",
+      "title": "EXP-01 — Evidence Qualification and the Limits of Agreement",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/EXP-01.md",
+        "git_blob_sha1": "08ac2b65647771162fff8028b3f8999f9b7670cd"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "exp-01",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "EXP-02",
+      "route": "/research/bs-rq-001/exp-02/",
+      "title": "EXP-02 — Witness Dependence, Common-Mode Error and Identifiability",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/EXP-02.md",
+        "git_blob_sha1": "9f1259de3310c67ea9465321a9837fa552eb6c51"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "exp-02",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "EXP-03",
+      "route": "/research/bs-rq-001/exp-03/",
+      "title": "EXP-03 — Competing Explanations, Identifiability and Selective Adaptation",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/EXP-03.md",
+        "git_blob_sha1": "1f6a2141ed00bd92ea8f1d54196c803532c21506"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "exp-03",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "EXP-04",
+      "route": "/research/bs-rq-001/exp-04/",
+      "title": "EXP-04 — Assumption Qualification, Model Invalidation and Information Seeking",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/EXP-04.md",
+        "git_blob_sha1": "82ef8854cdbf505417f1bdd473d416d6009cd049"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "exp-04",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "EXP-05",
+      "route": "/research/bs-rq-001/exp-05/",
+      "title": "EXP-05 — Qualification Chains, Common Causes and Risk-Adaptive Verification",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/EXP-05.md",
+        "git_blob_sha1": "07e1ed49f12a9802abb98a41774206349707d720"
+      },
+      "delivery_role": "CMS_POST_CANDIDATE",
+      "cms_slug_candidate": "exp-05",
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "METHODOLOGY",
+      "route": "/methodology/",
+      "title": "Methodology — Evidence, Evaluation and Reproducibility",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/methodology.md",
+        "git_blob_sha1": "6de7e0650bf5dcc396e2d890e0cf41b373b764ff"
+      },
+      "delivery_role": "STRUCTURAL_PAGE_PENDING_APPROVED_SOURCE",
+      "cms_slug_candidate": null,
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    },
+    {
+      "id": "ABOUT",
+      "route": "/about/",
+      "title": "About BodySchema.org",
+      "language": "en",
+      "source": {
+        "path": "docs/editorial/v1/about.md",
+        "git_blob_sha1": "3c9e3f90a51eb211beab08e6bbe2cc713cdd7980"
+      },
+      "delivery_role": "STRUCTURAL_PAGE_PENDING_APPROVED_SOURCE",
+      "cms_slug_candidate": null,
+      "cms_content_id": null,
+      "cms_publication_id": null,
+      "cms_published_version_id": null,
+      "editorial_approved": false,
+      "release_approved": false
+    }
+  ],
+  "delivery": {
+    "mode": "PROTECTED_DRAFT_PREVIEW_ONLY",
+    "live_cms_connected": false,
+    "public_release": false,
+    "no_draft_fallback_for_future_published_mode": true,
+    "no_admin_or_service_role_in_consumer": true
+  },
+  "required_owner_return": [
+    "Inactive site/domain reservation procedure and exact identity/primary uniqueness/rollback",
+    "Scope of actual editorial principal, isolated draft save and version checks",
+    "Post-only delivery grant and approved exact edition map, structural page scope, canonical routes",
+    "Author/rights/funding/conflicts/AI disclosure dispositions; explicit release separately"
+  ],
+  "notes": "Source-side candidate crosswalk only; not a new CMS schema, authorization, registration or canonical entity registry. No source body or credential included; none of the routes has a CMS version admitted."
+}

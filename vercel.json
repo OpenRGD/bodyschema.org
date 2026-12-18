@@ -1,0 +1,37 @@
+{
+  "framework": null,
+  "installCommand": "echo 'Python dependencies installed in isolated preview build'",
+  "buildCommand": "python3 -m venv .preview-venv && .preview-venv/bin/python -m pip install --only-binary=:all: -r docs/portal/prototype/requirements-preview.txt && .preview-venv/bin/python -B docs/portal/prototype/build_protected.py",
+  "outputDirectory": "portal-output",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store, max-age=0"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        }
+      ]
+    }
+  ]
+}
