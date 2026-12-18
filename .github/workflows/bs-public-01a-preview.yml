@@ -37,7 +37,7 @@ jobs:
       - name: Check visual rendering in system Chromium
         run: |
           set -eu
-          python -m pip --disable-pip-version-check install --only-binary=:all: playwright==1.51.1
+          python -m pip --disable-pip-version-check install --only-binary=:all: playwright==1.66.1
           python -B docs/portal/prototype/check_browser.py --root "$RUNNER_TEMP/bodyschema-preview" --output "$RUNNER_TEMP/bodyschema-visual-check"
       - name: Retain browser screenshots and checks
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
