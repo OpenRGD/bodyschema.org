@@ -33,3 +33,7 @@ Exact conditional feasible sets and explicitly derived synthetic correction, usi
 ## EXP-04
 
 Bounded synthetic evidence broker, fixed-order and structural acquisition policies, qualification/invalidation and native prediction with derived lineage. See [design](../BS-RQ-001-EXP-04-design.md). No real stimulus, device access or SYN-01 invocation.
+
+## EXP-05
+
+Bounded synthetic qualification-route dependency graph, leave-one-declared-root-out verification, fixed and adaptive acquisition policies, hidden common-cause controls. See [design](../BS-RQ-001-EXP-05-design.md). No physical authority or SYN-01 invocation.

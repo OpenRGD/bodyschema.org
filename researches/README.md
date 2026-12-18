@@ -37,3 +37,5 @@ EXP-03: [executed exploratory results](BS-RQ-001-EXP-03-results.md), [exact comp
 EXP-04: [assumption qualification and information-seeking design](BS-RQ-001-EXP-04-design.md). Synthetic exploratory only; SYN-01 HOLD.
 
 EXP-04: [executed exploratory results](BS-RQ-001-EXP-04-results.md), [exact compact results and strata](BS-RQ-001-EXP-04-results.json), [case summaries lambda 0](BS-RQ-001-EXP-04-cases-lambda-0.json), [lambda 1/2](BS-RQ-001-EXP-04-cases-lambda-half.json), [lambda 1](BS-RQ-001-EXP-04-cases-lambda-1.json), [challenge cases](BS-RQ-001-EXP-04-challenge-cases.json). No independent review; SYN-01 remains HOLD.
+
+EXP-05: [qualification chains and risk-adaptive verification design](BS-RQ-001-EXP-05-design.md). Synthetic exploratory only; SYN-01 HOLD.
