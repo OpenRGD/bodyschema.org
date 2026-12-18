@@ -1,0 +1,7576 @@
+{
+  "record_type": "EXPLORATORY_SYNTHETIC_RESULT_LOG_DERIVED",
+  "study": "BS-RQ-001-EXP-03",
+  "tested_head": "06502bc277eab4b39691c8b74b9480be1399707d",
+  "run": 50294566322,
+  "job": 155132901136,
+  "scope": "EXPLORATORY_CONDITIONAL_IDENTIFIABILITY_ONLY",
+  "cases": [
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x008",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x009",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x010",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x011",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "9"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x020",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x021",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x022",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x023",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x032",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x033",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x034",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x035",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": -36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x044",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x045",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x046",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x047",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "45"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x056",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x057",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x058",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x059",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x068",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x069",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x070",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x071",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 0,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x080",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x081",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x082",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-33/8",
+          "-33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x083",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": -36,
+        "counter_bias": -36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "35",
+            "36",
+            "37",
+            "35",
+            "36",
+            "37",
+            "35",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "mae_mrad": "287/8",
+          "predictions": 8,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-80",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H0",
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "287/8",
+            "287/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "127/8",
+            "127/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-33/8",
+            "-33/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-193/8",
+            "-193/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-513/8",
+            "-513/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x092",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x093",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x094",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x095",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": 0,
+        "counter_bias": 0,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-45",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "5/8",
+            "5/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-155/8",
+            "-155/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-315/8",
+            "-315/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-475/8",
+            "-475/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-795/8",
+            "-795/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x104",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": true,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x105",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": true,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x106",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "known",
+        "available": false,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    },
+    {
+      "B2_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-31/8",
+          "-31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B3_B4": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "x107",
+      "constant_model_valid": true,
+      "decision": "REVIEW_UNRESOLVED",
+      "decisive_state_correct": null,
+      "declared_lambda_valid": true,
+      "factors": {
+        "assumption": "unknown",
+        "available": false,
+        "bias": 36,
+        "counter_bias": 36,
+        "declared_lambdas": [
+          "0",
+          "1/2",
+          "1"
+        ],
+        "delta": 36,
+        "kind": "factorial",
+        "true_lambda": "1"
+      },
+      "joint_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "joint_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "joint_state": "UNRESOLVED",
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "37",
+            "36",
+            "35",
+            "37",
+            "36",
+            "35",
+            "37",
+            "36"
+          ],
+          "compared": 8,
+          "loss_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "mae_mrad": "289/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "compared": 0,
+          "loss_bounds_mrad": [
+            "40",
+            "40"
+          ],
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "scheduled": 8
+        }
+      },
+      "review_bias_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_delta_bounds": [
+        "-9",
+        "80"
+      ],
+      "review_hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "review_state": "UNRESOLVED",
+      "sensitivity": {
+        "0": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "289/8",
+            "289/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "20": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "129/8",
+            "129/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "40": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-31/8",
+            "-31/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "60": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-191/8",
+            "-191/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        },
+        "100": {
+          "common_count": 0,
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-511/8",
+            "-511/8"
+          ],
+          "reference_count": 8,
+          "scheduled": 8
+        }
+      },
+      "true_delta_in_joint_projection": true,
+      "truth_in_joint_set": true,
+      "truth_in_review_set": true
+    }
+  ]
+}
