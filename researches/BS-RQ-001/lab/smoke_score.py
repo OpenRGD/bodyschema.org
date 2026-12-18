@@ -67,7 +67,7 @@ def score(visible,oracle,output):
                            input_digest=digest(visible),
                            evidence_class="SMOKE_CONFORMANCE_ONLY")
 
-def score_validated(visible,oracle,output,*,schema,input_digest,evidence_class):
+def score_validated(visible,oracle,output,*,schema,input_digest,evidence_class,arms=ARMS):
     """Internal exact scoring after caller's packet/oracle validation."""
     fields(output,("schema","case_ref","visible_sha256","arms","optimization"))
     need(type(output["optimization"]) is int and output["optimization"] in (0,1),
@@ -75,21 +75,21 @@ def score_validated(visible,oracle,output,*,schema,input_digest,evidence_class):
     need(output["schema"]==schema and
          output["case_ref"]==visible["case_ref"] and
          output["visible_sha256"]==input_digest,"prediction input binding")
-    fields(output["arms"],ARMS)
+    fields(output["arms"],arms)
     refs=[r["trial_ref"] for r in visible["queries"]]
     y=[oracle["reference"][r] for r in refs]
     metrics={}; values={}
     fit_ref=output["arms"]["B0"]["positive_estimate_rad"]
     need(fit_ref is not None,"smoke fit unavailable")
     historic=F(fit_ref)*1000
-    for arm in ARMS:
+    for arm in arms:
         a=output["arms"][arm]
         fields(a,("model_ref","estimates","positive_estimate_rad","attempts",
                   "counter_pass","counter_rows","predictions"))
         rows=a["predictions"]
         need(type(rows) is list and [row["trial_ref"] for row in rows]==refs,
              "missing/reordered/extra scheduled query")
-        if arm=="A111":
+        if arm in ("A111","A111T"):
             need(type(a["counter_pass"]) is bool,"counter disposition missing")
         else:
             need(a["counter_pass"] is None and not a["counter_rows"],"unexpected counter policy")

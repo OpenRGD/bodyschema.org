@@ -149,3 +149,31 @@ def q_reasons(row, q, r, target_revision):
     elif r and row["ell"] != target_revision:
         reasons.append("R_MISMATCH")
     return reasons
+
+
+# Optional third-witness research policy; original Q/R/C arms unchanged.
+THIRD_ARM="A111T"
+EXTENDED_ARMS=ARMS+(THIRD_ARM,)
+
+def policy_flags(arm):
+    need(arm in EXTENDED_ARMS,"unknown policy")
+    return (False,False,False,False) if arm=="B0" else (
+        arm[1]=="1",arm[2]=="1",arm[3]=="1",arm==THIRD_ARM)
+
+def policy_reasons(row,q,r,t,target_revision):
+    reasons=q_reasons(row,q,r,target_revision)
+    if t:
+        if row["t_mrad"] is None:
+            reasons.append("T_MISSING")
+        elif abs(row["z_mrad"]-row["t_mrad"])>PARAMS["q"]:
+            reasons.append("T_DISAGREEMENT")
+    return reasons
+
+def counter_disposition(errors,third_errors,t):
+    # Both reference residual means must pass when T is enabled.
+    primary=len(errors)>=2 and all(x is not None for x in errors) and sum(errors)/len(errors)<=PARAMS["c"]
+    if not t:
+        return primary
+    return (primary and len(third_errors)==len(errors)
+            and all(x is not None for x in third_errors)
+            and sum(third_errors)/len(third_errors)<=PARAMS["c"])

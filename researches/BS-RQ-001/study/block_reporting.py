@@ -11,12 +11,13 @@ CONTRASTS={"B1_B2":("A000","A111"),"Q_R0":("A000","A100"),
            "R_Q1":("A100","A110"),"C":("A110","A111")}
 COSTS=(0,20,40,60,100)
 
-def score_block(packet,oracle,ledger,output,*,normalize,prediction_schema,scope):
+def score_block(packet,oracle,ledger,output,*,normalize,prediction_schema,scope,
+                arms=ARMS,contrasts=CONTRASTS,third=False):
     visible=normalize(packet)
     truth=normalized_oracle(visible,oracle)
-    verify_policy_output(visible,output,digest(packet),prediction_schema=prediction_schema)
+    verify_policy_output(visible,output,digest(packet),prediction_schema=prediction_schema,third=third)
     baseline=score_validated(visible,truth,output,schema=prediction_schema,
-                            input_digest=digest(packet),evidence_class=scope)
+                            input_digest=digest(packet),evidence_class=scope,arms=arms)
     all_refs={r["trial_ref"] for p in ("fit","review","counter","queries") for r in visible[p]}
     need(set(ledger)==all_refs,"source truth ledger coverage")
     values={arm:[accepted(r) for r in a["predictions"]] for arm,a in output["arms"].items()}
@@ -40,19 +41,19 @@ def score_block(packet,oracle,ledger,output,*,normalize,prediction_schema,scope)
              "abstention_reasons":dict(Counter(r["reason"] for r in a["predictions"] if r["decision"]=="ABSTAIN")),
              "query_losses":[[enc(t) for t in loss(x,ref)] for x,ref in zip(p,y)]})
     return {"case_ref":packet["case_ref"],"metrics":metrics,
-            "contrasts":{name:compare(values[l],values[r],y) for name,(l,r) in CONTRASTS.items()},
+            "contrasts":{name:compare(values[l],values[r],y) for name,(l,r) in contrasts.items()},
             "sensitivity":{str(a):compare(values["A000"],values["A111"],y,a) for a in COSTS},
             "visible_sha256":digest(packet),"oracle_sha256":digest({"oracle":oracle,"ledger":ledger}),
             "prediction_sha256":digest({k:v for k,v in output.items() if k!="optimization"}),
             "scope":scope}
 
-def manifest_scores(records, expected):
+def manifest_scores(records, expected, *, arms=ARMS, contrasts=CONTRASTS):
     """No dropping, reordering, duplicates or unplanned block substitutions."""
     need(type(records) is list and [x["case_ref"] for x in records]==list(expected),
          "block manifest mismatch")
     need(len(set(expected))==len(expected),"duplicate planned identity")
     for record in records:
-        need(set(record["metrics"])==set(ARMS) and set(record["contrasts"])==set(CONTRASTS)
+        need(set(record["metrics"])==set(arms) and set(record["contrasts"])==set(contrasts)
              and set(record["sensitivity"])=={str(a) for a in COSTS},"arm/contrast inventory")
         for arm,m in record["metrics"].items():
             need(m["scheduled"]==8 and 0<=m["compared_count"]<=m["prediction_count"]<=8
@@ -62,11 +63,11 @@ def manifest_scores(records, expected):
             need(c["scheduled"]==8,"paired denominator")
     return records
 
-def group(records):
+def group(records,*,arms=ARMS,contrast_names=CONTRASTS):
     need(bool(records),"empty group")
-    contrasts={name:average_blocks([r["contrasts"][name] for r in records]) for name in CONTRASTS}
+    contrasts={name:average_blocks([r["contrasts"][name] for r in records]) for name in contrast_names}
     metrics={}
-    for arm in ARMS:
+    for arm in arms:
         ms=[r["metrics"][arm] for r in records]
         pred=sum(m["prediction_count"] for m in ms); n=sum(m["scheduled"] for m in ms)
         errs=[F(x) for m in ms for x in m["uncapped_abs_errors_mrad"]]

@@ -88,6 +88,8 @@ jobs:
           "$P" -B -O -m unittest discover -s "$STUDY" -p test_qualification.py -v
           "$P" -B -m unittest discover -s "$STUDY" -p test_probe.py -v
           "$P" -I -B "$STUDY/probe_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/probe.json"
+          "$P" -B -m unittest discover -s "$STUDY" -p test_exp02.py -v
+          "$P" -I -B "$STUDY/exp02_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/exp02.json"
           "$P" -I -B "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-normal.json"
           "$P" -I -B -O "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-optimized.json"
           "$P" -B "$STUDY/study_plan.py" --output "$RUNNER_TEMP/bs-readiness/preflight.json"
@@ -123,7 +125,18 @@ jobs:
               or exp["syn01_executed"] is not False or exp["syn01_generated"]!=0
               or exp["syn01_evaluated"]!=0 or exp["scientific_acceptance"] is not False):
               raise SystemExit("EXPLORATORY_SCOPE_MISMATCH")
+          if exp["semantic_sha256"]!="faa7f07d74ac936958de89b5c0f2afeff1c1af8bb0d6513896c41c3dab0055d8":
+              raise SystemExit("EXP01_REGRESSION")
           print("BS_EXP_SCOPE_VERIFIED "+exp["semantic_sha256"])
+          exp2=json.loads((root/"exp02.json").read_bytes())
+          if (exp2["scope"]!="EXPLORATORY_WITNESS_DEPENDENCE_ONLY" or exp2["block_count"]!=227
+              or exp2["fixture_rows"]!=7718 or exp2["final_queries"]!=1816
+              or exp2["arm_query_slots"]!=12712 or len(exp2["summary"]["strata"])!=72
+              or exp2["syn01_executed"] is not False or exp2["syn01_generated"]!=0
+              or exp2["syn01_evaluated"]!=0 or exp2["scientific_acceptance"] is not False
+              or exp2["summary"]["alias"]["policy_outputs_equal_except_provenance"] is not True):
+              raise SystemExit("EXP02_SCOPE_OR_ALIAS_MISMATCH")
+          print("BS_EXP02_SCOPE_VERIFIED "+exp2["semantic_sha256"])
           PY
       - name: Retain readiness receipts only
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f

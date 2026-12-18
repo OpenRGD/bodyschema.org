@@ -21,3 +21,7 @@ The actual grid remains ungenerated and unexecuted. Source review and unit tests
 ## BS-02A.2
 
 Shared packet assembly and manifest/report primitives; separate exploratory BS-RQ-001-EXP-01 fixed 20-block run, with no SYN-01 execution. `syn01_candidate.py` wires the candidate formulas to the schedule but refuses execution in this revision. See [scope and design](../BS-02A.2-implementation-and-exploratory-probe.md).
+
+## EXP-02
+
+A third-witness exploratory policy A111T uses the same native fit/predict and Q/R/C logic with an additional development witness. Fixed design and report in `exp02_*.py`, no study-grid invocation. See [design](../BS-RQ-001-EXP-02-design.md).

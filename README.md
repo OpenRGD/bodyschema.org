@@ -29,6 +29,7 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [Reviewer disposition & bounded implementation acceptance](researches/BS-RQ-001/BS-02A.1.1-implementation-acceptance.md)
 - [Implementation wiring & exploratory probe](researches/BS-RQ-001/BS-02A.2-implementation-and-exploratory-probe.md)
 - [EXP-01 exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-01-results.md)
+- [EXP-02 witness-dependence design](researches/BS-RQ-001/BS-RQ-001-EXP-02-design.md)
 - [Research roadmap](ROADMAP.md)
 
 ## Open research principles

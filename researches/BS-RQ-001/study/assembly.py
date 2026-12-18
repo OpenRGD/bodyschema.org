@@ -11,7 +11,7 @@ from qualification_packet import ROWS
 PHASE_MAP={"fit":"FIT","review":"REVIEW","counter":"COUNTER","queries":"FINAL"}
 REV={"R0":REVISIONS[0],"R1":REVISIONS[1]}
 
-def assemble(case, *, schema, ref_factory, source):
+def assemble(case, *, schema, ref_factory, source, third=False):
     """Return original visible packet, separate oracle and source truth ledger.
 
     source(phase,index) returns two dictionaries, using draft_row's conventions.
@@ -28,6 +28,8 @@ def assemble(case, *, schema, ref_factory, source):
             fields={"declared_revision"}
             fields|=({"input_mrad","before_mrad"} if phase=="queries" else
                      {"z_mrad"} if phase=="fit" else {"z_mrad","w_mrad","ell"})
+            if third and phase in ("review","counter"):
+                fields.add("t_mrad")
             need(set(values)==fields,"source visible field inventory")
             common={k:hidden[k] for k in ("actual_target_revision","target_nominal_mrad","change_mrad")}
             need(truth is None or truth==common,"inconsistent hidden block truth")

@@ -2,7 +2,7 @@
 from dataclasses import asdict, replace
 from pathlib import Path
 import sys
-from smoke_contract import ARMS, PARAMS, need, q_reasons, validate_native
+from smoke_contract import ARMS, EXTENDED_ARMS, need, policy_flags, policy_reasons, counter_disposition, validate_native
 from owner_pins import verify
 
 def load_owner(prop):
@@ -21,7 +21,8 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
     """
     domains={("fixture.bs02a0",250):("clean","lineage","witness","counter","empty"),
              ("fixture.bs02a11",275):("fractional","withhold","insufficient"),
-             ("fixture.bsprobe01",325):tuple("p"+str(i).zfill(2) for i in range(20))}
+             ("fixture.bsprobe01",325):tuple("p"+str(i).zfill(2) for i in range(20)),
+             ("fixture.bsprobe02",350):tuple("e"+str(i).zfill(3) for i in range(227))}
     need((namespace,applied_mrad) in domains,"unreviewed fixture domain")
     need(type(visible["case_ref"]) is str and
          visible["case_ref"] in domains[(namespace,applied_mrad)],"unreviewed fixture identity")
@@ -54,14 +55,14 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
         return native
     need(sys.flags.optimize in (0,1), "unreviewed optimization level")
     output = {}
-    for arm in ARMS:
+    for arm in (EXTENDED_ARMS if namespace=="fixture.bsprobe02" else ARMS):
         frozen = arm == "B0"
-        q,r,c = (False,False,False) if frozen else tuple(ch == "1" for ch in arm[1:])
+        q,r,c,t = policy_flags(arm)
         phase = "fit" if frozen else "review"
         attempts = []
         chosen = []
         for row in visible[phase]:
-            reasons = q_reasons(row,q,r,visible["target_revision"]) if not frozen else []
+            reasons = policy_reasons(row,q,r,t,visible["target_revision"]) if not frozen else []
             attempts.append({"trial_ref":row["trial_ref"],"reasons":reasons})
             if not reasons:
                 chosen.append(row)
@@ -70,18 +71,20 @@ def evaluate_arms(visible, prop, *, namespace, applied_mrad, encode_rad):
         positive = next(e for e in model.estimates if e.direction == "POSITIVE")
         c_rows = []
         c_values = []
+        t_values = []
         c_pass = None
         if c:
             for row in visible["counter"]:
-                reasons = q_reasons(row,q,r,visible["target_revision"])
+                reasons = policy_reasons(row,q,r,t,visible["target_revision"])
                 native = query(model,row) if not reasons else None
                 value = validate_native(native) if native is not None else None
                 c_rows.append({"trial_ref":row["trial_ref"],"reasons":reasons,
                                "native":native})
                 if not reasons:
                     c_values.append(None if value is None else abs(value-row["w_mrad"]))
-            c_pass = (len(c_values)>=2 and all(v is not None for v in c_values)
-                      and sum(c_values)/len(c_values)<=PARAMS["c"])
+                    if t:
+                        t_values.append(None if value is None else abs(value-row["t_mrad"]))
+            c_pass = counter_disposition(c_values,t_values,t)
         predictions = []
         for row in visible["queries"]:
             native = query(model,row,row["input_mrad"],row["before_mrad"])

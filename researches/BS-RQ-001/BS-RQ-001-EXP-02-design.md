@@ -1,0 +1,31 @@
+# BS-RQ-001-EXP-02 — Witness dependence, common-mode error & identifiability
+
+Date: 2026-12-18. **Exploratory synthetic design, fixed before execution; no independent review or physical evidence.** Follow-up to [EXP-01](BS-RQ-001-EXP-01-results.md). SYN-01 protocol, configuration, admission HOLD and owner pins unchanged. No operational claims.
+
+## Prior art and question
+
+Unknown error correlations have long been addressed in sensor fusion (Julier & Uhlmann, 1997, [DOI](https://doi.org/10.1109/acc.1997.609105)); functional diagnosability relates to identifiability (Verdière, Jauberthie & Travé-Massuyès, 2015, [DOI](https://doi.org/10.1016/j.jprocont.2015.08.010)); robot sensor/actuator fault isolation also has model-based precedents (Ma & Yang, 2016, [DOI](https://doi.org/10.1016/j.ins.2016.05.016)). Targeted abstract-level check, not a systematic review. JCGM guidance distinguishes correlated measurement quantities and shared uncertainty ([official publication list](https://www.bipm.org/en/committees/jc/jcgm/publications)). This study is not a new covariance-intersection algorithm, diagnostic observer or CAL metrology.
+
+Question: under controlled transmission of a common sensor bias, does an additional witness reduce wrong body-change proposals and error at acceptable coverage? A third sensor is not automatically independent.
+
+## Algebra and controlled mechanisms
+
+Noiseless illustration: z=y+c, w=y+c, t=y+lambda*c. With known lambda != 1 and all values observed, y=(t-lambda*z)/(1-lambda). With lambda=1, rank is one: y and c cannot be separately identified; any shift (y+d,c-d) produces the same readings. Near lambda=1 noise amplification grows. If lambda is unknown or t missing, this simple inversion is not generally justified. The design exposes neither lambda nor hidden labels to policies. Lambda is a deterministic bias transmission factor, **not a Pearson correlation coefficient**, a real-world probability or a certified independence estimate. No algorithm performs the algebraic inversion, which is an identifiability illustration under assumptions.
+
+Actual generator: base response 150 mrad; changed nominal +/-36 mrad, unchanged zero. Positive supplied synthetic input 350 mrad, baseline 0. For each phase index i, y = nominal + 2*(i mod 3 - 1); FIT uses base, uncorrupted. REVIEW/COUNTER z = y + c + (2*(i mod 2)-1), w=y+c, t=y+lambda*c+(i mod 3-1). c = signed bias on all development rows (uniform) or on i mod 3 != 0 (mixed). t supplied on all rows, i mod 4 != 1 (partial), or no rows. FINAL oracle y exact and available for every row, never supplied to predictor. Ordinary lineage witness matches declared target; not a stale-lineage experiment. Deterministic perturbations are not draws from independent random noise. All synthetic values and signs chosen for contrasts, not real safety thresholds.
+
+## Fixed design
+
+216 factorial blocks: bias magnitude {24,48} mrad x transmission {0,1/2,1} x contamination {mixed,uniform} x availability {full,partial,absent} x six states (unchanged with bias sign +/-; changed with independently crossed change sign +/- and bias sign +/-). 9 clean controls: no bias, all availability x {unchanged, negative change, positive change}. 2 separately labelled alias blocks: changed +36 without bias versus unchanged with +36 uniform bias, all witnesses transmit full bias, same declared revision R1, visible numeric sequences including FIT identical; only provenance identities differ. This is a deliberately constructed nonidentifiability example, not a finding of real-world indistinguishability.
+
+227 blocks, 7,718 generated record slots, 1,816 FINAL opportunities, seven arms, 12,712 final arm-query slots per run. Each 8 FIT / 12 REVIEW / 6 COUNTER / 8 FINAL. Report factorial strata separately from clean/alias. No random inference or generalization. Main contrasts B1/B2/B3; retain B0 and all original factorial Q/R/C arms.
+
+- B1 = A000 conventional; B2 = A111 pairwise Q/R/C with z,w; B3 = A111T same estimator and existing policy plus t required and |z-t| <=12 mrad (inclusive), and both witness mean residuals <=20 mrad on >=2 comparable COUNTER rows. Same pool; B3 uses additional information, not an algorithm-only effect. No refit on t, no use of truth or lambda, no mandatory owner checks removed. B3 can refuse but cannot reconstruct unbiased y when every z is contaminated; no physical admission.
+- Loss cap 100 mrad, abstention 40 mrad, sensitivity costs 0/20/40/60/100. Report MAE only for evaluated predictions and coverage separately; fixed opportunities, all reference availability, exact paired loss, correct/incorrect/missed proposals, biased/unbiased row retention, third availability and counter withholding. Group by all factors, report all 72 strata (4 changed or 2 unchanged blocks per stratum), marginals and separate clean/alias controls. No selecting best cost or excluding failures.
+- Predictor sees closed visible packet (z,w,t,ell only during development and input-only FINAL queries). Scorer truth separate; visible commitments omit truth. Case identifiers only provenance. Public formulas are not blind; no claim of external preregistration. Use exact native fit/predict, no alternate estimator. Errors stop, not favorable abstentions. Prior smoke, qualification and EXP-01 semantic hashes must be preserved.
+
+## Anticipated falsification / limits
+
+A genuinely different witness (lambda=0 in this toy bias model) should reject large corrupted rows; recovery needs enough uncontaminated z rows. At full common bias (lambda=1) added agreement cannot guarantee lower error or correct revisions. Missing t can cause total abstention and unfavorable loss. The alias pair must yield identical prediction/decision signatures (excluding identity) but different truth classifications. Any contrary result is reported. The design does not demonstrate probabilistic independence, superiority over all fault-diagnosis methods, or a physical body-schema adaptation capability.
+
+Source: [EXP-02 generator](study/exp02_design.py), [identity](study/exp02_identity.py), [predictor](study/exp02_predict.py), [report](study/exp02_reporting.py), [runner](study/exp02_run.py). No data from SYN-01, no changes to its thresholds, no owner module/CMS/deployment. No reviewer nomination now; the programme continues as exploratory research.
