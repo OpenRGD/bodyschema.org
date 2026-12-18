@@ -1,6 +1,6 @@
 # BodySchema roadmap v1.0 — Research corpus to public portal
 
-Snapshot: 2026-12-18. **Proposed v1 launch-planning baseline, not scientific validation or release authorization.** [Research scope](RESEARCH-SCOPE.md) · [Initial portal plan](docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md).
+Snapshot: 2026-12-18 · BS-CLOSE-01A accepted for drafting. **V1 launch-planning baseline, not scientific validation or release authorization.** [Research scope](RESEARCH-SCOPE.md) · [Initial portal plan](docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md).
 
 ## Decision boundary
 
@@ -10,8 +10,8 @@ EXP-01–05 form the proposed first exploratory corpus. Freeze this research sco
 
 | Step | Milestone | Output | Dependency / current status |
 | --- | --- | --- | --- |
-| 1 | BS-CLOSE-01A — Research Corpus Freeze & Editorial Evidence Map | Five-study verified source/claim inventory, limitations, durable reproducibility plan | Next; EXP-05 integrated, audit/owner disposition pending |
-| 2 | BS-04A — Scientific Editorial Foundation | Six English articles and five study evidence records, supporting copy, verified references and owner editorial/rights disposition | After scope freeze; draft preparation can overlap |
+| 1 | [BS-CLOSE-01A — Research Corpus Freeze & Editorial Evidence Map](docs/editorial/BS-CLOSE-01A-corpus-freeze.md) | Corpus v1 fixed; five-study arithmetic/receipt audit, [manifest](docs/editorial/BS-CLOSE-01A-corpus-manifest.json), [claim map](docs/editorial/BS-CLOSE-01A-editorial-evidence-map.md) | PASS for drafting; rights/attribution and external archive custody pending |
+| 2 | BS-04A — Scientific Editorial Foundation | Six English articles and five study evidence records, supporting copy, verified references and owner editorial/rights disposition | Next; [commissioning briefs ready](docs/editorial/BS-04A-commissioning.md) |
 | 3 | BS-PUBLIC-01A — Information Architecture & Visual Identity | Approved sitemap, distinct scholarly design, reusable templates, accessibility/metadata plan | In parallel with editorial work |
 | 4 | BS-04B / BS-PUBLIC-01B — Shared CMS Admission & Protected Portal Build | Owner-qualified site/projection and protected read-only frontend | Admission and build HOLD; reuse shared CMS; separate explicit static informational decision only if needed |
 | 5 | BS-PUBLIC-01C — Release Candidate & Anonymous Acceptance | Exact build, authorized content scope, functional/public/negative route and privacy checks, rollback | After approved content/build |
@@ -53,4 +53,4 @@ BS-04C (scientific publication acceptance) remains a separate future gate for fo
 
 Existing owner dependencies remain as in [BS-01C](researches/BS-RQ-001/BS-01C-evidence-contracts.md). Native source and CAL/RI/EVOL/Chronograf applicability, action-response authority and trusted custody are separate from the informational release. Maintain evidence maturity and the shared CMS/central canonical entity ownership; no duplicate authorities.
 
-**Next development: BS-CLOSE-01A — Research Corpus Freeze & Editorial Evidence Map.** No new experiment or deployment in this planning checkpoint.
+**Next development: BS-04A — Scientific Editorial Foundation.** Corpus v1 frozen for editorial drafting; BS-PUBLIC-01A may proceed in parallel. No new experiment or deployment required.

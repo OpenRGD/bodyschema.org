@@ -36,10 +36,12 @@ The distinction between declared, observed, calibrated, estimated and predicted 
 - [EXP-04 assumption qualification design](researches/BS-RQ-001/BS-RQ-001-EXP-04-design.md)
 - [EXP-04 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-04-results.md)
 - [EXP-05 qualification chains design](researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md)
-- [EXP-05 qualification chains design](researches/BS-RQ-001/BS-RQ-001-EXP-05-design.md)
 - [EXP-05 executed exploratory results](researches/BS-RQ-001/BS-RQ-001-EXP-05-results.md)
 - [Research scope and first-edition boundary](RESEARCH-SCOPE.md)
 - [Initial public portal plan](docs/portal/BS-PUBLIC-01-PORTAL-PLAN.md)
+- [Frozen research corpus and reproducibility audit](docs/editorial/BS-CLOSE-01A-corpus-freeze.md)
+- [Editorial evidence map](docs/editorial/BS-CLOSE-01A-editorial-evidence-map.md)
+- [First-edition editorial commissioning](docs/editorial/BS-04A-commissioning.md)
 - [Research-to-portal roadmap](ROADMAP.md)
 
 ## Open research principles
@@ -58,4 +60,4 @@ Existing OpenRGD components retain their responsibilities. This repository does 
 
 ## Status
 
-First-edition research/portal planning baseline v1.0, 2026-12-18. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 through EXP-05). The proposed launch corpus is EXP-01–05; new exploratory studies are not required before the initial informational portal. Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
+First-edition research/portal planning baseline v1.0, 2026-12-18. Documentary research, integrated software conformance and separate executed synthetic exploratory studies (EXP-01 through EXP-05). The launch corpus is frozen for editorial drafting at EXP-01–05; actual receipt integrity and arithmetic audit complete. No new exploratory studies required before the initial informational portal. Editorial rights, attribution, CMS admission and release remain pending. Independent protocol review and the full SYN-01 study remain HOLD. No original physical adaptation result is claimed. Repository visibility does not constitute peer review, operational admission, website activation or editorial approval. Contributions and redistribution licensing are to be specified separately; the licenses of upstream and third-party material remain unchanged.
