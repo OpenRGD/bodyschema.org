@@ -90,6 +90,8 @@ jobs:
           "$P" -I -B "$STUDY/probe_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/probe.json"
           "$P" -B -m unittest discover -s "$STUDY" -p test_exp02.py -v
           "$P" -I -B "$STUDY/exp02_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/exp02.json"
+          "$P" -B -m unittest discover -s "$STUDY" -p test_exp03.py -v
+          "$P" -I -B "$STUDY/exp03_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/exp03.json"
           "$P" -I -B "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-normal.json"
           "$P" -I -B -O "$STUDY/qualification_run.py" --prop "$BS_PROP_CHECKOUT" --output "$RUNNER_TEMP/bs-readiness/interface-optimized.json"
           "$P" -B "$STUDY/study_plan.py" --output "$RUNNER_TEMP/bs-readiness/preflight.json"
@@ -136,7 +138,19 @@ jobs:
               or exp2["syn01_evaluated"]!=0 or exp2["scientific_acceptance"] is not False
               or exp2["summary"]["alias"]["policy_outputs_equal_except_provenance"] is not True):
               raise SystemExit("EXP02_SCOPE_OR_ALIAS_MISMATCH")
+          if exp2["semantic_sha256"]!="802075a444a6abcd33793d58df3a421ee2f8ec98f9b18d2ce36b199aed25b722":
+              raise SystemExit("EXP02_REGRESSION")
           print("BS_EXP02_SCOPE_VERIFIED "+exp2["semantic_sha256"])
+          exp3=json.loads((root/"exp03.json").read_bytes())
+          if (exp3["scope"]!="EXPLORATORY_CONDITIONAL_IDENTIFIABILITY_ONLY"
+              or exp3["block_count"]!=116 or exp3["fixture_rows"]!=3944
+              or exp3["final_queries"]!=928 or exp3["comparison_slots"]!=3712
+              or len(exp3["summary"]["strata"])!=12
+              or exp3["syn01_executed"] is not False or exp3["syn01_generated"]!=0
+              or exp3["syn01_evaluated"]!=0 or exp3["scientific_acceptance"] is not False
+              or exp3["summary"]["alias_equal_visible_and_policy"] is not True):
+              raise SystemExit("EXP03_SCOPE_OR_ALIAS_MISMATCH")
+          print("BS_EXP03_SCOPE_VERIFIED "+exp3["semantic_sha256"])
           PY
       - name: Retain readiness receipts only
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f

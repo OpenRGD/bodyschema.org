@@ -29,3 +29,5 @@ EXP-01: [executed synthetic exploratory results](BS-RQ-001/BS-RQ-001-EXP-01-resu
 EXP-02: [witness dependence & identifiability design](BS-RQ-001/BS-RQ-001-EXP-02-design.md). Separate exploratory scope; SYN-01 remains HOLD.
 
 EXP-02: [executed exploratory results](BS-RQ-001/BS-RQ-001-EXP-02-results.md), [exact compact summary](BS-RQ-001/BS-RQ-001-EXP-02-results.json), [24 mrad strata](BS-RQ-001/BS-RQ-001-EXP-02-strata-24mrad.json), [48 mrad strata](BS-RQ-001/BS-RQ-001-EXP-02-strata-48mrad.json). All seven arms; SYN-01 remains HOLD.
+
+EXP-03: [competing explanations and selective adaptation](BS-RQ-001-EXP-03-design.md). Synthetic exploratory only; SYN-01 HOLD.
