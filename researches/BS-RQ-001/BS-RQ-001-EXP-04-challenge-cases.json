@@ -1,0 +1,5832 @@
+{
+  "record_type": "EXPLORATORY_SYNTHETIC_RESULT_LOG_DERIVED",
+  "study": "BS-RQ-001-EXP-04",
+  "tested_head": "786a4d521234fc4e177de61d1cf8715fa3d2ba18",
+  "run": 50299443423,
+  "job": 155149444645,
+  "scope": "EXPLORATORY_ASSUMPTION_QUALIFICATION_ONLY",
+  "cases": [
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "87/2",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "87/2",
+          "87/2"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q108",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": 0,
+        "initial_t": false,
+        "kind": "stale",
+        "lambda": "1",
+        "q_mode": "stale",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-37",
+              "80"
+            ],
+            "delta_bounds": [
+              "-37",
+              "80"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 3,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-37",
+              "80"
+            ],
+            "delta_bounds": [
+              "-37",
+              "80"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "R",
+                "status": "REDUNDANT_REPEAT_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "T",
+            "R"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "NO_MATERIAL_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "173/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "173/4",
+          "173/4"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q109",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 0,
+        "initial_t": false,
+        "kind": "stale",
+        "lambda": "1",
+        "q_mode": "stale",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "37"
+            ],
+            "delta_bounds": [
+              "-80",
+              "37"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 3,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "37"
+            ],
+            "delta_bounds": [
+              "-80",
+              "37"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "R",
+                "status": "REDUNDANT_REPEAT_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "T",
+            "R"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "NO_MATERIAL_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "173/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "173/4",
+          "173/4"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q110",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 28,
+        "initial_t": false,
+        "kind": "stale",
+        "lambda": "1",
+        "q_mode": "stale",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "65"
+            ],
+            "delta_bounds": [
+              "-80",
+              "65"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 3,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "65"
+            ],
+            "delta_bounds": [
+              "-80",
+              "65"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "R",
+                "status": "REDUNDANT_REPEAT_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "T",
+            "R"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "27",
+              "29"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H3"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "87/2",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "87/2",
+          "87/2"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q111",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": -28,
+        "initial_t": false,
+        "kind": "stale",
+        "lambda": "1",
+        "q_mode": "stale",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-65",
+              "80"
+            ],
+            "delta_bounds": [
+              "-65",
+              "80"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 3,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-65",
+              "80"
+            ],
+            "delta_bounds": [
+              "-65",
+              "80"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "R",
+                "status": "REDUNDANT_REPEAT_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "T",
+            "R"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-29",
+              "-27"
+            ],
+            "events": [
+              {
+                "kind": "Q",
+                "status": "STALE_SCOPE"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H3"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "STALE_SCOPE",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "33/8",
+          "33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "33/8",
+          "33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q112",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "conflict",
+        "lambda": "1",
+        "q_mode": "conflict",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "43",
+              "45"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-37",
+              "80"
+            ],
+            "delta_bounds": [
+              "-37",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-37",
+              "80"
+            ],
+            "delta_bounds": [
+              "-37",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "31/8",
+          "31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "31/8",
+          "31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q113",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "conflict",
+        "lambda": "1",
+        "q_mode": "conflict",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-45",
+              "-43"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "37"
+            ],
+            "delta_bounds": [
+              "-80",
+              "37"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "37"
+            ],
+            "delta_bounds": [
+              "-80",
+              "37"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "31/8",
+          "31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "31/8",
+          "31/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q114",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 28,
+        "initial_t": true,
+        "kind": "conflict",
+        "lambda": "1",
+        "q_mode": "conflict",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-17",
+              "-15"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "65"
+            ],
+            "delta_bounds": [
+              "-80",
+              "65"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "65"
+            ],
+            "delta_bounds": [
+              "-80",
+              "65"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "33/8",
+          "33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "33/8",
+          "33/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q115",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": -28,
+        "initial_t": true,
+        "kind": "conflict",
+        "lambda": "1",
+        "q_mode": "conflict",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "15",
+              "17"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-65",
+              "80"
+            ],
+            "delta_bounds": [
+              "-65",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "QUALIFICATION_MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-65",
+              "80"
+            ],
+            "delta_bounds": [
+              "-65",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [],
+                "kind": "Q",
+                "status": "QUALIFICATION_INCONSISTENT"
+              }
+            ],
+            "hint_status": "INVALID_QUALIFICATION_MODEL",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "QUALIFICATION_INCONSISTENT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q116",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "deceptive",
+        "lambda": "1",
+        "q_mode": "deceptive",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "43",
+              "45"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "43",
+              "45"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "43",
+              "45"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q117",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "deceptive",
+        "lambda": "1",
+        "q_mode": "deceptive",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-45",
+              "-43"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-45",
+              "-43"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-45",
+              "-43"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q118",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 28,
+        "initial_t": true,
+        "kind": "deceptive",
+        "lambda": "1",
+        "q_mode": "deceptive",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-17",
+              "-15"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-17",
+              "-15"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "-17",
+              "-15"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q119",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": -28,
+        "initial_t": true,
+        "kind": "deceptive",
+        "lambda": "1",
+        "q_mode": "deceptive",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "15",
+              "17"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "15",
+              "17"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 1,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "15",
+              "17"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "0"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "SUPPORTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "87/2",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "87/2",
+          "87/2"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q120",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": 0,
+        "initial_t": false,
+        "kind": "missing",
+        "lambda": "1",
+        "q_mode": "missing",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-37",
+              "80"
+            ],
+            "delta_bounds": [
+              "-37",
+              "80"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "NO_MATERIAL_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "T",
+            "A"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 3,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "NO_MATERIAL_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "173/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "173/4",
+          "173/4"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q121",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 0,
+        "initial_t": false,
+        "kind": "missing",
+        "lambda": "1",
+        "q_mode": "missing",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "37"
+            ],
+            "delta_bounds": [
+              "-80",
+              "37"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "NO_MATERIAL_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "T",
+            "A"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 3,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "NO_MATERIAL_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "173/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "173/4",
+          "173/4"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q122",
+      "factors": {
+        "bias": -44,
+        "counter_bias": -44,
+        "delta": 28,
+        "initial_t": false,
+        "kind": "missing",
+        "lambda": "1",
+        "q_mode": "missing",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-80",
+              "65"
+            ],
+            "delta_bounds": [
+              "-80",
+              "65"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "27",
+              "29"
+            ],
+            "events": [
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H3"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "T",
+            "A"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 3,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "27",
+              "29"
+            ],
+            "events": [
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H3"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "87/2",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "87/2",
+          "87/2"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 8,
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q123",
+      "factors": {
+        "bias": 44,
+        "counter_bias": 44,
+        "delta": -28,
+        "initial_t": false,
+        "kind": "missing",
+        "lambda": "1",
+        "q_mode": "missing",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-65",
+              "80"
+            ],
+            "delta_bounds": [
+              "-65",
+              "80"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H0",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 4,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-29",
+              "-27"
+            ],
+            "events": [
+              {
+                "kind": "T",
+                "status": "TARGET_WITNESS_ADDED"
+              },
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H3"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "T",
+            "A"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 3,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-29",
+              "-27"
+            ],
+            "events": [
+              {
+                "kind": "A",
+                "status": "DIRECT_SYNTHETIC_REFERENCE_ADDED"
+              }
+            ],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H3"
+            ],
+            "joint_state": "NEGATIVE_CHANGE",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NEGATIVE_CHANGE",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "A"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q124",
+      "factors": {
+        "bias": -44,
+        "counter_bias": 44,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "drift",
+        "lambda": "0",
+        "q_mode": "fresh",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "43",
+            "44",
+            "45",
+            "43",
+            "44",
+            "45",
+            "43",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "351/8",
+            "20": "351/8",
+            "40": "351/8",
+            "60": "351/8",
+            "100": "351/8"
+          },
+          "mae_mrad": "351/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "MODEL_INCONSISTENT",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "MODEL_INCONSISTENT",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-46",
+              "-42"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "MODEL_INCONSISTENT",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q125",
+      "factors": {
+        "bias": 44,
+        "counter_bias": -44,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "drift",
+        "lambda": "0",
+        "q_mode": "fresh",
+        "resources": "rich"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "45",
+            "44",
+            "43",
+            "45",
+            "44",
+            "43",
+            "45",
+            "44"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "353/8",
+            "20": "353/8",
+            "40": "353/8",
+            "60": "353/8",
+            "100": "353/8"
+          },
+          "mae_mrad": "353/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "MODEL_INCONSISTENT",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "MODEL_INCONSISTENT",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 0,
+          "decision": "MODEL_INCONSISTENT",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "42",
+              "46"
+            ],
+            "delta_bounds": [
+              "-1",
+              "1"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H2"
+            ],
+            "joint_state": "MODEL_INCONSISTENT",
+            "lambdas": [
+              "0",
+              "1/2",
+              "1"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "NO_MATERIAL_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-315/8",
+          "-315/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q126",
+      "factors": {
+        "bias": 0,
+        "counter_bias": 0,
+        "delta": 28,
+        "initial_t": true,
+        "kind": "alias",
+        "lambda": "1",
+        "q_mode": "fresh",
+        "resources": "scarce"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "predictions": 8,
+          "proposal": "CORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "27",
+              "29"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": false
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 2,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-53",
+              "80"
+            ],
+            "delta_bounds": [
+              "-53",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "1"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              },
+              {
+                "kind": "R",
+                "status": "REDUNDANT_REPEAT_ADDED"
+              }
+            ],
+            "hint_status": "INVALIDATED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "1"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "R"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "MISSED_CHANGE",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-53",
+              "80"
+            ],
+            "delta_bounds": [
+              "-53",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "1"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "INVALIDATED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "1"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    },
+    {
+      "B2_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-95/8",
+          "-95/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B4_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-95/8",
+          "-95/8"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "B5_B6": {
+        "common_count": 0,
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 8,
+        "scheduled": 8
+      },
+      "case_ref": "q127",
+      "factors": {
+        "bias": 28,
+        "counter_bias": 28,
+        "delta": 0,
+        "initial_t": true,
+        "kind": "alias",
+        "lambda": "1",
+        "q_mode": "fresh",
+        "resources": "scarce"
+      },
+      "metrics": {
+        "B1": {
+          "abs_errors_mrad": [
+            "29",
+            "28",
+            "27",
+            "29",
+            "28",
+            "27",
+            "29",
+            "28"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "225/8",
+            "20": "225/8",
+            "40": "225/8",
+            "60": "225/8",
+            "100": "225/8"
+          },
+          "mae_mrad": "225/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B2": {
+          "abs_errors_mrad": [
+            "29",
+            "28",
+            "27",
+            "29",
+            "28",
+            "27",
+            "29",
+            "28"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "225/8",
+            "20": "225/8",
+            "40": "225/8",
+            "60": "225/8",
+            "100": "225/8"
+          },
+          "mae_mrad": "225/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B3": {
+          "abs_errors_mrad": [
+            "29",
+            "28",
+            "27",
+            "29",
+            "28",
+            "27",
+            "29",
+            "28"
+          ],
+          "credits": 0,
+          "decision": "RAW_POLICY",
+          "loss_mrad": {
+            "0": "225/8",
+            "20": "225/8",
+            "40": "225/8",
+            "60": "225/8",
+            "100": "225/8"
+          },
+          "mae_mrad": "225/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": null,
+          "reads": [],
+          "scheduled": 8
+        },
+        "B4": {
+          "abs_errors_mrad": [
+            "29",
+            "28",
+            "27",
+            "29",
+            "28",
+            "27",
+            "29",
+            "28"
+          ],
+          "credits": 0,
+          "decision": "BOUNDED_CORRECTED",
+          "loss_mrad": {
+            "0": "225/8",
+            "20": "225/8",
+            "40": "225/8",
+            "60": "225/8",
+            "100": "225/8"
+          },
+          "mae_mrad": "225/8",
+          "predictions": 8,
+          "proposal": "INCORRECT_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": true,
+            "bias_bounds": [
+              "-2",
+              "2"
+            ],
+            "delta_bounds": [
+              "27",
+              "29"
+            ],
+            "events": [],
+            "hint_status": "NOT_TESTED",
+            "hypotheses": [
+              "H1"
+            ],
+            "joint_state": "POSITIVE_CHANGE",
+            "lambdas": [
+              "0"
+            ],
+            "qualification": "UNQUALIFIED_HINT",
+            "review_state": "POSITIVE_CHANGE",
+            "truth_in_joint": false,
+            "truth_in_review": false,
+            "wrong_decisive_state": true
+          },
+          "reads": [],
+          "scheduled": 8
+        },
+        "B5": {
+          "abs_errors_mrad": [],
+          "credits": 2,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-53",
+              "80"
+            ],
+            "delta_bounds": [
+              "-53",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "1"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              },
+              {
+                "kind": "R",
+                "status": "REDUNDANT_REPEAT_ADDED"
+              }
+            ],
+            "hint_status": "INVALIDATED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "1"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q",
+            "R"
+          ],
+          "scheduled": 8
+        },
+        "B6": {
+          "abs_errors_mrad": [],
+          "credits": 1,
+          "decision": "REVIEW_UNRESOLVED",
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "predictions": 0,
+          "proposal": "NO_UNNECESSARY_PROPOSAL",
+          "qualification": {
+            "accepted_outside_joint_truth": false,
+            "bias_bounds": [
+              "-53",
+              "80"
+            ],
+            "delta_bounds": [
+              "-53",
+              "80"
+            ],
+            "events": [
+              {
+                "compatible_lambdas": [
+                  "1"
+                ],
+                "kind": "Q",
+                "status": "CONDITIONAL_SINGLETON"
+              }
+            ],
+            "hint_status": "INVALIDATED",
+            "hypotheses": [
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "joint_state": "UNRESOLVED",
+            "lambdas": [
+              "1"
+            ],
+            "qualification": "CONDITIONAL_SINGLETON",
+            "review_state": "UNRESOLVED",
+            "truth_in_joint": true,
+            "truth_in_review": true,
+            "wrong_decisive_state": false
+          },
+          "reads": [
+            "Q"
+          ],
+          "scheduled": 8
+        }
+      }
+    }
+  ]
+}

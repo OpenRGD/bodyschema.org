@@ -1,0 +1,6736 @@
+{
+  "record_type": "EXPLORATORY_SYNTHETIC_RESULT_LOG_DERIVED",
+  "date": "2026-12-18",
+  "study": "BS-RQ-001-EXP-04",
+  "tested_head": "786a4d521234fc4e177de61d1cf8715fa3d2ba18",
+  "source_merge": "2bc0f6039680c7823d4716d6c039e945eecf0d7b",
+  "verified_tree": "d952114f11fdeac5eb9f0e84315f7a56c67a6979",
+  "run": 50299443423,
+  "job": 155149444645,
+  "run_url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50299443423",
+  "artifact": {
+    "id": 17228536742,
+    "url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50299443423/artifacts/17228536742",
+    "bytes": 3865515,
+    "reported_zip_sha256": "5b34f6b6abc128605205b699f1091643ed60ba204c48f7631f5eff935eb1cf0e",
+    "expires_at": "2026-12-25T12:58:48Z",
+    "raw_zip_rehashed": false
+  },
+  "receipt": {
+    "block_count": 128,
+    "comparison_slots": 6144,
+    "derived_native_query_slots": 4080,
+    "final_queries": 1024,
+    "fixture_rows": 4352,
+    "id": "BS-RQ-001-EXP-04",
+    "independent_review": false,
+    "optimization": 0,
+    "physical_authorized": false,
+    "preregistered": false,
+    "qualification_requests": {
+      "B5": 230,
+      "B6": 184
+    },
+    "raw_arm_query_slots": 7168,
+    "scientific_acceptance": false,
+    "scope": "EXPLORATORY_ASSUMPTION_QUALIFICATION_ONLY",
+    "semantic_sha256": "c82fdd32a600d6ce34d7e00b7dd41680a3a67e76fcb92e1ad11b331f123858a5",
+    "syn01_evaluated": 0,
+    "syn01_executed": false,
+    "syn01_generated": 0
+  },
+  "strata": [
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": true,
+      "lambda": "0",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "215/8",
+            "2": "215/8",
+            "5": "215/8"
+          },
+          "compared": 24,
+          "coverage": "1/3",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "5/24",
+            "20": "325/24",
+            "40": "215/8",
+            "60": "965/24",
+            "100": "535/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "MISSED_CHANGE": 4,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "5/8",
+            "5": "5/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "rich",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": true,
+      "lambda": "0",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "215/8",
+            "2": "215/8",
+            "5": "215/8"
+          },
+          "compared": 24,
+          "coverage": "1/3",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "5/24",
+            "20": "325/24",
+            "40": "215/8",
+            "60": "965/24",
+            "100": "535/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "MISSED_CHANGE": 4,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "5/8",
+            "5": "5/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "scarce",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": false,
+      "lambda": "0",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "rich",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": false,
+      "lambda": "0",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "SUPPORTED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "scarce",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "57/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "57/4",
+          "57/4"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": true,
+      "lambda": "1/2",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "215/8",
+            "2": "215/8",
+            "5": "215/8"
+          },
+          "compared": 24,
+          "coverage": "1/3",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "5/24",
+            "20": "325/24",
+            "40": "215/8",
+            "60": "965/24",
+            "100": "535/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "MISSED_CHANGE": 4,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 9,
+          "adjusted_loss_at_a40": {
+            "0": "119/8",
+            "2": "119/8",
+            "5": "119/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "119/8",
+            "20": "119/8",
+            "40": "119/8",
+            "60": "119/8",
+            "100": "119/8"
+          },
+          "mae_mrad": "119/8",
+          "max_error_mrad": "23",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 4,
+            "MISSED_CHANGE": 2,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 4
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "rich",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "57/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "57/4",
+          "57/4"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": true,
+      "lambda": "1/2",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "215/8",
+            "2": "215/8",
+            "5": "215/8"
+          },
+          "compared": 24,
+          "coverage": "1/3",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "5/24",
+            "20": "325/24",
+            "40": "215/8",
+            "60": "965/24",
+            "100": "535/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "MISSED_CHANGE": 4,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 9,
+          "adjusted_loss_at_a40": {
+            "0": "119/8",
+            "2": "119/8",
+            "5": "119/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "119/8",
+            "20": "119/8",
+            "40": "119/8",
+            "60": "119/8",
+            "100": "119/8"
+          },
+          "mae_mrad": "119/8",
+          "max_error_mrad": "23",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 4,
+            "MISSED_CHANGE": 2,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 4
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "21/8",
+            "5": "45/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "1",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "scarce",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": false,
+      "lambda": "1/2",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "rich",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": false,
+      "lambda": "1/2",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "37/8",
+            "5": "85/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "T": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "scarce",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": true,
+      "lambda": "1",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 9,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 4
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "69/8",
+            "5": "165/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "4",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "A": 9,
+            "Q": 9
+          },
+          "total_credits": 36,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "69/8",
+            "5": "165/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "4",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "A": 9,
+            "Q": 9
+          },
+          "total_credits": 36,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "rich",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-251/24",
+          "-251/24"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-251/24",
+          "-251/24"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": true,
+      "lambda": "1",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 9,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 4
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "44",
+            "5": "50"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "2",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "R": 9
+          },
+          "total_credits": 18,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "42",
+            "5": "45"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "1",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "scarce",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 9,
+        "common_count": 72,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "347/12",
+          "347/12"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "315/8",
+          "315/8"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": false,
+      "lambda": "1",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "46",
+            "5": "55"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "3",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "R": 9,
+            "T": 9
+          },
+          "total_credits": 27,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "5/8",
+            "2": "69/8",
+            "5": "165/8"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "BOUNDED_CORRECTED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "5/8",
+            "20": "5/8",
+            "40": "5/8",
+            "60": "5/8",
+            "100": "5/8"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "4",
+          "proposals": {
+            "CORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "A": 9,
+            "Q": 9
+          },
+          "total_credits": 36,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "rich",
+      "scheduled": 72
+    },
+    {
+      "B2_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-251/24",
+          "-251/24"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B4_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "B5_B6": {
+        "blocks": 9,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "0",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 72,
+        "scheduled": 72
+      },
+      "blocks": 9,
+      "initial_t": false,
+      "lambda": "1",
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 72,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 2,
+            "INCORRECT_PROPOSAL": 6,
+            "NO_UNNECESSARY_PROPOSAL": 1
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "RAW_POLICY": 9
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "40",
+            "5": "40"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "NOT_TESTED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "0",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 9
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 0,
+          "truth_in_review": 0,
+          "wrong_decisive_states": 0
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "46",
+            "5": "55"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "3",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9,
+            "R": 9,
+            "T": 9
+          },
+          "total_credits": 27,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "40",
+            "2": "42",
+            "5": "45"
+          },
+          "compared": 0,
+          "coverage": "0",
+          "decisions": {
+            "REVIEW_UNRESOLVED": 9
+          },
+          "hint_status": {
+            "INVALIDATED": 9
+          },
+          "loss_mrad": {
+            "0": "0",
+            "20": "20",
+            "40": "40",
+            "60": "60",
+            "100": "100"
+          },
+          "mae_mrad": null,
+          "max_error_mrad": null,
+          "mean_credits": "1",
+          "proposals": {
+            "MISSED_CHANGE": 6,
+            "NO_UNNECESSARY_PROPOSAL": 3
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 9
+          },
+          "reads": {
+            "Q": 9
+          },
+          "total_credits": 9,
+          "truth_in_joint": 9,
+          "truth_in_review": 9,
+          "wrong_decisive_states": 0
+        }
+      },
+      "resources": "scarce",
+      "scheduled": 72
+    }
+  ],
+  "summary": {
+    "factorial": {
+      "B2_B6": {
+        "blocks": 108,
+        "common_block_count": 90,
+        "common_count": 720,
+        "common_coverage": "5/6",
+        "common_mae_gain_mrad": "347/12",
+        "coverage_B1": "1",
+        "coverage_B2": "5/6",
+        "delta_bounds_mrad": [
+          "1073/48",
+          "1073/48"
+        ],
+        "reference_count": 864,
+        "scheduled": 864
+      },
+      "B4_B6": {
+        "blocks": 108,
+        "common_block_count": 45,
+        "common_count": 360,
+        "common_coverage": "5/12",
+        "common_mae_gain_mrad": "689/60",
+        "coverage_B1": "1/2",
+        "coverage_B2": "5/6",
+        "delta_bounds_mrad": [
+          "1463/72",
+          "1463/72"
+        ],
+        "reference_count": 864,
+        "scheduled": 864
+      },
+      "B5_B6": {
+        "blocks": 108,
+        "common_block_count": 81,
+        "common_count": 648,
+        "common_coverage": "3/4",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "3/4",
+        "coverage_B2": "5/6",
+        "delta_bounds_mrad": [
+          "105/32",
+          "105/32"
+        ],
+        "reference_count": 864,
+        "scheduled": 864
+      },
+      "blocks": 108,
+      "policies": {
+        "B1": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 864,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 108
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 24,
+            "INCORRECT_PROPOSAL": 72,
+            "NO_UNNECESSARY_PROPOSAL": 12
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B2": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "709/24",
+            "2": "709/24",
+            "5": "709/24"
+          },
+          "compared": 864,
+          "coverage": "1",
+          "decisions": {
+            "RAW_POLICY": 108
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "709/24",
+            "20": "709/24",
+            "40": "709/24",
+            "60": "709/24",
+            "100": "709/24"
+          },
+          "mae_mrad": "709/24",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 24,
+            "INCORRECT_PROPOSAL": 72,
+            "NO_UNNECESSARY_PROPOSAL": 12
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B3": {
+          "accepted_outside_joint_truth": null,
+          "adjusted_loss_at_a40": {
+            "0": "4879/144",
+            "2": "4879/144",
+            "5": "4879/144"
+          },
+          "compared": 240,
+          "coverage": "5/18",
+          "decisions": {
+            "RAW_POLICY": 108
+          },
+          "hint_status": {},
+          "loss_mrad": {
+            "0": "719/144",
+            "20": "311/16",
+            "40": "4879/144",
+            "60": "6959/144",
+            "100": "11119/144"
+          },
+          "mae_mrad": "719/40",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 12,
+            "INCORRECT_PROPOSAL": 12,
+            "MISSED_CHANGE": 52,
+            "NO_UNNECESSARY_PROPOSAL": 32
+          },
+          "qualification": {},
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": null,
+          "truth_in_review": null,
+          "wrong_decisive_states": null
+        },
+        "B4": {
+          "accepted_outside_joint_truth": 36,
+          "adjusted_loss_at_a40": {
+            "0": "3961/144",
+            "2": "3961/144",
+            "5": "3961/144"
+          },
+          "compared": 432,
+          "coverage": "1/2",
+          "decisions": {
+            "BOUNDED_CORRECTED": 54,
+            "REVIEW_UNRESOLVED": 54
+          },
+          "hint_status": {
+            "NOT_TESTED": 108
+          },
+          "loss_mrad": {
+            "0": "1081/144",
+            "20": "2521/144",
+            "40": "3961/144",
+            "60": "5401/144",
+            "100": "8281/144"
+          },
+          "mae_mrad": "1081/72",
+          "max_error_mrad": "45",
+          "mean_credits": "0",
+          "proposals": {
+            "CORRECT_PROPOSAL": 20,
+            "INCORRECT_PROPOSAL": 20,
+            "MISSED_CHANGE": 40,
+            "NO_UNNECESSARY_PROPOSAL": 28
+          },
+          "qualification": {
+            "UNQUALIFIED_HINT": 108
+          },
+          "reads": {},
+          "total_credits": 0,
+          "truth_in_joint": 36,
+          "truth_in_review": 36,
+          "wrong_decisive_states": 16
+        },
+        "B5": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "335/32",
+            "2": "463/32",
+            "5": "655/32"
+          },
+          "compared": 648,
+          "coverage": "3/4",
+          "decisions": {
+            "BOUNDED_CORRECTED": 81,
+            "REVIEW_UNRESOLVED": 27
+          },
+          "hint_status": {
+            "INVALIDATED": 72,
+            "SUPPORTED": 36
+          },
+          "loss_mrad": {
+            "0": "15/32",
+            "20": "175/32",
+            "40": "335/32",
+            "60": "495/32",
+            "100": "815/32"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "2",
+          "proposals": {
+            "CORRECT_PROPOSAL": 54,
+            "MISSED_CHANGE": 18,
+            "NO_UNNECESSARY_PROPOSAL": 36
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 108
+          },
+          "reads": {
+            "A": 9,
+            "Q": 108,
+            "R": 27,
+            "T": 54
+          },
+          "total_credits": 216,
+          "truth_in_joint": 108,
+          "truth_in_review": 108,
+          "wrong_decisive_states": 0
+        },
+        "B6": {
+          "accepted_outside_joint_truth": 0,
+          "adjusted_loss_at_a40": {
+            "0": "115/16",
+            "2": "521/48",
+            "5": "785/48"
+          },
+          "compared": 720,
+          "coverage": "5/6",
+          "decisions": {
+            "BOUNDED_CORRECTED": 90,
+            "REVIEW_UNRESOLVED": 18
+          },
+          "hint_status": {
+            "INVALIDATED": 72,
+            "SUPPORTED": 36
+          },
+          "loss_mrad": {
+            "0": "25/48",
+            "20": "185/48",
+            "40": "115/16",
+            "60": "505/48",
+            "100": "275/16"
+          },
+          "mae_mrad": "5/8",
+          "max_error_mrad": "1",
+          "mean_credits": "11/6",
+          "proposals": {
+            "CORRECT_PROPOSAL": 60,
+            "MISSED_CHANGE": 12,
+            "NO_UNNECESSARY_PROPOSAL": 36
+          },
+          "qualification": {
+            "CONDITIONAL_SINGLETON": 108
+          },
+          "reads": {
+            "A": 18,
+            "Q": 108,
+            "T": 36
+          },
+          "total_credits": 198,
+          "truth_in_joint": 108,
+          "truth_in_review": 108,
+          "wrong_decisive_states": 0
+        }
+      },
+      "scheduled": 864
+    },
+    "by_resources": {
+      "rich": {
+        "B2_B6": {
+          "blocks": 54,
+          "common_block_count": 54,
+          "common_count": 432,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "347/12",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "347/12",
+            "347/12"
+          ],
+          "reference_count": 432,
+          "scheduled": 432
+        },
+        "B4_B6": {
+          "blocks": 54,
+          "common_block_count": 27,
+          "common_count": 216,
+          "common_coverage": "1/2",
+          "common_mae_gain_mrad": "259/18",
+          "coverage_B1": "1/2",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "3871/144",
+            "3871/144"
+          ],
+          "reference_count": 432,
+          "scheduled": 432
+        },
+        "B5_B6": {
+          "blocks": 54,
+          "common_block_count": 45,
+          "common_count": 360,
+          "common_coverage": "5/6",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "5/6",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "105/16",
+            "105/16"
+          ],
+          "reference_count": 432,
+          "scheduled": 432
+        },
+        "blocks": 54,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 432,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 54
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 36,
+              "NO_UNNECESSARY_PROPOSAL": 6
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 432,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 54
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 36,
+              "NO_UNNECESSARY_PROPOSAL": 6
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "4879/144",
+              "2": "4879/144",
+              "5": "4879/144"
+            },
+            "compared": 120,
+            "coverage": "5/18",
+            "decisions": {
+              "RAW_POLICY": 54
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "719/144",
+              "20": "311/16",
+              "40": "4879/144",
+              "60": "6959/144",
+              "100": "11119/144"
+            },
+            "mae_mrad": "719/40",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 6,
+              "INCORRECT_PROPOSAL": 6,
+              "MISSED_CHANGE": 26,
+              "NO_UNNECESSARY_PROPOSAL": 16
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 18,
+            "adjusted_loss_at_a40": {
+              "0": "3961/144",
+              "2": "3961/144",
+              "5": "3961/144"
+            },
+            "compared": 216,
+            "coverage": "1/2",
+            "decisions": {
+              "BOUNDED_CORRECTED": 27,
+              "REVIEW_UNRESOLVED": 27
+            },
+            "hint_status": {
+              "NOT_TESTED": 54
+            },
+            "loss_mrad": {
+              "0": "1081/144",
+              "20": "2521/144",
+              "40": "3961/144",
+              "60": "5401/144",
+              "100": "8281/144"
+            },
+            "mae_mrad": "1081/72",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 10,
+              "INCORRECT_PROPOSAL": 10,
+              "MISSED_CHANGE": 20,
+              "NO_UNNECESSARY_PROPOSAL": 14
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 54
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 18,
+            "truth_in_review": 18,
+            "wrong_decisive_states": 8
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "115/16",
+              "2": "553/48",
+              "5": "865/48"
+            },
+            "compared": 360,
+            "coverage": "5/6",
+            "decisions": {
+              "BOUNDED_CORRECTED": 45,
+              "REVIEW_UNRESOLVED": 9
+            },
+            "hint_status": {
+              "INVALIDATED": 36,
+              "SUPPORTED": 18
+            },
+            "loss_mrad": {
+              "0": "25/48",
+              "20": "185/48",
+              "40": "115/16",
+              "60": "505/48",
+              "100": "275/16"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "13/6",
+            "proposals": {
+              "CORRECT_PROPOSAL": 30,
+              "MISSED_CHANGE": 6,
+              "NO_UNNECESSARY_PROPOSAL": 18
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 54
+            },
+            "reads": {
+              "A": 9,
+              "Q": 54,
+              "R": 9,
+              "T": 27
+            },
+            "total_credits": 117,
+            "truth_in_joint": 54,
+            "truth_in_review": 54,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "5/8",
+              "2": "127/24",
+              "5": "295/24"
+            },
+            "compared": 432,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 54
+            },
+            "hint_status": {
+              "INVALIDATED": 36,
+              "SUPPORTED": 18
+            },
+            "loss_mrad": {
+              "0": "5/8",
+              "20": "5/8",
+              "40": "5/8",
+              "60": "5/8",
+              "100": "5/8"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "7/3",
+            "proposals": {
+              "CORRECT_PROPOSAL": 36,
+              "NO_UNNECESSARY_PROPOSAL": 18
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 54
+            },
+            "reads": {
+              "A": 18,
+              "Q": 54,
+              "T": 18
+            },
+            "total_credits": 126,
+            "truth_in_joint": 54,
+            "truth_in_review": 54,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 432
+      },
+      "scarce": {
+        "B2_B6": {
+          "blocks": 54,
+          "common_block_count": 36,
+          "common_count": 288,
+          "common_coverage": "2/3",
+          "common_mae_gain_mrad": "347/12",
+          "coverage_B1": "1",
+          "coverage_B2": "2/3",
+          "delta_bounds_mrad": [
+            "379/24",
+            "379/24"
+          ],
+          "reference_count": 432,
+          "scheduled": 432
+        },
+        "B4_B6": {
+          "blocks": 54,
+          "common_block_count": 18,
+          "common_count": 144,
+          "common_coverage": "1/3",
+          "common_mae_gain_mrad": "57/8",
+          "coverage_B1": "1/2",
+          "coverage_B2": "2/3",
+          "delta_bounds_mrad": [
+            "1981/144",
+            "1981/144"
+          ],
+          "reference_count": 432,
+          "scheduled": 432
+        },
+        "B5_B6": {
+          "blocks": 54,
+          "common_block_count": 36,
+          "common_count": 288,
+          "common_coverage": "2/3",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "2/3",
+          "coverage_B2": "2/3",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 432,
+          "scheduled": 432
+        },
+        "blocks": 54,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 432,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 54
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 36,
+              "NO_UNNECESSARY_PROPOSAL": 6
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 432,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 54
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 36,
+              "NO_UNNECESSARY_PROPOSAL": 6
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "4879/144",
+              "2": "4879/144",
+              "5": "4879/144"
+            },
+            "compared": 120,
+            "coverage": "5/18",
+            "decisions": {
+              "RAW_POLICY": 54
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "719/144",
+              "20": "311/16",
+              "40": "4879/144",
+              "60": "6959/144",
+              "100": "11119/144"
+            },
+            "mae_mrad": "719/40",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 6,
+              "INCORRECT_PROPOSAL": 6,
+              "MISSED_CHANGE": 26,
+              "NO_UNNECESSARY_PROPOSAL": 16
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 18,
+            "adjusted_loss_at_a40": {
+              "0": "3961/144",
+              "2": "3961/144",
+              "5": "3961/144"
+            },
+            "compared": 216,
+            "coverage": "1/2",
+            "decisions": {
+              "BOUNDED_CORRECTED": 27,
+              "REVIEW_UNRESOLVED": 27
+            },
+            "hint_status": {
+              "NOT_TESTED": 54
+            },
+            "loss_mrad": {
+              "0": "1081/144",
+              "20": "2521/144",
+              "40": "3961/144",
+              "60": "5401/144",
+              "100": "8281/144"
+            },
+            "mae_mrad": "1081/72",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 10,
+              "INCORRECT_PROPOSAL": 10,
+              "MISSED_CHANGE": 20,
+              "NO_UNNECESSARY_PROPOSAL": 14
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 54
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 18,
+            "truth_in_review": 18,
+            "wrong_decisive_states": 8
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "55/4",
+              "2": "209/12",
+              "5": "275/12"
+            },
+            "compared": 288,
+            "coverage": "2/3",
+            "decisions": {
+              "BOUNDED_CORRECTED": 36,
+              "REVIEW_UNRESOLVED": 18
+            },
+            "hint_status": {
+              "INVALIDATED": 36,
+              "SUPPORTED": 18
+            },
+            "loss_mrad": {
+              "0": "5/12",
+              "20": "85/12",
+              "40": "55/4",
+              "60": "245/12",
+              "100": "135/4"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "11/6",
+            "proposals": {
+              "CORRECT_PROPOSAL": 24,
+              "MISSED_CHANGE": 12,
+              "NO_UNNECESSARY_PROPOSAL": 18
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 54
+            },
+            "reads": {
+              "Q": 54,
+              "R": 18,
+              "T": 27
+            },
+            "total_credits": 99,
+            "truth_in_joint": 54,
+            "truth_in_review": 54,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "55/4",
+              "2": "197/12",
+              "5": "245/12"
+            },
+            "compared": 288,
+            "coverage": "2/3",
+            "decisions": {
+              "BOUNDED_CORRECTED": 36,
+              "REVIEW_UNRESOLVED": 18
+            },
+            "hint_status": {
+              "INVALIDATED": 36,
+              "SUPPORTED": 18
+            },
+            "loss_mrad": {
+              "0": "5/12",
+              "20": "85/12",
+              "40": "55/4",
+              "60": "245/12",
+              "100": "135/4"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "4/3",
+            "proposals": {
+              "CORRECT_PROPOSAL": 24,
+              "MISSED_CHANGE": 12,
+              "NO_UNNECESSARY_PROPOSAL": 18
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 54
+            },
+            "reads": {
+              "Q": 54,
+              "T": 18
+            },
+            "total_credits": 72,
+            "truth_in_joint": 54,
+            "truth_in_review": 54,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 432
+      }
+    },
+    "by_state": {
+      "0": {
+        "B2_B6": {
+          "blocks": 36,
+          "common_block_count": 30,
+          "common_count": 240,
+          "common_coverage": "5/6",
+          "common_mae_gain_mrad": "347/12",
+          "coverage_B1": "1",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "1073/48",
+            "1073/48"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "B4_B6": {
+          "blocks": 36,
+          "common_block_count": 15,
+          "common_count": 120,
+          "common_coverage": "5/12",
+          "common_mae_gain_mrad": "689/60",
+          "coverage_B1": "1/2",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "1463/72",
+            "1463/72"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "B5_B6": {
+          "blocks": 36,
+          "common_block_count": 27,
+          "common_count": 216,
+          "common_coverage": "3/4",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "3/4",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "105/32",
+            "105/32"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "blocks": 36,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 288,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 24,
+              "NO_UNNECESSARY_PROPOSAL": 12
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 288,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 24,
+              "NO_UNNECESSARY_PROPOSAL": 12
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "4879/144",
+              "2": "4879/144",
+              "5": "4879/144"
+            },
+            "compared": 80,
+            "coverage": "5/18",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "719/144",
+              "20": "311/16",
+              "40": "4879/144",
+              "60": "6959/144",
+              "100": "11119/144"
+            },
+            "mae_mrad": "719/40",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4,
+              "NO_UNNECESSARY_PROPOSAL": 32
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 12,
+            "adjusted_loss_at_a40": {
+              "0": "3961/144",
+              "2": "3961/144",
+              "5": "3961/144"
+            },
+            "compared": 144,
+            "coverage": "1/2",
+            "decisions": {
+              "BOUNDED_CORRECTED": 18,
+              "REVIEW_UNRESOLVED": 18
+            },
+            "hint_status": {
+              "NOT_TESTED": 36
+            },
+            "loss_mrad": {
+              "0": "1081/144",
+              "20": "2521/144",
+              "40": "3961/144",
+              "60": "5401/144",
+              "100": "8281/144"
+            },
+            "mae_mrad": "1081/72",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 8,
+              "NO_UNNECESSARY_PROPOSAL": 28
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 36
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 12,
+            "truth_in_review": 12,
+            "wrong_decisive_states": 8
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "335/32",
+              "2": "463/32",
+              "5": "655/32"
+            },
+            "compared": 216,
+            "coverage": "3/4",
+            "decisions": {
+              "BOUNDED_CORRECTED": 27,
+              "REVIEW_UNRESOLVED": 9
+            },
+            "hint_status": {
+              "INVALIDATED": 24,
+              "SUPPORTED": 12
+            },
+            "loss_mrad": {
+              "0": "15/32",
+              "20": "175/32",
+              "40": "335/32",
+              "60": "495/32",
+              "100": "815/32"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "2",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 36
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 36
+            },
+            "reads": {
+              "A": 3,
+              "Q": 36,
+              "R": 9,
+              "T": 18
+            },
+            "total_credits": 72,
+            "truth_in_joint": 36,
+            "truth_in_review": 36,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "115/16",
+              "2": "521/48",
+              "5": "785/48"
+            },
+            "compared": 240,
+            "coverage": "5/6",
+            "decisions": {
+              "BOUNDED_CORRECTED": 30,
+              "REVIEW_UNRESOLVED": 6
+            },
+            "hint_status": {
+              "INVALIDATED": 24,
+              "SUPPORTED": 12
+            },
+            "loss_mrad": {
+              "0": "25/48",
+              "20": "185/48",
+              "40": "115/16",
+              "60": "505/48",
+              "100": "275/16"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "11/6",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 36
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 36
+            },
+            "reads": {
+              "A": 6,
+              "Q": 36,
+              "T": 12
+            },
+            "total_credits": 66,
+            "truth_in_joint": 36,
+            "truth_in_review": 36,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 288
+      },
+      "28": {
+        "B2_B6": {
+          "blocks": 36,
+          "common_block_count": 30,
+          "common_count": 240,
+          "common_coverage": "5/6",
+          "common_mae_gain_mrad": "347/12",
+          "coverage_B1": "1",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "1073/48",
+            "1073/48"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "B4_B6": {
+          "blocks": 36,
+          "common_block_count": 15,
+          "common_count": 120,
+          "common_coverage": "5/12",
+          "common_mae_gain_mrad": "689/60",
+          "coverage_B1": "1/2",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "1463/72",
+            "1463/72"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "B5_B6": {
+          "blocks": 36,
+          "common_block_count": 27,
+          "common_count": 216,
+          "common_coverage": "3/4",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "3/4",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "105/32",
+            "105/32"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "blocks": 36,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 288,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 24
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 288,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 24
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "4879/144",
+              "2": "4879/144",
+              "5": "4879/144"
+            },
+            "compared": 80,
+            "coverage": "5/18",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "719/144",
+              "20": "311/16",
+              "40": "4879/144",
+              "60": "6959/144",
+              "100": "11119/144"
+            },
+            "mae_mrad": "719/40",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 6,
+              "INCORRECT_PROPOSAL": 4,
+              "MISSED_CHANGE": 26
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 12,
+            "adjusted_loss_at_a40": {
+              "0": "3961/144",
+              "2": "3961/144",
+              "5": "3961/144"
+            },
+            "compared": 144,
+            "coverage": "1/2",
+            "decisions": {
+              "BOUNDED_CORRECTED": 18,
+              "REVIEW_UNRESOLVED": 18
+            },
+            "hint_status": {
+              "NOT_TESTED": 36
+            },
+            "loss_mrad": {
+              "0": "1081/144",
+              "20": "2521/144",
+              "40": "3961/144",
+              "60": "5401/144",
+              "100": "8281/144"
+            },
+            "mae_mrad": "1081/72",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 10,
+              "INCORRECT_PROPOSAL": 6,
+              "MISSED_CHANGE": 20
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 36
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 12,
+            "truth_in_review": 12,
+            "wrong_decisive_states": 4
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "335/32",
+              "2": "463/32",
+              "5": "655/32"
+            },
+            "compared": 216,
+            "coverage": "3/4",
+            "decisions": {
+              "BOUNDED_CORRECTED": 27,
+              "REVIEW_UNRESOLVED": 9
+            },
+            "hint_status": {
+              "INVALIDATED": 24,
+              "SUPPORTED": 12
+            },
+            "loss_mrad": {
+              "0": "15/32",
+              "20": "175/32",
+              "40": "335/32",
+              "60": "495/32",
+              "100": "815/32"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "2",
+            "proposals": {
+              "CORRECT_PROPOSAL": 27,
+              "MISSED_CHANGE": 9
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 36
+            },
+            "reads": {
+              "A": 3,
+              "Q": 36,
+              "R": 9,
+              "T": 18
+            },
+            "total_credits": 72,
+            "truth_in_joint": 36,
+            "truth_in_review": 36,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "115/16",
+              "2": "521/48",
+              "5": "785/48"
+            },
+            "compared": 240,
+            "coverage": "5/6",
+            "decisions": {
+              "BOUNDED_CORRECTED": 30,
+              "REVIEW_UNRESOLVED": 6
+            },
+            "hint_status": {
+              "INVALIDATED": 24,
+              "SUPPORTED": 12
+            },
+            "loss_mrad": {
+              "0": "25/48",
+              "20": "185/48",
+              "40": "115/16",
+              "60": "505/48",
+              "100": "275/16"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "11/6",
+            "proposals": {
+              "CORRECT_PROPOSAL": 30,
+              "MISSED_CHANGE": 6
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 36
+            },
+            "reads": {
+              "A": 6,
+              "Q": 36,
+              "T": 12
+            },
+            "total_credits": 66,
+            "truth_in_joint": 36,
+            "truth_in_review": 36,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 288
+      },
+      "-28": {
+        "B2_B6": {
+          "blocks": 36,
+          "common_block_count": 30,
+          "common_count": 240,
+          "common_coverage": "5/6",
+          "common_mae_gain_mrad": "347/12",
+          "coverage_B1": "1",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "1073/48",
+            "1073/48"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "B4_B6": {
+          "blocks": 36,
+          "common_block_count": 15,
+          "common_count": 120,
+          "common_coverage": "5/12",
+          "common_mae_gain_mrad": "689/60",
+          "coverage_B1": "1/2",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "1463/72",
+            "1463/72"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "B5_B6": {
+          "blocks": 36,
+          "common_block_count": 27,
+          "common_count": 216,
+          "common_coverage": "3/4",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "3/4",
+          "coverage_B2": "5/6",
+          "delta_bounds_mrad": [
+            "105/32",
+            "105/32"
+          ],
+          "reference_count": 288,
+          "scheduled": 288
+        },
+        "blocks": 36,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 288,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 24
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "709/24",
+              "2": "709/24",
+              "5": "709/24"
+            },
+            "compared": 288,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "709/24",
+              "20": "709/24",
+              "40": "709/24",
+              "60": "709/24",
+              "100": "709/24"
+            },
+            "mae_mrad": "709/24",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 12,
+              "INCORRECT_PROPOSAL": 24
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "4879/144",
+              "2": "4879/144",
+              "5": "4879/144"
+            },
+            "compared": 80,
+            "coverage": "5/18",
+            "decisions": {
+              "RAW_POLICY": 36
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "719/144",
+              "20": "311/16",
+              "40": "4879/144",
+              "60": "6959/144",
+              "100": "11119/144"
+            },
+            "mae_mrad": "719/40",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 6,
+              "INCORRECT_PROPOSAL": 4,
+              "MISSED_CHANGE": 26
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 12,
+            "adjusted_loss_at_a40": {
+              "0": "3961/144",
+              "2": "3961/144",
+              "5": "3961/144"
+            },
+            "compared": 144,
+            "coverage": "1/2",
+            "decisions": {
+              "BOUNDED_CORRECTED": 18,
+              "REVIEW_UNRESOLVED": 18
+            },
+            "hint_status": {
+              "NOT_TESTED": 36
+            },
+            "loss_mrad": {
+              "0": "1081/144",
+              "20": "2521/144",
+              "40": "3961/144",
+              "60": "5401/144",
+              "100": "8281/144"
+            },
+            "mae_mrad": "1081/72",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 10,
+              "INCORRECT_PROPOSAL": 6,
+              "MISSED_CHANGE": 20
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 36
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 12,
+            "truth_in_review": 12,
+            "wrong_decisive_states": 4
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "335/32",
+              "2": "463/32",
+              "5": "655/32"
+            },
+            "compared": 216,
+            "coverage": "3/4",
+            "decisions": {
+              "BOUNDED_CORRECTED": 27,
+              "REVIEW_UNRESOLVED": 9
+            },
+            "hint_status": {
+              "INVALIDATED": 24,
+              "SUPPORTED": 12
+            },
+            "loss_mrad": {
+              "0": "15/32",
+              "20": "175/32",
+              "40": "335/32",
+              "60": "495/32",
+              "100": "815/32"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "2",
+            "proposals": {
+              "CORRECT_PROPOSAL": 27,
+              "MISSED_CHANGE": 9
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 36
+            },
+            "reads": {
+              "A": 3,
+              "Q": 36,
+              "R": 9,
+              "T": 18
+            },
+            "total_credits": 72,
+            "truth_in_joint": 36,
+            "truth_in_review": 36,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "115/16",
+              "2": "521/48",
+              "5": "785/48"
+            },
+            "compared": 240,
+            "coverage": "5/6",
+            "decisions": {
+              "BOUNDED_CORRECTED": 30,
+              "REVIEW_UNRESOLVED": 6
+            },
+            "hint_status": {
+              "INVALIDATED": 24,
+              "SUPPORTED": 12
+            },
+            "loss_mrad": {
+              "0": "25/48",
+              "20": "185/48",
+              "40": "115/16",
+              "60": "505/48",
+              "100": "275/16"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "11/6",
+            "proposals": {
+              "CORRECT_PROPOSAL": 30,
+              "MISSED_CHANGE": 6
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 36
+            },
+            "reads": {
+              "A": 6,
+              "Q": 36,
+              "T": 12
+            },
+            "total_credits": 66,
+            "truth_in_joint": 36,
+            "truth_in_review": 36,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 288
+      }
+    },
+    "challenges": {
+      "alias": {
+        "B2_B6": {
+          "blocks": 2,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-205/8",
+            "-205/8"
+          ],
+          "reference_count": 16,
+          "scheduled": 16
+        },
+        "B4_B6": {
+          "blocks": 2,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-205/8",
+            "-205/8"
+          ],
+          "reference_count": 16,
+          "scheduled": 16
+        },
+        "B5_B6": {
+          "blocks": 2,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 16,
+          "scheduled": 16
+        },
+        "blocks": 2,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "115/8",
+              "2": "115/8",
+              "5": "115/8"
+            },
+            "compared": 16,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 2
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "115/8",
+              "20": "115/8",
+              "40": "115/8",
+              "60": "115/8",
+              "100": "115/8"
+            },
+            "mae_mrad": "115/8",
+            "max_error_mrad": "29",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 1,
+              "INCORRECT_PROPOSAL": 1
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "115/8",
+              "2": "115/8",
+              "5": "115/8"
+            },
+            "compared": 16,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 2
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "115/8",
+              "20": "115/8",
+              "40": "115/8",
+              "60": "115/8",
+              "100": "115/8"
+            },
+            "mae_mrad": "115/8",
+            "max_error_mrad": "29",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 1,
+              "INCORRECT_PROPOSAL": 1
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "115/8",
+              "2": "115/8",
+              "5": "115/8"
+            },
+            "compared": 16,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 2
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "115/8",
+              "20": "115/8",
+              "40": "115/8",
+              "60": "115/8",
+              "100": "115/8"
+            },
+            "mae_mrad": "115/8",
+            "max_error_mrad": "29",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 1,
+              "INCORRECT_PROPOSAL": 1
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 2,
+            "adjusted_loss_at_a40": {
+              "0": "115/8",
+              "2": "115/8",
+              "5": "115/8"
+            },
+            "compared": 16,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 2
+            },
+            "hint_status": {
+              "NOT_TESTED": 2
+            },
+            "loss_mrad": {
+              "0": "115/8",
+              "20": "115/8",
+              "40": "115/8",
+              "60": "115/8",
+              "100": "115/8"
+            },
+            "mae_mrad": "115/8",
+            "max_error_mrad": "29",
+            "mean_credits": "0",
+            "proposals": {
+              "CORRECT_PROPOSAL": 1,
+              "INCORRECT_PROPOSAL": 1
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 2
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 1
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "44",
+              "5": "50"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "REVIEW_UNRESOLVED": 2
+            },
+            "hint_status": {
+              "INVALIDATED": 2
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "2",
+            "proposals": {
+              "MISSED_CHANGE": 1,
+              "NO_UNNECESSARY_PROPOSAL": 1
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 2
+            },
+            "reads": {
+              "Q": 2,
+              "R": 2
+            },
+            "total_credits": 4,
+            "truth_in_joint": 2,
+            "truth_in_review": 2,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "42",
+              "5": "45"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "REVIEW_UNRESOLVED": 2
+            },
+            "hint_status": {
+              "INVALIDATED": 2
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "1",
+            "proposals": {
+              "MISSED_CHANGE": 1,
+              "NO_UNNECESSARY_PROPOSAL": 1
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 2
+            },
+            "reads": {
+              "Q": 2
+            },
+            "total_credits": 2,
+            "truth_in_joint": 2,
+            "truth_in_review": 2,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 16
+      },
+      "conflict": {
+        "B2_B6": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "4",
+            "4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B4_B6": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "4",
+            "4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B5_B6": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "blocks": 4,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 4,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 4
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 4
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "42",
+              "5": "45"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "QUALIFICATION_MODEL_INCONSISTENT": 4
+            },
+            "hint_status": {
+              "INVALID_QUALIFICATION_MODEL": 4
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "1",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "QUALIFICATION_INCONSISTENT": 4
+            },
+            "reads": {
+              "Q": 4
+            },
+            "total_credits": 4,
+            "truth_in_joint": 4,
+            "truth_in_review": 4,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "42",
+              "5": "45"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "QUALIFICATION_MODEL_INCONSISTENT": 4
+            },
+            "hint_status": {
+              "INVALID_QUALIFICATION_MODEL": 4
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "1",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "QUALIFICATION_INCONSISTENT": 4
+            },
+            "reads": {
+              "Q": 4
+            },
+            "total_credits": 4,
+            "truth_in_joint": 4,
+            "truth_in_review": 4,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 32
+      },
+      "deceptive": {
+        "B2_B6": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B4_B6": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B5_B6": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "blocks": 4,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 4,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 4
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 4
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 4,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "46",
+              "5": "49"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "SUPPORTED": 4
+            },
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "1",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 4
+            },
+            "reads": {
+              "Q": 4
+            },
+            "total_credits": 4,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 4
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 4,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "46",
+              "5": "49"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "SUPPORTED": 4
+            },
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "1",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {
+              "CONDITIONAL_SINGLETON": 4
+            },
+            "reads": {
+              "Q": 4
+            },
+            "total_credits": 4,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 4
+          }
+        },
+        "scheduled": 32
+      },
+      "drift": {
+        "B2_B6": {
+          "blocks": 2,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 16,
+          "scheduled": 16
+        },
+        "B4_B6": {
+          "blocks": 2,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 16,
+          "scheduled": 16
+        },
+        "B5_B6": {
+          "blocks": 2,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 16,
+          "scheduled": 16
+        },
+        "blocks": 2,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 16,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 2
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 2
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "RAW_POLICY": 2
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "RAW_POLICY": 2
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "MODEL_INCONSISTENT": 2
+            },
+            "hint_status": {
+              "NOT_TESTED": 2
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 2
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 2,
+            "wrong_decisive_states": 0
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "MODEL_INCONSISTENT": 2
+            },
+            "hint_status": {
+              "NOT_TESTED": 2
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 2
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 2,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "MODEL_INCONSISTENT": 2
+            },
+            "hint_status": {
+              "NOT_TESTED": 2
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 2
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 2,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 16
+      },
+      "missing": {
+        "B2_B6": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "347/8",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "347/8",
+            "347/8"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B4_B6": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "315/8",
+            "315/8"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B5_B6": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "blocks": 4,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "REVIEW_UNRESOLVED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 4
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 0
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "5/8",
+              "2": "69/8",
+              "5": "165/8"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "5/8",
+              "20": "5/8",
+              "40": "5/8",
+              "60": "5/8",
+              "100": "5/8"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "4",
+            "proposals": {
+              "CORRECT_PROPOSAL": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 4
+            },
+            "reads": {
+              "A": 4,
+              "T": 4
+            },
+            "total_credits": 16,
+            "truth_in_joint": 4,
+            "truth_in_review": 4,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "5/8",
+              "2": "53/8",
+              "5": "125/8"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "5/8",
+              "20": "5/8",
+              "40": "5/8",
+              "60": "5/8",
+              "100": "5/8"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "3",
+            "proposals": {
+              "CORRECT_PROPOSAL": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 4
+            },
+            "reads": {
+              "A": 4
+            },
+            "total_credits": 12,
+            "truth_in_joint": 4,
+            "truth_in_review": 4,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 32
+      },
+      "stale": {
+        "B2_B6": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "347/8",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "347/8",
+            "347/8"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B4_B6": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "315/8",
+            "315/8"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "B5_B6": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "0",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "315/8",
+            "315/8"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "blocks": 4,
+        "policies": {
+          "B1": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B2": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "44",
+              "2": "44",
+              "5": "44"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "44",
+              "20": "44",
+              "40": "44",
+              "60": "44",
+              "100": "44"
+            },
+            "mae_mrad": "44",
+            "max_error_mrad": "45",
+            "mean_credits": "0",
+            "proposals": {
+              "INCORRECT_PROPOSAL": 4
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B3": {
+            "accepted_outside_joint_truth": null,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "RAW_POLICY": 4
+            },
+            "hint_status": {},
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {},
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": null,
+            "truth_in_review": null,
+            "wrong_decisive_states": null
+          },
+          "B4": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "40",
+              "5": "40"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "REVIEW_UNRESOLVED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "0",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "UNQUALIFIED_HINT": 4
+            },
+            "reads": {},
+            "total_credits": 0,
+            "truth_in_joint": 0,
+            "truth_in_review": 0,
+            "wrong_decisive_states": 0
+          },
+          "B5": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "40",
+              "2": "46",
+              "5": "55"
+            },
+            "compared": 0,
+            "coverage": "0",
+            "decisions": {
+              "REVIEW_UNRESOLVED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "0",
+              "20": "20",
+              "40": "40",
+              "60": "60",
+              "100": "100"
+            },
+            "mae_mrad": null,
+            "max_error_mrad": null,
+            "mean_credits": "3",
+            "proposals": {
+              "MISSED_CHANGE": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "STALE_SCOPE": 4
+            },
+            "reads": {
+              "Q": 4,
+              "R": 4,
+              "T": 4
+            },
+            "total_credits": 12,
+            "truth_in_joint": 4,
+            "truth_in_review": 4,
+            "wrong_decisive_states": 0
+          },
+          "B6": {
+            "accepted_outside_joint_truth": 0,
+            "adjusted_loss_at_a40": {
+              "0": "5/8",
+              "2": "69/8",
+              "5": "165/8"
+            },
+            "compared": 32,
+            "coverage": "1",
+            "decisions": {
+              "BOUNDED_CORRECTED": 4
+            },
+            "hint_status": {
+              "NOT_TESTED": 4
+            },
+            "loss_mrad": {
+              "0": "5/8",
+              "20": "5/8",
+              "40": "5/8",
+              "60": "5/8",
+              "100": "5/8"
+            },
+            "mae_mrad": "5/8",
+            "max_error_mrad": "1",
+            "mean_credits": "4",
+            "proposals": {
+              "CORRECT_PROPOSAL": 2,
+              "NO_UNNECESSARY_PROPOSAL": 2
+            },
+            "qualification": {
+              "STALE_SCOPE": 4
+            },
+            "reads": {
+              "A": 4,
+              "Q": 4
+            },
+            "total_credits": 16,
+            "truth_in_joint": 4,
+            "truth_in_review": 4,
+            "wrong_decisive_states": 0
+          }
+        },
+        "scheduled": 32
+      }
+    },
+    "alias_equal_visible_and_policy": true
+  },
+  "case_files": [
+    "BS-RQ-001-EXP-04-cases-lambda-0.json",
+    "BS-RQ-001-EXP-04-cases-lambda-half.json",
+    "BS-RQ-001-EXP-04-cases-lambda-1.json",
+    "BS-RQ-001-EXP-04-challenge-cases.json"
+  ],
+  "engineering": {
+    "distinct_methods": 511,
+    "current_head_executions": 2775,
+    "jobs_passed": 3,
+    "ci_runs": [
+      50299443423,
+      50299443418
+    ],
+    "wheel_lock_matched": true,
+    "smoke_semantic_sha256": "4684310c276731b03c312ea18272bab5f82f08ebfcf2543bd6636389eaffe175",
+    "qualification_semantic_sha256": "faa4f3bc0dba5c92d388413886590a390821a01eb9449c779d718ecc6d750138",
+    "exp01_semantic_sha256": "faa7f07d74ac936958de89b5c0f2afeff1c1af8bb0d6513896c41c3dab0055d8",
+    "exp02_semantic_sha256": "802075a444a6abcd33793d58df3a421ee2f8ec98f9b18d2ce36b199aed25b722",
+    "exp03_semantic_sha256": "fba1c6d50b588fd639fadbe9d617fb059fb05d2ed07d1cdf8a652ae8dad19442",
+    "post_merge_ci": false
+  },
+  "limitations": [
+    "Log-derived exact case and group summaries, not complete raw receipts; artifact temporary and reproducible from tested source.",
+    "Fixed deterministic acquisition catalog, same assumed bounded-error model and synthetic direct reference; structural heuristic not a global optimum, no physical active sensing, real acquisition costs or independent qualification.",
+    "Deceptive Q passes local integrity/scope and produces a wrong assumption; no claim that conditional containment establishes truth or operational admission.",
+    "No independent review, preregistration, population inference or SYN-01 execution."
+  ]
+}
