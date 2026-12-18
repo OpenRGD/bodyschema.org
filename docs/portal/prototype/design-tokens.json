@@ -1,0 +1,34 @@
+{
+  "id": "BS-ATLAS-01",
+  "status": "PROPOSED_VISUAL_IDENTITY",
+  "palette": {
+    "paper": "#f8f6f0",
+    "ink": "#172e30",
+    "muted": "#4e6261",
+    "teal": "#165b55",
+    "rust": "#943c28",
+    "rule": "#bbc5bc",
+    "tint": "#e7eee6"
+  },
+  "typography": {
+    "headings": "Georgia, Times New Roman, serif",
+    "body": "Georgia, Times New Roman, serif",
+    "interface": "system-ui, sans-serif",
+    "labels": "ui-monospace, monospace"
+  },
+  "layout": {
+    "maxWidthPx": 1240,
+    "articleMaxWidthPx": 820,
+    "responsiveBreakpointsPx": [
+      850,
+      520
+    ]
+  },
+  "figureSemantics": {
+    "teal": "candidate or additional evidence",
+    "baseline": "#657773",
+    "rust": "limitations and contradictory/uncertain evidence",
+    "null": "not estimable, never zero"
+  },
+  "externalAssets": false
+}
