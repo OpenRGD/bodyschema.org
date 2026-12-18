@@ -1,0 +1,36 @@
+# BS-RQ-001-EXP-04 — Assumption qualification, model invalidation and information-seeking body schema
+
+2026-12-18. **Fixed synthetic exploratory design, not independently reviewed or preregistered.** Follow-up to [EXP-03](BS-RQ-001-EXP-03-results.md). SYN-01 remains frozen and unexecuted. No device action, real calibration or operational admission.
+
+## Prior art and question
+
+The choice of informative measurements is established in active sensing and model discrimination. Scott, Findeisen, Braatz and Raimondo (2014), [Input design for guaranteed fault diagnosis using zonotopes](https://doi.org/10.1016/j.automatica.2014.03.016), Automatica 50:1580-1589, designs separating inputs for bounded-error fault models with costs. See also [Robotic Systems, active sensing](https://motion.cs.illinois.edu/RoboticSystems/PlanningWithDynamicsAndUncertainty.html). Targeted publisher abstract/section and textbook check, not systematic prior-art review. This study implements neither guaranteed active fault diagnosis nor an optimal input design algorithm. Requests read pre-generated synthetic records from a bounded local store, not physical interventions.
+
+Question: can a research policy recognize an unqualified coupling assumption, invalidate it using separate evidence, and select more informative available records under a fixed budget than a plausible fixed-order acquisition baseline? Can valid-looking but wrong qualification still mislead it?
+
+## Mechanism and assumptions
+
+Reuse EXP-03 exact rational feasible sets, same artificial BASE=160, |error|<=2 mrad, parameter bounds +/-80, material threshold 8 and both projection widths <=8. New synthetic applied input 425 mrad, delta in {-28,0,28}, shared bias c in {-44,0,44}, actual lambda in {0,1/2,1}. Constant response and common bias are model assumptions, not facts. REVIEW and COUNTER z=b+delta+c+periodic +/-1, w=b+delta+c+periodic {-1,0,1}, t=b+delta+lambda*c minus that periodic term. FIT unbiased; FINAL oracle b+delta plus periodic {-1,0,1}. Declared coupling hint always 0, possibly incorrect. Initial t either complete or absent. Declared revision is not used as a truth label by the feasible-set solver. Direct reference adds a separate strip constraining delta, conditional on its assumed zero coupling and error bound. No replacement estimator: actual native PROPRIO fit and predict on derived synthetic REVIEW records, separate lineage, COUNTER not used to fit, candidate pair checked against joint set.
+
+## Information catalog and fixed budget
+
+Only the availability catalog and acquired records are visible to the policy. Local broker delivers the chosen pre-existing synthetic record after each request; replay verifies the sequence and costs. Values of unrequested records and oracle never enter the prediction subprocess. The planner is a pure function in the broker's process, not a security sandbox. All records have exact visible identity, scope and digest; these are synthetic checks, not proof of authenticity or physical independence.
+
+| ID | Record consulted | Credit cost |
+| --- | --- | ---: |
+| Q | Separate calibration-like synthetic observation: known artificial stimulus 32 mrad, two readings lambda*32 +/-1. Filter finite coupling set with error bound 2. | 1 |
+| T | Missing third witness for both development partitions | 1 |
+| A | Direct synthetic reference with known zero coupling: two readings b+delta +/-1 per development partition, separate from FINAL | 3 |
+| R | Exact repeat of existing z sequence; no independent new information | 1 |
+
+Every policy has at most four credits, no repeated requests. No real stimulus is applied; Q and A assume pre-existing qualified synthetic reference channels. Direct reference strip and Q assume applicability to current epoch; this does not certify real instruments. Reject stale Q scope, invalidate hint when nonempty Q-compatible singleton differs, record qualification inconsistency and HOLD if Q admits no model. Joint empty set invalidates constant model and stops; no automatic promotion. Under a valid Q singleton, or a separately present A, a narrow feasible set can support conditional correction. For A with no Q keep all lambda alternatives; body response may be bounded without uniquely resolving coupling. Deceptive Q intentionally violates the assumed qualification model but passes identity and scope checks. No truth-based repair.
+
+Policies: B1/B2/B3 original native arms. B4 immediate EXP-03-style trust of the unqualified singleton hint, no requests. B5 fixed-order Q,T,A,R, skipping unavailable/unaffordable and stopping on candidate or contradiction. B6 structural information-seeking: Q first if third available or obtainable; if Q admits lambda!=1 and t absent request T; otherwise use A if affordable; stop rather than consult redundant R. Stop on candidate or contradiction. Heuristic, not globally optimal; no expected-information or causal superiority claim. Both share catalog and budget; actual acquisition costs recorded. B4 and B5/B6 may differ in information and policy; B5 vs B6 is the acquisition-order contrast.
+
+## Fixed design and outcomes
+
+108 factorial blocks: delta 3 x c 3 x lambda 3 x initial t available 2 x resource catalog rich (Q,T if needed,A,R) or scarce (same but no A). Q fresh, applicable, valid here. 16 challenge blocks, four each stale Q (prior scope, initial t absent), inconsistent Q (readings 0 and 32), deceptive Q (true lambda=1, readings consistent with 0, current scope), missing Q (initial t absent); each crosses (delta,c) = (0,+44),(0,-44),(+28,-44),(-28,+44), rich catalog. 2 drift blocks c flips sign REVIEW to COUNTER, delta=0, lambda=0. 2 alias blocks (delta,c)=(28,0) vs (0,28), true lambda=1, initial t present, same declared revision R1, scarce catalog; visible numeric inputs and available Q/R data match excluding provenance. 128 blocks x 34 original rows = 4,352 record slots; 1,024 FINAL queries; 6,144 displayed-policy slots; 7,168 raw native query slots and additional derived native fits on candidates. Evidence store records, reads and derived rows counted separately, not independent samples.
+
+Report all cases, 12 factorial strata (nine states each) and all six challenge groups. Compare coverage, MAE on evaluated predictions, proposal classifications, bounded loss at 0/20/40/60/100 mrad abstention, 100 mrad cap, hint invalidation, inconsistent model, false decisive state, actual tuple containment and accepted predictions with true tuple excluded. Cost separately in credits; illustrative adjusted loss = mean loss + k*mean credits per block, fixed k={0,2,5} mrad/credit at a=40, not measured economic or hardware cost. Primary descriptive acquisition contrast B5-B6 at a=40; no best-cost selection or p-values. Reuse 15 mrad revision-proposal threshold and 20 mrad correctness margin. Missing t/qualification can increase abstention; valid-looking deceptive Q may still mislead. No numerical threshold chosen from results or transferred to SYN-01.
+
+Source: study/exp04_policy.py, exp04_broker.py, exp04_design.py, exp04_predict.py, exp04_reporting.py, exp04_run.py. Preserve historical semantic receipts and exact pinned owner source. No independent review, physical/CMS work or full SYN-01 invocation.

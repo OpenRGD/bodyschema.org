@@ -50,7 +50,7 @@ def labels(constraints):
                        else "H2" if d=="neutral" else "H3")
     return result
 
-def certificate(rows,lambdas):
+def certificate(rows,lambdas,*,direct=None):
     if tuple(lambdas) not in tuple((x,) for x in LAMBDAS)+(LAMBDAS,):
         raise ValueError("unreviewed coupling assumptions")
     z=[F(r["z_mrad"])-BASE for r in rows]
@@ -60,6 +60,8 @@ def certificate(rows,lambdas):
     regions=[]; hypotheses=set(); points=[]
     for l in lambdas:
         constraints=box(-BOUND,BOUND,-BOUND,BOUND)+strip(1,1,a)+strip(1,F(l),b)
+        if direct is not None:
+            constraints+=strip(1,0,interval([F(v)-BASE for v in direct]))
         vv=vertices(constraints)
         if not vv: continue
         hypotheses.update(labels(constraints))
@@ -71,6 +73,9 @@ def certificate(rows,lambdas):
         "lambdas":list(lambdas),"constant_response_and_common_bias":True},
        "row_count":len(rows),"third_count":len(t),"regions":regions,"hypotheses":sorted(hypotheses),
        "physical_qualified":False,"scientific_acceptance":False}
+    if direct is not None:
+        r["direct_count"]=len(direct)
+        r["assumptions"]["direct_reference_coupling"]="0"
     if not points:
         return {**r,"delta_bounds":None,"bias_bounds":None,"state":"MODEL_INCONSISTENT","narrow":False}
     dl,dh=min(x for x,y in points),max(x for x,y in points)
