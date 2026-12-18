@@ -1,0 +1,810 @@
+{
+  "record_type": "EXPLORATORY_SYNTHETIC_RESULT_LOG_DERIVED",
+  "date": "2026-12-18",
+  "study": "BS-RQ-001-EXP-01",
+  "tested_head": "00d48a9d5d082591f8bda57d4d1c7ac975fcb7fd",
+  "source_merge": "f024717a558c73898a98279bc1970d4f42b792aa",
+  "tree_parity": "VERIFIED",
+  "run": 50255668732,
+  "job": 155001476470,
+  "run_url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50255668732",
+  "artifact": {
+    "id": 17208206767,
+    "url": "https://github.com/OpenRGD/bodyschema.org/actions/runs/50255668732/artifacts/17208206767",
+    "bytes": 133874,
+    "reported_zip_sha256": "96562ca60f9a1bd2211534196f643394041d5765aa29b869e488f39e53a1d111",
+    "expires_at": "2026-12-25T08:20:00Z",
+    "raw_zip_rehashed": false
+  },
+  "receipt": {
+    "arm_query_slots": 960,
+    "block_count": 20,
+    "id": "BS-RQ-001-EXP-01",
+    "independent_review": false,
+    "optimization": 0,
+    "physical_authorized": false,
+    "preregistered": false,
+    "scheduled": 160,
+    "scientific_acceptance": false,
+    "scope": "EXPLORATORY_SYNTHETIC_PROBE_ONLY",
+    "semantic_sha256": "faa7f07d74ac936958de89b5c0f2afeff1c1af8bb0d6513896c41c3dab0055d8",
+    "syn01_evaluated": 0,
+    "syn01_executed": false,
+    "syn01_generated": 0
+  },
+  "condition_summaries": [
+    {
+      "B1": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 0,
+        "counter_compared": 0,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "5/4",
+          "5/4"
+        ],
+        "mae_mrad": "5/4",
+        "max_abs_error_mrad": "2",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "CORRECT_PROPOSAL": 4
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "1/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "B2": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 24,
+        "counter_compared": 24,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "5/4",
+          "5/4"
+        ],
+        "mae_mrad": "5/4",
+        "max_abs_error_mrad": "2",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "CORRECT_PROPOSAL": 4
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "1/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "blocks": 4,
+      "condition": "clean",
+      "contrast": {
+        "blocks": 4,
+        "common_block_count": 4,
+        "common_count": 32,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 32,
+        "scheduled": 32
+      },
+      "sensitivity": {
+        "0": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "20": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "40": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "60": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "100": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        }
+      }
+    },
+    {
+      "B1": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 0,
+        "counter_compared": 0,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "44",
+          "44"
+        ],
+        "mae_mrad": "44",
+        "max_abs_error_mrad": "47",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "INCORRECT_PROPOSAL": 2,
+          "MISSED_CHANGE": 2
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "5/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "B2": {
+        "abstention_reasons": {},
+        "accepted": 16,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 24,
+        "counter_compared": 8,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "7/4",
+          "7/4"
+        ],
+        "mae_mrad": "7/4",
+        "max_abs_error_mrad": "4",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 16,
+        "predictions": 32,
+        "proposal_counts": {
+          "CORRECT_PROPOSAL": 4
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "-7/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "blocks": 4,
+      "condition": "mixed_independent",
+      "contrast": {
+        "blocks": 4,
+        "common_block_count": 4,
+        "common_count": 32,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "169/4",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "169/4",
+          "169/4"
+        ],
+        "reference_count": 32,
+        "scheduled": 32
+      },
+      "sensitivity": {
+        "0": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "169/4",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "169/4",
+            "169/4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "20": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "169/4",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "169/4",
+            "169/4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "40": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "169/4",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "169/4",
+            "169/4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "60": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "169/4",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "169/4",
+            "169/4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "100": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "169/4",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "169/4",
+            "169/4"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        }
+      }
+    },
+    {
+      "B1": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 0,
+        "counter_compared": 0,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "45",
+          "45"
+        ],
+        "mae_mrad": "45",
+        "max_abs_error_mrad": "47",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "INCORRECT_PROPOSAL": 2,
+          "MISSED_CHANGE": 2
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "1/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "B2": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 24,
+        "counter_compared": 24,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "45",
+          "45"
+        ],
+        "mae_mrad": "45",
+        "max_abs_error_mrad": "47",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "INCORRECT_PROPOSAL": 2,
+          "MISSED_CHANGE": 2
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "1/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "blocks": 4,
+      "condition": "shared_error",
+      "contrast": {
+        "blocks": 4,
+        "common_block_count": 4,
+        "common_count": 32,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 32,
+        "scheduled": 32
+      },
+      "sensitivity": {
+        "0": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "20": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "40": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "60": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "100": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        }
+      }
+    },
+    {
+      "B1": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 16,
+        "counter_attempted": 0,
+        "counter_compared": 0,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "1/2",
+          "101/2"
+        ],
+        "mae_mrad": "1",
+        "max_abs_error_mrad": "2",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "CORRECT_PROPOSAL": 4
+        },
+        "reference_count": 16,
+        "scheduled": 32,
+        "signed_bias_mrad": "0",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "B2": {
+        "abstention_reasons": {
+          "COUNTER_WITHHELD": 32
+        },
+        "accepted": 0,
+        "attempted": 48,
+        "compared": 0,
+        "counter_attempted": 24,
+        "counter_compared": 0,
+        "coverage": "0",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "40",
+          "40"
+        ],
+        "mae_mrad": null,
+        "max_abs_error_mrad": null,
+        "nonstale_attempted": 48,
+        "nonstale_retained": 0,
+        "predictions": 0,
+        "proposal_counts": {
+          "MISSED_CHANGE": 4
+        },
+        "reference_count": 16,
+        "scheduled": 32,
+        "signed_bias_mrad": null,
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "blocks": 4,
+      "condition": "missing_witness",
+      "contrast": {
+        "blocks": 4,
+        "common_block_count": 0,
+        "common_count": 0,
+        "common_coverage": "0",
+        "common_mae_gain_mrad": null,
+        "coverage_B1": "1",
+        "coverage_B2": "0",
+        "delta_bounds_mrad": [
+          "-79/2",
+          "21/2"
+        ],
+        "reference_count": 16,
+        "scheduled": 32
+      },
+      "sensitivity": {
+        "0": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "1/2",
+            "101/2"
+          ],
+          "reference_count": 16,
+          "scheduled": 32
+        },
+        "20": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-39/2",
+            "61/2"
+          ],
+          "reference_count": 16,
+          "scheduled": 32
+        },
+        "40": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-79/2",
+            "21/2"
+          ],
+          "reference_count": 16,
+          "scheduled": 32
+        },
+        "60": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-119/2",
+            "-19/2"
+          ],
+          "reference_count": 16,
+          "scheduled": 32
+        },
+        "100": {
+          "blocks": 4,
+          "common_block_count": 0,
+          "common_count": 0,
+          "common_coverage": "0",
+          "common_mae_gain_mrad": null,
+          "coverage_B1": "1",
+          "coverage_B2": "0",
+          "delta_bounds_mrad": [
+            "-199/2",
+            "-99/2"
+          ],
+          "reference_count": 16,
+          "scheduled": 32
+        }
+      }
+    },
+    {
+      "B1": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 0,
+        "counter_compared": 0,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "45",
+          "45"
+        ],
+        "mae_mrad": "45",
+        "max_abs_error_mrad": "47",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "INCORRECT_PROPOSAL": 4
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "1/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "B2": {
+        "abstention_reasons": {},
+        "accepted": 48,
+        "attempted": 48,
+        "compared": 32,
+        "counter_attempted": 24,
+        "counter_compared": 24,
+        "coverage": "1",
+        "exceedance_count": 0,
+        "loss_bounds_mrad": [
+          "45",
+          "45"
+        ],
+        "mae_mrad": "45",
+        "max_abs_error_mrad": "47",
+        "nonstale_attempted": 48,
+        "nonstale_retained": 48,
+        "predictions": 32,
+        "proposal_counts": {
+          "INCORRECT_PROPOSAL": 4
+        },
+        "reference_count": 32,
+        "scheduled": 32,
+        "signed_bias_mrad": "1/4",
+        "stale_attempted": 0,
+        "stale_retained": 0
+      },
+      "blocks": 4,
+      "condition": "unchanged_shared",
+      "contrast": {
+        "blocks": 4,
+        "common_block_count": 4,
+        "common_count": 32,
+        "common_coverage": "1",
+        "common_mae_gain_mrad": "0",
+        "coverage_B1": "1",
+        "coverage_B2": "1",
+        "delta_bounds_mrad": [
+          "0",
+          "0"
+        ],
+        "reference_count": 32,
+        "scheduled": 32
+      },
+      "sensitivity": {
+        "0": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "20": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "40": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "60": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        },
+        "100": {
+          "blocks": 4,
+          "common_block_count": 4,
+          "common_count": 32,
+          "common_coverage": "1",
+          "common_mae_gain_mrad": "0",
+          "coverage_B1": "1",
+          "coverage_B2": "1",
+          "delta_bounds_mrad": [
+            "0",
+            "0"
+          ],
+          "reference_count": 32,
+          "scheduled": 32
+        }
+      }
+    }
+  ],
+  "engineering": {
+    "distinct_methods": 481,
+    "current_head_executions": 2745,
+    "ci_runs": [
+      50255668732,
+      50255668879
+    ],
+    "jobs_passed": 3,
+    "smoke_semantic_sha256": "4684310c276731b03c312ea18272bab5f82f08ebfcf2543bd6636389eaffe175",
+    "qualification_semantic_sha256": "faa4f3bc0dba5c92d388413886590a390821a01eb9449c779d718ecc6d750138",
+    "wheel_lock_matched": true,
+    "post_merge_ci": false
+  },
+  "limitations": [
+    "Log-derived B1/B2 summaries and sensitivity, not raw receipt bytes or all six arm results; full artifact retained temporarily and reproducible from exact head.",
+    "Twenty hand-designed deterministic blocks, no population inference, physical evidence, independent review or preregistration. Repeated probe invocations in tests and receipt are not independent replicates.",
+    "SYN-01 frozen protocol and grid remain unexecuted; no full-study or hardware admission. No parameters tuned on EXP-01 for SYN-01."
+  ]
+}
