@@ -14,7 +14,7 @@ from urllib.parse import quote, urlsplit
 
 from markdown_it import MarkdownIt
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 MANIFEST = "docs/editorial/BS-04A-content-manifest.json"
 CROSSWALK = "docs/portal/BS-PUBLIC-01B-cms-admission.json"
 MANIFEST_BLOB = "c82c846f384082ab0aec573c3186466634132244"
