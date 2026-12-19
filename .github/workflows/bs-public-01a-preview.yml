@@ -44,6 +44,18 @@ jobs:
           test -f portal-output/404.html
           test "$(find portal-output -type f | wc -l)" -eq 19
           echo "BS_PROTECTED_BUILD PASS"
+      - name: Verify and prepare shared CMS draft intake (offline)
+        run: |
+          set -eu
+          python -B -m unittest discover -s docs/portal/prototype -p test_prepare_cms_intake.py -v
+          python -B docs/portal/prototype/prepare_cms_intake.py --output "$RUNNER_TEMP/bodyschema-cms-draft-intake.json"
+      - name: Retain offline draft intake
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: bodyschema-cms-draft-intake
+          path: ${{ runner.temp }}/bodyschema-cms-draft-intake.json
+          retention-days: 7
+          if-no-files-found: error
       - name: Retain local preview archive
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
