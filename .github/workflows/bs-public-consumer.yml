@@ -1,0 +1,43 @@
+name: BodySchema published consumer
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/portal/public/**'
+      - 'vercel.json'
+      - '.github/workflows/bs-public-consumer.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/portal/public/**'
+      - 'vercel.json'
+      - '.github/workflows/bs-public-consumer.yml'
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.16'
+      - run: python -B -m unittest discover -s docs/portal/public -p 'test_*.py' -v
+      - name: Isolated production runtime input allowlist
+        shell: bash
+        run: |
+          set -eu
+          root="$RUNNER_TEMP/bs-runtime"
+          mkdir -p "$root/docs/portal/public" "$root/docs/portal/prototype"
+          cp docs/portal/public/build.py "$root/docs/portal/public/"
+          cp docs/portal/prototype/{atlas.css,plate-01.svg} "$root/docs/portal/prototype/"
+          cp vercel.json "$root/"
+          cd "$root"
+          VERCEL_ENV=production python -B docs/portal/public/build.py
+          test "$(find portal-output -type f | wc -l)" -eq 4
+          test ! -e docs/editorial
+          test ! -e researches
+          echo "BS_RUNTIME_ALLOWLIST PASS"
