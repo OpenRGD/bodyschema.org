@@ -1,0 +1,23 @@
+name: BodySchema hosted admission acceptance
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/portal/public/verify_hosted_admission.py'
+      - '.github/workflows/bs-hosted-admission.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  anonymous-acceptance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.16'
+      - name: Verify commissioning boundary without credentials
+        run: python -B docs/portal/public/verify_hosted_admission.py
