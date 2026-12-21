@@ -1,19 +1,23 @@
 {
   "framework": null,
-  "installCommand": "echo 'Python dependencies installed in isolated preview build'",
-  "buildCommand": "python3 -m venv .preview-venv && .preview-venv/bin/python -m pip install --only-binary=:all: -r docs/portal/prototype/requirements-preview.txt && .preview-venv/bin/python -B docs/portal/prototype/build_protected.py",
+  "installCommand": "echo 'No public portal dependencies'",
+  "buildCommand": "python3 -B docs/portal/public/build.py",
   "outputDirectory": "portal-output",
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
         },
         {
-          "key": "Cache-Control",
-          "value": "private, no-store, max-age=0"
+          "key": "CDN-Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "no-store"
         },
         {
           "key": "X-Content-Type-Options",
@@ -32,6 +36,258 @@
           "value": "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
         }
       ]
+    },
+    {
+      "source": "/(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "^bodyschema\\.org$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
+      "source": "/404.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/research/what-is-a-robot-body-schema/",
+      "destination": "/knowledge/what-is-a-robot-body-schema/",
+      "permanent": true
+    },
+    {
+      "source": "/research/what-is-a-robot-body-schema",
+      "destination": "/knowledge/what-is-a-robot-body-schema/",
+      "permanent": true
+    },
+    {
+      "source": "/research/body-and-body-knowledge/",
+      "destination": "/knowledge/body-and-body-knowledge/",
+      "permanent": true
+    },
+    {
+      "source": "/research/body-and-body-knowledge",
+      "destination": "/knowledge/body-and-body-knowledge/",
+      "permanent": true
+    },
+    {
+      "source": "/research/embodiment-change/",
+      "destination": "/knowledge/embodiment-change/",
+      "permanent": true
+    },
+    {
+      "source": "/research/embodiment-change",
+      "destination": "/knowledge/embodiment-change/",
+      "permanent": true
+    },
+    {
+      "source": "/research/proprioception-and-ground-truth/",
+      "destination": "/knowledge/proprioception-and-ground-truth/",
+      "permanent": true
+    },
+    {
+      "source": "/research/proprioception-and-ground-truth",
+      "destination": "/knowledge/proprioception-and-ground-truth/",
+      "permanent": true
+    },
+    {
+      "source": "/research/invalidation-and-adaptation/",
+      "destination": "/knowledge/invalidation-and-adaptation/",
+      "permanent": true
+    },
+    {
+      "source": "/research/invalidation-and-adaptation",
+      "destination": "/knowledge/invalidation-and-adaptation/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-01/",
+      "destination": "/research/bs-rq-001/exp-01/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-01",
+      "destination": "/research/bs-rq-001/exp-01/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-02/",
+      "destination": "/research/bs-rq-001/exp-02/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-02",
+      "destination": "/research/bs-rq-001/exp-02/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-03/",
+      "destination": "/research/bs-rq-001/exp-03/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-03",
+      "destination": "/research/bs-rq-001/exp-03/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-04/",
+      "destination": "/research/bs-rq-001/exp-04/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-04",
+      "destination": "/research/bs-rq-001/exp-04/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-05/",
+      "destination": "/research/bs-rq-001/exp-05/",
+      "permanent": true
+    },
+    {
+      "source": "/research/exp-05",
+      "destination": "/research/bs-rq-001/exp-05/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/knowledge/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/knowledge"
+    },
+    {
+      "source": "/knowledge",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/knowledge"
+    },
+    {
+      "source": "/research/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/research"
+    },
+    {
+      "source": "/research",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/research"
+    },
+    {
+      "source": "/publications/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/publications"
+    },
+    {
+      "source": "/publications",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/publications"
+    },
+    {
+      "source": "/knowledge/what-is-a-robot-body-schema/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/what-is-a-robot-body-schema"
+    },
+    {
+      "source": "/knowledge/what-is-a-robot-body-schema",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/what-is-a-robot-body-schema"
+    },
+    {
+      "source": "/knowledge/body-and-body-knowledge/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/body-and-body-knowledge"
+    },
+    {
+      "source": "/knowledge/body-and-body-knowledge",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/body-and-body-knowledge"
+    },
+    {
+      "source": "/knowledge/embodiment-change/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/embodiment-change"
+    },
+    {
+      "source": "/knowledge/embodiment-change",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/embodiment-change"
+    },
+    {
+      "source": "/knowledge/proprioception-and-ground-truth/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/proprioception-and-ground-truth"
+    },
+    {
+      "source": "/knowledge/proprioception-and-ground-truth",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/proprioception-and-ground-truth"
+    },
+    {
+      "source": "/knowledge/invalidation-and-adaptation/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/invalidation-and-adaptation"
+    },
+    {
+      "source": "/knowledge/invalidation-and-adaptation",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/invalidation-and-adaptation"
+    },
+    {
+      "source": "/research/bs-rq-001/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/bs-rq-001"
+    },
+    {
+      "source": "/research/bs-rq-001",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/bs-rq-001"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-01/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-01"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-01",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-01"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-02/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-02"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-02",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-02"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-03/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-03"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-03",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-03"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-04/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-04"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-04",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-04"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-05/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-05"
+    },
+    {
+      "source": "/research/bs-rq-001/exp-05",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/exp-05"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/sitemap.xml"
+    },
+    {
+      "source": "/research/:slug([a-z0-9-]+)/",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/:slug"
+    },
+    {
+      "source": "/research/:slug([a-z0-9-]+)",
+      "destination": "https://italiarobotica.it/delivery/bodyschema/:slug"
     }
   ]
 }
