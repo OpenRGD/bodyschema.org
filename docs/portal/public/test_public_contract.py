@@ -25,6 +25,11 @@ class PublicContract(unittest.TestCase):
                 self.assertIn('href="/knowledge/"',html)
                 self.assertIn('href="/research/"',html)
                 self.assertIn('href="/publications/"',html)
+                self.assertEqual(html.count('id="openrgd-ecosystem"'),1)
+                self.assertIn('href="/#openrgd-ecosystem"',html)
+                for url in ["https://openrgd.org/ecosystem","https://italiarobotica.it/ecosistema-openrgd","https://simtoreal.org/","https://worldactionmodel.org/"]:
+                    self.assertEqual(html.count('href="'+url+'"'),1)
+                self.assertNotIn("openrgd-ecosystem",(out/"404.html").read_text())
                 self.assertIn('meta name="robots" content="'+("index,follow" if env=="production" else "noindex,nofollow,noarchive")+'"',html)
                 if env=="production":self.assertIn("Sitemap: https://bodyschema.org/sitemap.xml",robots)
                 else:self.assertEqual(robots,"User-agent: *\nDisallow: /\n")
